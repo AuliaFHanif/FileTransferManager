@@ -7,17 +7,17 @@ from pathlib import Path
 from PySide6.QtCore import QItemSelectionModel
 from PySide6.QtWidgets import QDialog
 
-from phonebridge.core import history, inventory, jobstore
-from phonebridge.core.config import Config
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.base import Entry, norm_rel
-from phonebridge.mtp.fake import FakeProvider
-from phonebridge.services.transfer import TransferService
-from phonebridge.ui.context import AppContext, build_context
-from phonebridge.ui.dialogs import DeleteConfirmDialog
-from phonebridge.ui.pages import browse as browse_mod
-from phonebridge.ui.pages.browse import BrowsePage
-from phonebridge.ui.thumbs import ThumbnailStore, thumb_key
+from filetransfermanager.core import history, inventory, jobstore
+from filetransfermanager.core.config import Config
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.base import Entry, norm_rel
+from filetransfermanager.mtp.fake import FakeProvider
+from filetransfermanager.services.transfer import TransferService
+from filetransfermanager.ui.context import AppContext, build_context
+from filetransfermanager.ui.dialogs import DeleteConfirmDialog
+from filetransfermanager.ui.pages import browse as browse_mod
+from filetransfermanager.ui.pages.browse import BrowsePage
+from filetransfermanager.ui.thumbs import ThumbnailStore, thumb_key
 from conftest import seed_inventory
 
 
@@ -292,7 +292,7 @@ def test_rename_source_missing_diagnosed_separately(qtbot, tmp_path, monkeypatch
 
 
 def test_rename_recomputes_ext_kind_cls_for_extension_and_hidden_folder(qtbot, tmp_path, monkeypatch):
-    from phonebridge.core.rules import classify_kind
+    from filetransfermanager.core.rules import classify_kind
     provider = FakeProvider([("Download\\a.txt", 100), ("Download\\b.jpg", 2048),
                              ("Download\\dir\\c.txt", 10)])
     ctx, page = make_page(qtbot, tmp_path, provider)
@@ -397,7 +397,7 @@ def test_delete_pending_reports_unconfirmed_and_refreshes_listing(qtbot, tmp_pat
             self.records.append(("delete_on_phone", rel))
             if self.actually_delete:
                 self.tree.pop(rel, None)  # the verb DID run, then timed out
-            raise PhoneBridgeError("delete_pending", "delete verb may be blocked", True)
+            raise FileTransferManagerError("delete_pending", "delete verb may be blocked", True)
 
     provider = DeletePendingProvider([("Download\\a.txt", 100), ("Download\\b.jpg", 2048),
                                       ("Download\\dir\\c.txt", 10)])
@@ -433,7 +433,7 @@ def test_delete_pending_that_actually_deleted_reconciles_listing_and_inventory(
             rel = norm_rel(rel)
             self.records.append(("delete_on_phone", rel))
             self.tree.pop(rel, None)  # delete succeeded on the phone, then the call timed out
-            raise PhoneBridgeError("delete_pending", "delete verb may be blocked", True)
+            raise FileTransferManagerError("delete_pending", "delete verb may be blocked", True)
 
     provider = DeletePendingProvider([("Download\\a.txt", 100), ("Download\\b.jpg", 2048),
                                       ("Download\\dir\\c.txt", 10)])
@@ -464,7 +464,7 @@ def test_delete_partial_failure_reports_deleted_and_rest(qtbot, tmp_path, monkey
             self.calls += 1
             self.records.append(("delete_on_phone", norm_rel(rel)))
             if self.calls >= 2:
-                raise PhoneBridgeError("delete_pending", "blocked", True)
+                raise FileTransferManagerError("delete_pending", "blocked", True)
             del self.tree[norm_rel(rel)]
 
     provider = FailSecondProvider([("Download\\a.txt", 100), ("Download\\b.jpg", 2048),
@@ -493,7 +493,7 @@ def test_delete_unsupported_disables_control_with_tooltip(qtbot, tmp_path, monke
     class UnsupportedProvider(FakeProvider):
         def delete_on_phone(self, rel):
             self.records.append(("delete_on_phone", norm_rel(rel)))
-            raise PhoneBridgeError("unsupported", "delete verb unavailable")
+            raise FileTransferManagerError("unsupported", "delete verb unavailable")
 
     provider = UnsupportedProvider([("Download\\a.txt", 100), ("Download\\b.jpg", 2048),
                                     ("Download\\dir\\c.txt", 10)])
@@ -612,7 +612,7 @@ def test_controls_disabled_with_tooltip_when_provider_lacks_capability(qtbot, tm
 def test_rename_unsupported_disables_control(qtbot, tmp_path, monkeypatch):
     class NoRenameProvider(FakeProvider):
         def shell_rename(self, rel, new_name):
-            raise PhoneBridgeError("unsupported", "rename verb unavailable")
+            raise FileTransferManagerError("unsupported", "rename verb unavailable")
 
     provider = NoRenameProvider([("Download\\a.txt", 100), ("Download\\b.jpg", 2048),
                                  ("Download\\dir\\c.txt", 10)])
@@ -675,7 +675,7 @@ def test_transfer_history_hook_records_resume_and_abort(tmp_path):
 
     class FailingProvider(FakeProvider):
         def copy_from_phone(self, rel, dest, *, expected, progress, cancel):
-            raise PhoneBridgeError("source_gone", rel, False)
+            raise FileTransferManagerError("source_gone", rel, False)
 
     failing = FailingProvider([(f"Download\\f{i}.bin", 10) for i in range(9)])
     conn2 = jobstore.connect(tmp_path / "jobs2.db")

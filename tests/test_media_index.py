@@ -12,10 +12,10 @@ from pathlib import Path
 import pytest
 from PIL import Image, ImageOps
 
-from phonebridge.core import tagsdb
-from phonebridge.core.taxonomy import IMAGE_EXTS as TAXONOMY_IMAGE_EXTS, Analysis
-from phonebridge.services import media_index
-from phonebridge.services.media_index import (
+from filetransfermanager.core import tagsdb
+from filetransfermanager.core.taxonomy import IMAGE_EXTS as TAXONOMY_IMAGE_EXTS, Analysis
+from filetransfermanager.services import media_index
+from filetransfermanager.services.media_index import (
     IMAGE_EXTS,
     IndexStats,
     image_dims,
@@ -138,7 +138,7 @@ def test_iter_image_files_ext_filter_staging_and_order(tmp_path):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(b"x")
     # staging dir is skipped entirely (any case)
-    for stage in (".phonebridge-tmp", ".PHONEBRIDGE-TMP"):
+    for stage in (".filetransfermanager-tmp", ".FILETRANSFERMANAGER-TMP"):
         path = root / stage / "staged.jpg"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(b"x")

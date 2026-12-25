@@ -7,8 +7,8 @@ import sys
 import time
 import pytest
 
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.wpd_upload import (
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.wpd_upload import (
     WpdUploadResult, name_key, upload_file, _run_wpd_core,
     _validate_write, _validate_commit_hresult,
 )
@@ -75,7 +75,7 @@ def test_real_core_preflight_collision_and_zero_byte(tmp_path):
     src=tmp_path/'new.bin';src.write_bytes(b'')
     session=FakeSession(props={"parent":"folder","name":"new.bin","size":0})
     session.objects={"o1":{"name":"new.bin","size":0,"parent":"folder"}}
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'new.bin')
     assert exc.value.code=='target_exists' and session.closed
 
@@ -91,13 +91,13 @@ def test_real_core_commit_sok_identity_and_concurrent_preserved(tmp_path):
 def test_real_core_commit_nonzero_and_short_write(tmp_path):
     src=tmp_path/'x.bin';src.write_bytes(b'abc')
     session=FakeSession(commit_hr=0x80004005,props={"parent":"folder","name":"x.bin","size":3})
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'x.bin')
     assert exc.value.stage=='post_commit' and not exc.value.retryable
 
     src.write_bytes(b'abcd')
     session=FakeSession(short=True,props={"parent":"folder","name":"x.bin","size":4})
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'x.bin')
     assert exc.value.stage=='pre_commit' and session.deleted==[]
 
@@ -109,7 +109,7 @@ def test_real_core_missing_oid_fallback_and_property_mismatch(tmp_path):
     assert r.new_object_id=='o2' and session.deleted==[] and 'o9' in session.objects
 
     session=FakeSession(props={"parent":"wrong","name":"x.bin","size":4},concurrent=True)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'x.bin')
     assert exc.value.stage=='post_commit'
     assert session.deleted==[] and 'o1' in session.objects and 'o9' in session.objects
@@ -123,13 +123,13 @@ def test_real_core_fallback_zero_wrong_multiple(tmp_path):
     def no_new_commit():
         pass
     session.stream=FakeStream(missing_oid=True,on_commit=no_new_commit)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'y.bin')
     assert exc.value.stage=='post_commit' and session.deleted==[]
 
     # wrong size fallback: o2 is added and then deleted
     session=FakeSession(missing_oid=True,props={"parent":"folder","name":"y.bin","size":3},concurrent=True)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'y.bin')
     assert exc.value.code=='size_mismatch' and session.deleted==['o2'] and 'o9' in session.objects
 
@@ -139,7 +139,7 @@ def test_real_core_fallback_zero_wrong_multiple(tmp_path):
         session.objects['o2']= {'name':'y.bin','size':4,'parent':'folder'}
         session.objects['oA']={'name':'y.bin','size':4,'parent':'folder'}
     session.stream=FakeStream(missing_oid=True,on_commit=multiple_on_commit)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'y.bin')
     assert exc.value.code=='needs_cleanup' and session.deleted==[]
 
@@ -149,33 +149,33 @@ def test_cleanup_allowed_fallback_ambiguity_and_direct_size(tmp_path):
 
     # Fallback unique ID + wrong parent: needs_cleanup, no delete.
     session=FakeSession(missing_oid=True,props={"parent":"wrong","name":"own.bin","size":4},concurrent=True)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'own.bin')
     assert exc.value.code=='needs_cleanup' and session.deleted==[]
 
     # Fallback unique ID + wrong name: needs_cleanup, no delete.
     session=FakeSession(missing_oid=True,props={"parent":"folder","name":"other.bin","size":4},concurrent=True)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'own.bin')
     assert exc.value.code=='needs_cleanup' and session.deleted==[]
 
     # Fallback unique name match + wrong size: delete o2 only.
     session=FakeSession(missing_oid=True,props={"parent":"folder","name":"own.bin","size":3},concurrent=True)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'own.bin')
     assert exc.value.code=='size_mismatch'
     assert session.deleted==['o2'] and 'o1' in session.objects and 'o9' in session.objects
 
     # Direct GetObjectID present + wrong size: delete own o2 only.
     session=FakeSession(props={"parent":"folder","name":"own.bin","size":3},concurrent=True)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'own.bin')
     assert exc.value.code=='size_mismatch'
     assert session.deleted==['o2'] and 'o1' in session.objects and 'o9' in session.objects
     src=tmp_path/'changing.bin';src.write_bytes(b'x'*131072)
     session=FakeSession()
     cancel=Event();cancel.set()
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'change.bin',cancel_check=cancel.is_set)
     assert exc.value.code=='cancelled' and session.deleted==[]
 
@@ -188,16 +188,16 @@ def test_cleanup_allowed_fallback_ambiguity_and_direct_size(tmp_path):
             changed=True
     stream=FakeStream(on_write=modify)
     session=FakeSession(stream=stream)
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         _run_wpd_core(FakeComBackend(session),'A34','Download',str(src),'change.bin')
     assert exc.value.code=='size_mismatch'
     assert stream.commits==0 and session.deleted==[]
 
 
 def test_validate_write_and_commit_helpers():
-    with pytest.raises(PhoneBridgeError) as short:_validate_write(1,65536)
+    with pytest.raises(FileTransferManagerError) as short:_validate_write(1,65536)
     assert short.value.stage=='pre_commit'
-    with pytest.raises(PhoneBridgeError) as commit:_validate_commit_hresult(0x80004005)
+    with pytest.raises(FileTransferManagerError) as commit:_validate_commit_hresult(0x80004005)
     assert commit.value.stage=='post_commit' and not commit.value.retryable
 
 
@@ -222,13 +222,13 @@ def test_launcher_result_progress_reaped(tmp_path):
 def test_launcher_timeout_and_cancel_reaped(tmp_path):
     pid_file=tmp_path/'sleep.pid'
     script=("import os,time; open(r'%s','w').write(str(os.getpid())); time.sleep(30)" % str(pid_file).replace('\\','\\\\'))
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         upload_file('A34','Download',str(tmp_path/'x'),timeout_s=.1,_worker_cmd=[sys.executable,'-c',script])
     assert exc.value.code=='stalled';_assert_pid_gone(int(pid_file.read_text()))
 
     pid_file=tmp_path/'cancel.pid'
     script=("import os,time; open(r'%s','w').write(str(os.getpid())); time.sleep(30)" % str(pid_file).replace('\\','\\\\'))
     def started():return pid_file.exists()
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         upload_file('A34','Download',str(tmp_path/'x'),cancel_check=started,_worker_cmd=[sys.executable,'-c',script])
     assert exc.value.code=='cancelled';_assert_pid_gone(int(pid_file.read_text()))

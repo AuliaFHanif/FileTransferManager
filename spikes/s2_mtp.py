@@ -173,9 +173,9 @@ else:
                              "api": "copy skipped"}
 
 # PC -> phone: try exact path string, then a local FolderItem.
-spike_name = "phonebridge_spike.txt"
+spike_name = "filetransfermanager_spike.txt"
 local_file = TMP / spike_name
-local_file.write_bytes(b"PhoneBridge MTP spike\n")
+local_file.write_bytes(b"FileTransferManager MTP spike\n")
 local_file_size = local_file.stat().st_size
 pc_folder = shell.NameSpace(str(TMP))
 pc_item = pc_folder.ParseName(spike_name)
@@ -229,11 +229,11 @@ phone_spike = find_item(phone_folder, spike_name)
 # Rename via dynamic Name property.
 if phone_spike:
     try:
-        phone_spike.Name = "phonebridge_spike_renamed.txt"
+        phone_spike.Name = "filetransfermanager_spike_renamed.txt"
         time.sleep(1)
-        renamed = find_item(phone_folder, "phonebridge_spike_renamed.txt")
+        renamed = find_item(phone_folder, "filetransfermanager_spike_renamed.txt")
         result["rename"] = {
-            "api": "item.Name = 'phonebridge_spike_renamed.txt'",
+            "api": "item.Name = 'filetransfermanager_spike_renamed.txt'",
             "success": bool(renamed),
             "original_absent": find_item(phone_folder, spike_name) is None,
         }
@@ -243,21 +243,21 @@ else:
     result["rename"] = {"success": False, "reason": "test file not present"}
 print("Rename:", result["rename"])
 
-# Create PhoneBridgeTest in Internal storage: local empty directory CopyHere, NewFolder, then verb inspection/attempt.
+# Create FileTransferManagerTest in Internal storage: local empty directory CopyHere, NewFolder, then verb inspection/attempt.
 folder_results = []
-empty_dir = TMP / "PhoneBridgeTest"
+empty_dir = TMP / "FileTransferManagerTest"
 empty_dir.mkdir(exist_ok=True)
 
 # Method 1: CopyHere with path and FolderItem.
-for label, arg in (("string_path", str(empty_dir)), ("FolderItem", shell.NameSpace(str(TMP)).ParseName("PhoneBridgeTest"))):
+for label, arg in (("string_path", str(empty_dir)), ("FolderItem", shell.NameSpace(str(TMP)).ParseName("FileTransferManagerTest"))):
     try:
         start = time.perf_counter()
         storage_folder.CopyHere(arg, 0x14)
         deadline = time.time() + 5
-        created = find_item(storage_folder, "PhoneBridgeTest")
+        created = find_item(storage_folder, "FileTransferManagerTest")
         while time.time() < deadline and created is None:
             time.sleep(0.25)
-            created = find_item(storage_folder, "PhoneBridgeTest")
+            created = find_item(storage_folder, "FileTransferManagerTest")
         folder_results.append({"method": "CopyHere_" + label,
                                "api": "storage_folder.CopyHere(arg, 0x14)",
                                "argument": str(arg), "success": bool(created),
@@ -270,19 +270,19 @@ for label, arg in (("string_path", str(empty_dir)), ("FolderItem", shell.NameSpa
                                "argument": str(arg), "success": False, "error": repr(exc)})
 
 # Method 2: dynamic NewFolder.
-if find_item(storage_folder, "PhoneBridgeTest") is None:
+if find_item(storage_folder, "FileTransferManagerTest") is None:
     try:
         start = time.perf_counter()
-        storage_folder.NewFolder("PhoneBridgeTest")
+        storage_folder.NewFolder("FileTransferManagerTest")
         time.sleep(1)
-        created = find_item(storage_folder, "PhoneBridgeTest")
+        created = find_item(storage_folder, "FileTransferManagerTest")
         folder_results.append({"method": "NewFolder",
-                               "api": "storage_folder.NewFolder('PhoneBridgeTest')",
+                               "api": "storage_folder.NewFolder('FileTransferManagerTest')",
                                "success": bool(created),
                                "seconds": round(time.perf_counter() - start, 3)})
     except Exception as exc:
         folder_results.append({"method": "NewFolder",
-                               "api": "storage_folder.NewFolder('PhoneBridgeTest')",
+                               "api": "storage_folder.NewFolder('FileTransferManagerTest')",
                                "success": False, "error": repr(exc)})
 
 # Method 3: inspect and try standard new-folder verbs in a subprocess.
@@ -365,7 +365,7 @@ if dev:
             if getattr(x,"Name","") in ("Download","Documents"): dl=x; break
         df=sh.NameSpace(dl) if dl else None
         if df:
-            for name in ("phonebridge_spike.txt","phonebridge_spike_renamed.txt"):
+            for name in ("filetransfermanager_spike.txt","filetransfermanager_spike_renamed.txt"):
                 item=None
                 for i in range(df.Items().Count):
                     x=df.Items().Item(i)
@@ -389,7 +389,7 @@ if dev:
         folder=None
         for i in range(sf.Items().Count):
             x=sf.Items().Item(i)
-            if getattr(x,"Name","")=="PhoneBridgeTest": folder=x; break
+            if getattr(x,"Name","")=="FileTransferManagerTest": folder=x; break
         if folder:
             folder=win32com.client.Dispatch(folder._oleobj_) 
             verbs=[]
@@ -401,7 +401,7 @@ if dev:
                 method="Delete"
             except Exception as exc:
                 method="failed: "+repr(exc)
-            out["events"].append({"name":"PhoneBridgeTest","kind":"folder","verbs":verbs,"invoke_method":method})
+            out["events"].append({"name":"FileTransferManagerTest","kind":"folder","verbs":verbs,"invoke_method":method})
 print(json.dumps(out))
 '''
 try:
@@ -425,13 +425,13 @@ time.sleep(5)
 left = []
 try:
     phone_spike_check = find_item(phone_folder, spike_name)
-    renamed_check = find_item(phone_folder, "phonebridge_spike_renamed.txt")
+    renamed_check = find_item(phone_folder, "filetransfermanager_spike_renamed.txt")
     if phone_spike_check:
-        left.append("Download/phonebridge_spike.txt")
+        left.append("Download/filetransfermanager_spike.txt")
     if renamed_check:
-        left.append("Download/phonebridge_spike_renamed.txt")
-    if find_item(storage_folder, "PhoneBridgeTest"):
-        left.append("Internal storage/PhoneBridgeTest")
+        left.append("Download/filetransfermanager_spike_renamed.txt")
+    if find_item(storage_folder, "FileTransferManagerTest"):
+        left.append("Internal storage/FileTransferManagerTest")
 except Exception as exc:
     result["cleanup_relist_error"] = repr(exc)
 result["phone_artifacts_left"] = left

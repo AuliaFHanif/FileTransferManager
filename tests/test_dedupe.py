@@ -10,17 +10,17 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core import history as history_mod
-from phonebridge.core import inventory, jobstore
-from phonebridge.core.config import Config
-from phonebridge.mtp.fake import FakeProvider
-from phonebridge.services import dedupe as dedupe_mod
-from phonebridge.services.dedupe import (
+from filetransfermanager.core import history as history_mod
+from filetransfermanager.core import inventory, jobstore
+from filetransfermanager.core.config import Config
+from filetransfermanager.mtp.fake import FakeProvider
+from filetransfermanager.services import dedupe as dedupe_mod
+from filetransfermanager.services.dedupe import (
     apply_dedupe, keeper_key, scan_destination,
 )
-from phonebridge.services.transfer import TransferService
-from phonebridge.ui.context import AppContext
-from phonebridge.ui.dedupe_dialog import DedupeDialog, DedupeConfirmDialog
+from filetransfermanager.services.transfer import TransferService
+from filetransfermanager.ui.context import AppContext
+from filetransfermanager.ui.dedupe_dialog import DedupeDialog, DedupeConfirmDialog
 
 
 def write_tree(root: Path, files: dict[str, bytes]) -> None:
@@ -327,7 +327,7 @@ def test_selected_subset_only_removes_chosen(tmp_path):
 def test_staging_dirs_are_ignored_by_scan(tmp_path):
     root = tmp_path / "dest"
     payload = b"tr" * 30
-    write_tree(root, {"A\\f.txt": payload, "A\\.phonebridge-tmp\\x\\f.txt": payload})
+    write_tree(root, {"A\\f.txt": payload, "A\\.filetransfermanager-tmp\\x\\f.txt": payload})
     plan = scan_destination(root)
     assert plan.groups == [] and plan.review_groups == []
     assert plan.files_scanned == 1
@@ -335,7 +335,7 @@ def test_staging_dirs_are_ignored_by_scan(tmp_path):
 
 @pytest.mark.skipif(os.name != "nt", reason="Windows Recycle Bin only")
 def test_recycle_path_moves_file_to_recycle_bin(tmp_path):
-    probe = tmp_path / f"phonebridge_recycle_probe_{uuid.uuid4().hex}.txt"
+    probe = tmp_path / f"filetransfermanager_recycle_probe_{uuid.uuid4().hex}.txt"
     probe.write_text("probe", encoding="utf-8")
     dedupe_mod.recycle_path(str(probe))
     assert not probe.exists()

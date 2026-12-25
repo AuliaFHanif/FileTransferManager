@@ -17,11 +17,11 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core import tagsdb
-from phonebridge.core.taxonomy import CATEGORY_KEYS, PROMPT_VERSION, build_messages, parse_analysis
-from phonebridge.services import tagger, vision
-from phonebridge.services.tagger import TaggerService
-from phonebridge.services.vision import (
+from filetransfermanager.core import tagsdb
+from filetransfermanager.core.taxonomy import CATEGORY_KEYS, PROMPT_VERSION, build_messages, parse_analysis
+from filetransfermanager.services import tagger, vision
+from filetransfermanager.services.tagger import TaggerService
+from filetransfermanager.services.vision import (
     LlamaServerBackend,
     ServerManager,
     data_uri,

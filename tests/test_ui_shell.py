@@ -4,15 +4,15 @@ from __future__ import annotations
 import threading
 import time
 
-from phonebridge.core.config import Config
-from phonebridge.core import jobstore
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.services.transfer import TransferService
-from phonebridge.ui.context import AppContext
-from phonebridge.ui.main_window import MainWindow
-from phonebridge.ui.device_pill import DevicePollWorker, default_poll_fn
-from phonebridge.ui.pages import browse as browse_mod
-from phonebridge.mtp.fake import FakeProvider
+from filetransfermanager.core.config import Config
+from filetransfermanager.core import jobstore
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.services.transfer import TransferService
+from filetransfermanager.ui.context import AppContext
+from filetransfermanager.ui.main_window import MainWindow
+from filetransfermanager.ui.device_pill import DevicePollWorker, default_poll_fn
+from filetransfermanager.ui.pages import browse as browse_mod
+from filetransfermanager.mtp.fake import FakeProvider
 
 
 def make_ctx(tmp_path, fake_provider, inventory_conn, jobstore_conn, *, start_transfer=True):
@@ -43,9 +43,18 @@ def test_main_window_constructs_with_fakes(qtbot, tmp_path, fake_provider, inven
     ctx = make_ctx(tmp_path, fake_provider, inventory_conn, jobstore_conn)
     window = MainWindow(ctx, start_polling=False)
     qtbot.addWidget(window)
-    assert window.windowTitle() == "PhoneBridge"
+    assert window.windowTitle() == f"FileTransferManager — {ctx.config.device}"
     assert window.pages.count() == 4
     teardown_window(window, ctx)
+
+
+def test_create_app_sets_identity(qapp):
+    from filetransfermanager.ui.app import create_app
+
+    app = create_app()
+    assert app.applicationName() == "FileTransferManager"
+    assert app.organizationName() == "FileTransferManager"
+    assert app.applicationDisplayName() == "FileTransferManager"
 
 
 def test_nav_switches_pages(qtbot, tmp_path, fake_provider, inventory_conn, jobstore_conn):
@@ -94,7 +103,7 @@ def test_home_scan_cancel_shows_cancelled_not_warning(qtbot, tmp_path, inventory
     page = window.home_page
 
     warned = []
-    from phonebridge.ui.pages import home as home_mod
+    from filetransfermanager.ui.pages import home as home_mod
     monkeypatch.setattr(home_mod.QMessageBox, "warning",
                          lambda *a, **k: warned.append((a, k)))
 
@@ -334,7 +343,9 @@ def test_waiting_device_banner_and_reconnect(qtbot, tmp_path, inventory_conn, jo
     window.show()
     window._go_to(3)  # QStackedWidget hides non-current pages regardless of window.show()
     page = window.transfers_page
-    wait_for_snapshot(qtbot, page, lambda s: s.get("waiting_device"), timeout=5000)
+    # predicate must yield a real bool: waitUntil rejects non-bool truthy values, and
+    # `s["waiting_device"]` is the device name string (or None).
+    wait_for_snapshot(qtbot, page, lambda s: bool(s.get("waiting_device")), timeout=5000)
     qtbot.waitUntil(lambda: page.waiting_banner.isVisible(), timeout=2000)
     assert provider.device in page.waiting_banner.text()
 
@@ -350,7 +361,7 @@ def test_target_exists_error_surfaced_after_browse_copy(qtbot, tmp_path, invento
     copy action via the shared Transfers page."""
     class TargetExistsProvider(FakeProvider):
         def copy_to_phone(self, src, phone_dir_rel, progress, cancel, target_name=None):
-            raise PhoneBridgeError("target_exists", target_name or src.name, False)
+            raise FileTransferManagerError("target_exists", target_name or src.name, False)
 
     provider = TargetExistsProvider([])
     ctx = make_ctx(tmp_path, provider, inventory_conn, jobstore_conn)
@@ -377,7 +388,7 @@ def test_target_exists_error_surfaced_after_browse_copy(qtbot, tmp_path, invento
 
 
 def test_sparkline_renders_without_error(qtbot):
-    from phonebridge.ui.sparkline import Sparkline
+    from filetransfermanager.ui.sparkline import Sparkline
     spark = Sparkline()
     qtbot.addWidget(spark)
     for v in (0, 100, 50, 2000, 0):
@@ -387,7 +398,7 @@ def test_sparkline_renders_without_error(qtbot):
 
 
 def test_device_pill_state_transitions(qtbot):
-    from phonebridge.ui.device_pill import DevicePill
+    from filetransfermanager.ui.device_pill import DevicePill
     pill = DevicePill()
     qtbot.addWidget(pill)
     pill.set_state(True, "A34 milik Farhan", 19_100_000_000, 105_700_000_000)
@@ -607,7 +618,7 @@ def test_transfers_stop_detaches_live_snapshot_worker(qtbot, tmp_path, fake_prov
                                                        inventory_conn, jobstore_conn, monkeypatch):
     """Same safe handling as the device poller: a SnapshotWorker that outlives the bounded join is
     detached from its page and retained until it finishes (never destroyed while running)."""
-    from phonebridge.ui.pages.transfers import TransfersPage
+    from filetransfermanager.ui.pages.transfers import TransfersPage
 
     monkeypatch.setattr(TransfersPage, "SNAPSHOT_STOP_TIMEOUT_MS", 100)
     ctx = make_ctx(tmp_path, fake_provider, inventory_conn, jobstore_conn, start_transfer=False)

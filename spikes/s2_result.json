@@ -54,7 +54,7 @@
     "methods": [
       {
         "method": "string_path",
-        "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\phonebridge_spike.txt",
+        "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\filetransfermanager_spike.txt",
         "success": false,
         "size": 0,
         "right_size": false,
@@ -63,7 +63,7 @@
       },
       {
         "method": "FolderItem",
-        "argument": "phonebridge_spike.txt",
+        "argument": "filetransfermanager_spike.txt",
         "success": false,
         "size": 0,
         "right_size": false,
@@ -76,13 +76,13 @@
     "api": "item.InvokeVerb('Delete') in 45 s subprocess",
     "events": [
       {
-        "name": "phonebridge_spike.txt / phonebridge_spike_renamed.txt",
+        "name": "filetransfermanager_spike.txt / filetransfermanager_spike_renamed.txt",
         "kind": "test file",
         "success": false,
         "reason": "test file was never created, so there was no phone test file to delete"
       },
       {
-        "name": "PhoneBridgeTest",
+        "name": "FileTransferManagerTest",
         "kind": "folder",
         "verbs": [
           "&Open",
@@ -105,20 +105,20 @@
     {
       "method": "CopyHere_string_path",
       "api": "storage_folder.CopyHere(arg, 0x14)",
-      "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\PhoneBridgeTest",
+      "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\FileTransferManagerTest",
       "success": false,
       "seconds": 5.038
     },
     {
       "method": "CopyHere_FolderItem",
       "api": "storage_folder.CopyHere(arg, 0x14)",
-      "argument": "PhoneBridgeTest",
+      "argument": "FileTransferManagerTest",
       "success": false,
       "seconds": 5.038
     },
     {
       "method": "NewFolder",
-      "api": "storage_folder.NewFolder('PhoneBridgeTest')",
+      "api": "storage_folder.NewFolder('FileTransferManagerTest')",
       "success": true,
       "seconds": 3.485
     },
@@ -147,15 +147,15 @@
     "reason": "test file not present"
   },
   "phone_artifacts_left": [
-    "Download/phonebridge_copy_item.txt",
-    "Download/phonebridge_copy_path.txt",
-    "Download/phonebridge_copy_path_renamed.txt",
-    "Internal storage/PhoneBridgeTest2"
+    "Download/filetransfermanager_copy_item.txt",
+    "Download/filetransfermanager_copy_path.txt",
+    "Download/filetransfermanager_copy_path_renamed.txt",
+    "Internal storage/FileTransferManagerTest2"
   ],
   "download_folder_name": "Download",
   "pc_to_phone_focused_round": {
     "folder_create": {
-      "method": "storageFolder.NewFolder('PhoneBridgeTest2')",
+      "method": "storageFolder.NewFolder('FileTransferManagerTest2')",
       "success": true,
       "seconds": 3.073
     },
@@ -164,7 +164,7 @@
         "id": "A_download_path",
         "target": "Download",
         "exact_call": "target.CopyHere(pathString, 0x14)",
-        "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\phonebridge_spike.txt",
+        "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\filetransfermanager_spike.txt",
         "wait_seconds": 27.733,
         "success": true,
         "appeared": [
@@ -1247,7 +1247,7 @@
         "id": "B_download_folderitem",
         "target": "Download",
         "exact_call": "target.CopyHere(localFolderItem, 0x14)",
-        "argument": "phonebridge_spike.txt",
+        "argument": "filetransfermanager_spike.txt",
         "wait_seconds": 27.538,
         "success": true,
         "appeared": [
@@ -2328,9 +2328,9 @@
       },
       {
         "id": "C_test2_folderitem",
-        "target": "PhoneBridgeTest2",
+        "target": "FileTransferManagerTest2",
         "exact_call": "target.CopyHere(localFolderItem, 0x14)",
-        "argument": "phonebridge_spike.txt",
+        "argument": "filetransfermanager_spike.txt",
         "wait_seconds": 90.479,
         "success": false,
         "appeared": [],
@@ -3477,47 +3477,47 @@
     "rename": [
       {
         "target": "Download",
-        "from": "phonebridge_spike.txt",
-        "to": "phonebridge_spike_renamed.txt",
+        "from": "filetransfermanager_spike.txt",
+        "to": "filetransfermanager_spike_renamed.txt",
         "api": "item.Name = '...'+",
         "success": true
       },
       {
         "target": "Download",
         "from": "名刺(他人)-Aulia Farhan Hanif.png",
-        "to": "phonebridge_png_renamed.png",
+        "to": "filetransfermanager_png_renamed.png",
         "api": "item.Name = '...'+",
         "success": true
       },
       {
-        "target": "PhoneBridgeTest2",
-        "from": "phonebridge_spike.txt",
-        "to": "phonebridge_spike_renamed.txt",
+        "target": "FileTransferManagerTest2",
+        "from": "filetransfermanager_spike.txt",
+        "to": "filetransfermanager_spike_renamed.txt",
         "api": "item.Name = '...'+",
         "success": true
       }
     ],
     "cleanup": [
       {
-        "name": "phonebridge_spike_renamed.txt",
+        "name": "filetransfermanager_spike_renamed.txt",
         "target": "Download",
         "method": "dynamicItem.InvokeVerb('Delete')",
         "invoked": true
       },
       {
-        "name": "phonebridge_png_renamed.png",
+        "name": "filetransfermanager_png_renamed.png",
         "target": "Download",
         "method": "dynamicItem.InvokeVerb('Delete')",
         "invoked": true
       },
       {
-        "name": "phonebridge_spike_renamed.txt",
-        "target": "PhoneBridgeTest2",
+        "name": "filetransfermanager_spike_renamed.txt",
+        "target": "FileTransferManagerTest2",
         "method": "dynamicItem.InvokeVerb('Delete')",
         "invoked": true
       },
       {
-        "name": "PhoneBridgeTest2",
+        "name": "FileTransferManagerTest2",
         "target": "Internal storage",
         "method": "dynamicItem.InvokeVerb('Delete')",
         "invoked": true
@@ -3538,14 +3538,14 @@
     },
     "unique_copy_results": [
       {
-        "name": "phonebridge_copy_path.txt",
+        "name": "filetransfermanager_copy_path.txt",
         "method": "pathString",
         "local_size": 30,
         "phone_size": 30,
         "right_size": true
       },
       {
-        "name": "phonebridge_copy_item.txt",
+        "name": "filetransfermanager_copy_item.txt",
         "method": "FolderItem",
         "local_size": 30,
         "phone_size": 30,
@@ -3582,18 +3582,18 @@
     ],
     "rename": {
       "success": true,
-      "api": "item.Name = 'phonebridge_spike_renamed.txt'",
+      "api": "item.Name = 'filetransfermanager_spike_renamed.txt'",
       "verified_names": [
-        "phonebridge_copy_path_renamed.txt",
-        "phonebridge_copy_item.txt in original round"
+        "filetransfermanager_copy_path_renamed.txt",
+        "filetransfermanager_copy_item.txt in original round"
       ]
     },
-    "cleanup_status": "incomplete: 3 test files and PhoneBridgeTest2 remain because dynamic delete invokes failed/hung; no confirmed deletion prompt completion",
+    "cleanup_status": "incomplete: 3 test files and FileTransferManagerTest2 remain because dynamic delete invokes failed/hung; no confirmed deletion prompt completion",
     "phone_artifacts_left": [
-      "Download/phonebridge_copy_item.txt",
-      "Download/phonebridge_copy_path.txt",
-      "Download/phonebridge_copy_path_renamed.txt",
-      "Internal storage/PhoneBridgeTest2"
+      "Download/filetransfermanager_copy_item.txt",
+      "Download/filetransfermanager_copy_path.txt",
+      "Download/filetransfermanager_copy_path_renamed.txt",
+      "Internal storage/FileTransferManagerTest2"
     ]
   }
 }

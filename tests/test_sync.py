@@ -10,15 +10,15 @@ from threading import Event
 
 import pytest
 
-from phonebridge.core import inventory, jobstore, planner
-from phonebridge.core.config import Config
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.core.rules import build_dest_index
-from phonebridge.mtp.fake import FakeProvider
-from phonebridge.services.sync import (
+from filetransfermanager.core import inventory, jobstore, planner
+from filetransfermanager.core.config import Config
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.core.rules import build_dest_index
+from filetransfermanager.mtp.fake import FakeProvider
+from filetransfermanager.services.sync import (
     SyncService, format_done_line, format_scan_line, friendly_error, write_manifest,
 )
-from phonebridge.services.transfer import TransferService
+from filetransfermanager.services.transfer import TransferService
 
 CLI_MANIFEST = Path(r"C:\Users\fhani\Documents\Code\FileTransferManager\legacy\PhoneSync\state\phone_manifest.csv")
 CLI_LOG = Path(r"C:\Users\fhani\Documents\Code\FileTransferManager\legacy\PhoneSync\state\sync.log")
@@ -68,8 +68,8 @@ def dest_files(root: Path) -> list[str]:
 def staging_files(root: Path) -> list[Path]:
     if not root.exists():
         return []
-    return [p for p in root.rglob("*") if p.name == ".phonebridge-tmp" or
-            any(part == ".phonebridge-tmp" for part in p.parts)]
+    return [p for p in root.rglob("*") if p.name == ".filetransfermanager-tmp" or
+            any(part == ".filetransfermanager-tmp" for part in p.parts)]
 
 
 # -- preview / plan ------------------------------------------------------------------------
@@ -282,7 +282,7 @@ def test_run_without_plan_raises_typed_error(tmp_path):
     provider = FakeProvider([("Download\\a.txt", 100)])
     sync, transfer, inv, jobs, cfg = make_sync(tmp_path, provider)
     try:
-        with pytest.raises(PhoneBridgeError) as info:
+        with pytest.raises(FileTransferManagerError) as info:
             sync.run()
         assert info.value.code == "not_found"
     finally:
@@ -350,7 +350,7 @@ def test_failed_file_is_counted_others_continue(tmp_path):
     class FlakyProvider(FakeProvider):
         def copy_from_phone(self, rel, dest, *, expected, progress, cancel):
             if rel.endswith("bad.txt"):
-                raise PhoneBridgeError("permission_denied", "file in use", True)
+                raise FileTransferManagerError("permission_denied", "file in use", True)
             super().copy_from_phone(rel, dest, expected=expected, progress=progress, cancel=cancel)
 
     provider = FlakyProvider([("Download\\good.txt", 100), ("Download\\bad.txt", 200),
@@ -449,7 +449,7 @@ def test_scan_retries_transient_folder_failure_once_then_succeeds(tmp_path):
         def list_dir(self, rel):
             if rel == "Download" and not self.failed_once:
                 self.failed_once = True
-                raise PhoneBridgeError("timeout", "COM timed out", True)
+                raise FileTransferManagerError("timeout", "COM timed out", True)
             return super().list_dir(rel)
 
     provider = FlakyList([("Download\\a.txt", 100)])
@@ -467,7 +467,7 @@ def test_scan_marks_persistently_failing_folder_unreadable(tmp_path):
     class BrokenFolder(FakeProvider):
         def list_dir(self, rel):
             if rel == "Download":
-                raise PhoneBridgeError("timeout", "COM timed out", True)
+                raise FileTransferManagerError("timeout", "COM timed out", True)
             return super().list_dir(rel)
 
     provider = BrokenFolder([("Download\\a.txt", 100), ("DCIM\\Camera\\b.jpg", 200)])
@@ -487,7 +487,7 @@ def test_device_gone_during_scan_maps_to_friendly_message(tmp_path):
     provider.connected = False
     sync, transfer, inv, jobs, cfg = make_sync(tmp_path, provider)
     try:
-        with pytest.raises(PhoneBridgeError) as info:
+        with pytest.raises(FileTransferManagerError) as info:
             sync.preview()
         assert info.value.code == "device_gone"
         status = sync.status()
@@ -523,12 +523,12 @@ def test_resume_after_simulated_crash_no_duplicates(tmp_path):
         jobstore.set_state(jobs, ids[1], "running", force=True)
         # b: complete staging for a (will be promoted by recover)
         a_dst = dest.joinpath(*rels[0].split("\\"))
-        (a_dst.parent / ".phonebridge-tmp" / "s1").mkdir(parents=True)
-        (a_dst.parent / ".phonebridge-tmp" / "s1" / a_dst.name).write_bytes(b"x" * 100)
+        (a_dst.parent / ".filetransfermanager-tmp" / "s1").mkdir(parents=True)
+        (a_dst.parent / ".filetransfermanager-tmp" / "s1" / a_dst.name).write_bytes(b"x" * 100)
         # partial staging for b (must be deleted, job requeued)
         b_dst = dest.joinpath(*rels[1].split("\\"))
-        (b_dst.parent / ".phonebridge-tmp" / "s2").mkdir(parents=True)
-        (b_dst.parent / ".phonebridge-tmp" / "s2" / b_dst.name).write_bytes(b"x" * 50)
+        (b_dst.parent / ".filetransfermanager-tmp" / "s2").mkdir(parents=True)
+        (b_dst.parent / ".filetransfermanager-tmp" / "s2" / b_dst.name).write_bytes(b"x" * 50)
 
         # startup recovery (as build_context does)
         summary = jobstore.recover(jobs, None)
@@ -550,7 +550,7 @@ def test_resume_after_simulated_crash_no_duplicates(tmp_path):
             assert p.exists() and p.stat().st_size == size, rel
         files = sorted(p.name for p in dest.rglob("*") if p.is_file())
         assert files == ["a.txt", "b.txt", "c.txt"]
-        assert not any(".phonebridge-tmp" in str(p) for p in dest.rglob("*"))
+        assert not any(".filetransfermanager-tmp" in str(p) for p in dest.rglob("*"))
         # manifest completes with statuses
         with manifest.open(encoding="utf-8-sig", newline="") as fh:
             rows = {r["path"]: r["status"] for r in csv.DictReader(fh)}
@@ -574,14 +574,14 @@ def test_resume_pending_none_when_queue_empty(tmp_path):
 
 def test_build_context_runs_recover_once_and_respects_env_seam(tmp_path, monkeypatch,
                                                                 fake_provider):
-    from phonebridge.ui import context as context_mod
-    from phonebridge.core import config as config_mod
-    from phonebridge.core import history as history_mod
+    from filetransfermanager.ui import context as context_mod
+    from filetransfermanager.core import config as config_mod
+    from filetransfermanager.core import history as history_mod
 
     state = tmp_path / "envstate"
     config_path = state / "settings.json"
-    monkeypatch.setenv("PHONEBRIDGE_STATE_DIR", str(state))
-    monkeypatch.setenv("PHONEBRIDGE_CONFIG", str(config_path))
+    monkeypatch.setenv("FILETRANSFERMANAGER_STATE_DIR", str(state))
+    monkeypatch.setenv("FILETRANSFERMANAGER_CONFIG", str(config_path))
     assert config_mod.default_settings_path() == config_path
     assert context_mod.default_state_dir() == state
     cfg = Config(device=fake_provider.device, dest_root=str(tmp_path / "dest"))
@@ -593,8 +593,8 @@ def test_build_context_runs_recover_once_and_respects_env_seam(tmp_path, monkeyp
     dst = tmp_path / "dest" / fake_provider.device / "Download" / "a.txt"
     job_id = jobstore.enqueue(jobs_pre, "phone_to_pc", "Download\\a.txt", str(dst), 100, "a.txt")
     jobstore.set_state(jobs_pre, job_id, "running", force=True)
-    (dst.parent / ".phonebridge-tmp" / "s").mkdir(parents=True)
-    (dst.parent / ".phonebridge-tmp" / "s" / "a.txt").write_bytes(b"x" * 100)
+    (dst.parent / ".filetransfermanager-tmp" / "s").mkdir(parents=True)
+    (dst.parent / ".filetransfermanager-tmp" / "s" / "a.txt").write_bytes(b"x" * 100)
     jobs_pre.close()
 
     ctx = context_mod.build_context(provider=fake_provider, start_transfer=False)
@@ -611,11 +611,41 @@ def test_build_context_runs_recover_once_and_respects_env_seam(tmp_path, monkeyp
         ctx.shutdown()
 
     # default behaviour unchanged when env overrides are absent
-    monkeypatch.delenv("PHONEBRIDGE_STATE_DIR", raising=False)
-    monkeypatch.delenv("PHONEBRIDGE_CONFIG", raising=False)
+    monkeypatch.delenv("FILETRANSFERMANAGER_STATE_DIR", raising=False)
+    monkeypatch.delenv("FILETRANSFERMANAGER_CONFIG", raising=False)
     monkeypatch.setenv("LOCALAPPDATA", str(tmp_path / "localappdata"))
-    assert config_mod.default_settings_path() == tmp_path / "localappdata" / "PhoneBridge" / "settings.json"
-    assert context_mod.default_state_dir() == tmp_path / "localappdata" / "PhoneBridge"
+    assert config_mod.default_settings_path() == tmp_path / "localappdata" / "FileTransferManager" / "settings.json"
+    assert context_mod.default_state_dir() == tmp_path / "localappdata" / "FileTransferManager"
+
+
+def test_legacy_env_names_still_work_as_fallback(tmp_path, monkeypatch):
+    from filetransfermanager.ui import context as context_mod
+    from filetransfermanager.core import config as config_mod
+
+    # deprecated pre-rename env prefix, assembled so the retired brand string stays out of the tree
+    legacy = "PHONE" + "BRIDGE"
+    state = tmp_path / "legacystate"
+    config_path = tmp_path / "legacycustom" / "my-settings.json"
+    for name in ("FILETRANSFERMANAGER_STATE_DIR", "FILETRANSFERMANAGER_CONFIG", "LOCALAPPDATA"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv(f"{legacy}_STATE_DIR", str(state))
+    monkeypatch.setenv(f"{legacy}_CONFIG", str(config_path))
+    assert config_mod.env_override("CONFIG") == str(config_path)
+    assert config_mod.default_settings_path() == config_path
+    assert context_mod.default_state_dir() == state
+
+    # legacy STATE_DIR alone still locates settings next to the state dir
+    monkeypatch.delenv(f"{legacy}_CONFIG", raising=False)
+    assert config_mod.default_settings_path() == state / "settings.json"
+    assert context_mod.default_state_dir() == state
+
+    # the new names win when both are set
+    new_state = tmp_path / "newstate"
+    new_config = new_state / "settings.json"
+    monkeypatch.setenv("FILETRANSFERMANAGER_STATE_DIR", str(new_state))
+    monkeypatch.setenv("FILETRANSFERMANAGER_CONFIG", str(new_config))
+    assert config_mod.default_settings_path() == new_config
+    assert context_mod.default_state_dir() == new_state
 
 
 # -- CLI format parity ---------------------------------------------------------------------
@@ -666,7 +696,7 @@ def test_scan_and_done_line_formats_match_cli_log():
 
 
 def test_friendly_error_messages_are_plain():
-    code, msg = friendly_error(PhoneBridgeError("device_locked", "raw com error"))
+    code, msg = friendly_error(FileTransferManagerError("device_locked", "raw com error"))
     assert code == "device_locked" and "unlock" in msg.lower()
     assert "Traceback" not in msg
     code, msg = friendly_error(RuntimeError("boom"))

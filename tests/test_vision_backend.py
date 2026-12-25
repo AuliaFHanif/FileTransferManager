@@ -20,9 +20,9 @@ from pathlib import Path
 import pytest
 from PIL import Image
 
-from phonebridge.core.taxonomy import SYSTEM_PROMPT, USER_PROMPT, build_prompt_text
-from phonebridge.services import vision
-from phonebridge.services.vision import (
+from filetransfermanager.core.taxonomy import SYSTEM_PROMPT, USER_PROMPT, build_prompt_text
+from filetransfermanager.services import vision
+from filetransfermanager.services.vision import (
     CREATE_NO_WINDOW,
     FakeVlmBackend,
     LlamaServerBackend,

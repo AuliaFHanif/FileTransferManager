@@ -5,11 +5,11 @@ import json
 
 from PySide6.QtCore import QObject, Signal
 
-from phonebridge.core import history
-from phonebridge.core.config import Config, load as load_config, save as save_config
-from phonebridge.services.transfer import TransferService
-from phonebridge.ui.context import AppContext
-from phonebridge.ui.main_window import MainWindow
+from filetransfermanager.core import history
+from filetransfermanager.core.config import Config, load as load_config, save as save_config
+from filetransfermanager.services.transfer import TransferService
+from filetransfermanager.ui.context import AppContext
+from filetransfermanager.ui.main_window import MainWindow
 
 
 class FakeTray(QObject):
@@ -122,7 +122,7 @@ def test_tray_menu_actions_exist_and_are_wired(qtbot, tmp_path, fake_provider, i
         assert tray.visible is True
         assert tray.menu is window.tray.menu
         texts = [a.text() for a in tray.menu.actions()]
-        assert texts[0] == "Open PhoneBridge"
+        assert texts[0] == "Open FileTransferManager"
         assert texts[1] == "Sync now"
         assert texts[-1] == "Quit"
         assert window.tray.status_action in tray.menu.actions()
@@ -130,7 +130,7 @@ def test_tray_menu_actions_exist_and_are_wired(qtbot, tmp_path, fake_provider, i
         assert "not connected" in window.tray.status_action.text()
         assert tray.icon is not None and not tray.icon.isNull()
 
-        # Open PhoneBridge shows/raises the hidden window.
+        # Open FileTransferManager shows/raises the hidden window.
         window.show()
         window.hide()
         window.tray.open_action.trigger()
@@ -157,7 +157,7 @@ def test_close_hides_to_tray_once_persists_flag_and_quit_really_closes(
     assert window._closing is False
     assert calls == []                          # ctx.shutdown NOT called
     hint = [m for m in tray.messages if "still running in the tray" in m[1]]
-    assert len(hint) == 1 and hint[0][0] == "PhoneBridge"
+    assert len(hint) == 1 and hint[0][0] == "FileTransferManager"
     state = json.loads((tmp_path / "ui_state.json").read_text(encoding="utf-8"))
     assert state.get("tray_hint_shown") is True
 
@@ -220,7 +220,7 @@ def test_tray_quit_while_hidden_actually_exits_event_loop(qtbot, tmp_path, fake_
 def test_batch_finish_toast_and_history_for_fast_jobs_with_real_poller(
         qtbot, tmp_path, inventory_conn, jobstore_conn):
     """M1 regression: fast jobs finishing between 250 ms polls still toast + write history."""
-    from phonebridge.mtp.fake import FakeProvider
+    from filetransfermanager.mtp.fake import FakeProvider
 
     provider = FakeProvider([("Download\\f0.bin", 100), ("Download\\f1.bin", 200),
                              ("Download\\f2.bin", 300)])
@@ -254,7 +254,7 @@ def test_pause_mid_batch_no_false_finish_then_one_finish_after_resume(
         qtbot, tmp_path, inventory_conn, jobstore_conn):
     """M2 regression: paused jobs are not 'finished'; resume -> exactly one finish toast."""
     import threading
-    from phonebridge.mtp.fake import FakeProvider
+    from filetransfermanager.mtp.fake import FakeProvider
 
     class GatedProvider(FakeProvider):
         def __init__(self, entries):

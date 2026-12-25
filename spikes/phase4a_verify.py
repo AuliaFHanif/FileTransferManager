@@ -1,6 +1,6 @@
 """Phase 4a live verification (plan item 9) — drives the real UI action path against the
 real A34 over ShellComProvider. NEVER writes into D:\\Synology-Filtered or C:\\Users\\fhani\\Documents\\Code\\SynologyInterface\\legacy\\PhoneSync.
-All phone artifacts are phonebridge_p4_* and are deleted before this script exits.
+All phone artifacts are filetransfermanager_p4_* and are deleted before this script exits.
 
 Run with the normal Windows Qt platform (no QT_QPA_PLATFORM override) for real-font screenshots
 (review finding 10) — this briefly shows a real window on the desktop.
@@ -20,13 +20,13 @@ sys.path.insert(0, str(SRC))
 from PySide6.QtCore import QEventLoop, QTimer  # noqa: E402
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from phonebridge.core.config import Config  # noqa: E402
-from phonebridge.core import inventory, jobstore  # noqa: E402
-from phonebridge.mtp.shell_com import ShellComProvider  # noqa: E402
-from phonebridge.services.transfer import TransferService  # noqa: E402
-from phonebridge.ui.app import create_app  # noqa: E402
-from phonebridge.ui.context import AppContext  # noqa: E402
-from phonebridge.ui.main_window import MainWindow  # noqa: E402
+from filetransfermanager.core.config import Config  # noqa: E402
+from filetransfermanager.core import inventory, jobstore  # noqa: E402
+from filetransfermanager.mtp.shell_com import ShellComProvider  # noqa: E402
+from filetransfermanager.services.transfer import TransferService  # noqa: E402
+from filetransfermanager.ui.app import create_app  # noqa: E402
+from filetransfermanager.ui.context import AppContext  # noqa: E402
+from filetransfermanager.ui.main_window import MainWindow  # noqa: E402
 
 SCRATCH = Path(r"C:\Users\fhani\AppData\Local\hermes\cache\scratch")
 TMP = Path(__file__).resolve().parent / "tmp" / "phase4a"
@@ -116,7 +116,7 @@ def main() -> int:
 
         # --- (b) 1 generated PC file -> phone Download, via the same button slot -----------
         hexid = secrets.token_hex(4)
-        up_name = f"phonebridge_p4_{hexid}.txt"
+        up_name = f"filetransfermanager_p4_{hexid}.txt"
         up_path = pc_upload_src / up_name
         up_path.write_text("phase4a verification file\n" * 50, encoding="utf-8")
         up_size = up_path.stat().st_size
@@ -159,7 +159,7 @@ def main() -> int:
         results["screenshots"] = shots
 
         # --- (d) UI responsiveness during a 50 MB PC -> phone upload -------------------------
-        big_name = f"phonebridge_p4_big_{secrets.token_hex(4)}.bin"
+        big_name = f"filetransfermanager_p4_big_{secrets.token_hex(4)}.bin"
         big_path = pc_upload_src / big_name
         with big_path.open("wb") as fh:
             fh.write(os.urandom(1024 * 1024))

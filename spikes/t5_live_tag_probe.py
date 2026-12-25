@@ -31,17 +31,17 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
-from phonebridge.core import tagsdb  # noqa: E402
-from phonebridge.core.taxonomy import (  # noqa: E402
+from filetransfermanager.core import tagsdb  # noqa: E402
+from filetransfermanager.core.taxonomy import (  # noqa: E402
     CATEGORY_KEYS,
     PROMPT_VERSION,
     build_messages,
     parse_analysis,
 )
-from phonebridge.services import tagger, vision  # noqa: E402
-from phonebridge.services.media_index import image_dims, iter_image_files  # noqa: E402
-from phonebridge.services.tagger import TaggerService  # noqa: E402
-from phonebridge.services.vision import (  # noqa: E402
+from filetransfermanager.services import tagger, vision  # noqa: E402
+from filetransfermanager.services.media_index import image_dims, iter_image_files  # noqa: E402
+from filetransfermanager.services.tagger import TaggerService  # noqa: E402
+from filetransfermanager.services.vision import (  # noqa: E402
     LlamaServerBackend,
     ServerManager,
     data_uri,

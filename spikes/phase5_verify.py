@@ -12,13 +12,13 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parents[1] / "src"
 sys.path.insert(0, str(SRC))
 
-from phonebridge.core import inventory, jobstore  # noqa: E402
-from phonebridge.core.config import Config  # noqa: E402
-from phonebridge.mtp.fake import FakeProvider  # noqa: E402
-from phonebridge.services.transfer import TransferService  # noqa: E402
-from phonebridge.ui.app import create_app  # noqa: E402
-from phonebridge.ui.context import AppContext  # noqa: E402
-from phonebridge.ui.main_window import MainWindow  # noqa: E402
+from filetransfermanager.core import inventory, jobstore  # noqa: E402
+from filetransfermanager.core.config import Config  # noqa: E402
+from filetransfermanager.mtp.fake import FakeProvider  # noqa: E402
+from filetransfermanager.services.transfer import TransferService  # noqa: E402
+from filetransfermanager.ui.app import create_app  # noqa: E402
+from filetransfermanager.ui.context import AppContext  # noqa: E402
+from filetransfermanager.ui.main_window import MainWindow  # noqa: E402
 
 SCRATCH = Path(r"C:\Users\fhani\AppData\Local\hermes\cache\scratch")
 TMP = Path(__file__).resolve().parent / "tmp" / "phase5_verify"
@@ -37,8 +37,8 @@ class SlowFakeProvider(FakeProvider):
         for _ in range(4):
             time.sleep(0.045)
             if cancel.is_set():
-                from phonebridge.core.errors import PhoneBridgeError
-                raise PhoneBridgeError("cancelled")
+                from filetransfermanager.core.errors import FileTransferManagerError
+                raise FileTransferManagerError("cancelled")
             done = min(expected, done + chunk)
             progress(done, expected)
         dest.write_bytes(b"x" * expected)

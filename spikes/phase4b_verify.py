@@ -19,16 +19,16 @@ sys.path.insert(0, str(SRC))
 from PySide6.QtCore import QItemSelectionModel, QTimer, Qt  # noqa: E402
 from PySide6.QtGui import QColor, QFont, QImage, QLinearGradient, QPainter  # noqa: E402
 
-from phonebridge.core.config import Config  # noqa: E402
-from phonebridge.core import inventory, jobstore  # noqa: E402
-from phonebridge.core.errors import PhoneBridgeError  # noqa: E402
-from phonebridge.mtp.base import norm_rel  # noqa: E402
-from phonebridge.mtp.fake import FakeProvider  # noqa: E402
-from phonebridge.services.transfer import TransferService  # noqa: E402
-from phonebridge.ui.app import create_app  # noqa: E402
-from phonebridge.ui.context import AppContext  # noqa: E402
-from phonebridge.ui.main_window import MainWindow  # noqa: E402
-from phonebridge.ui.thumbs import ThumbnailProvider, ThumbnailStore, kind_pixmap  # noqa: E402
+from filetransfermanager.core.config import Config  # noqa: E402
+from filetransfermanager.core import inventory, jobstore  # noqa: E402
+from filetransfermanager.core.errors import FileTransferManagerError  # noqa: E402
+from filetransfermanager.mtp.base import norm_rel  # noqa: E402
+from filetransfermanager.mtp.fake import FakeProvider  # noqa: E402
+from filetransfermanager.services.transfer import TransferService  # noqa: E402
+from filetransfermanager.ui.app import create_app  # noqa: E402
+from filetransfermanager.ui.context import AppContext  # noqa: E402
+from filetransfermanager.ui.main_window import MainWindow  # noqa: E402
+from filetransfermanager.ui.thumbs import ThumbnailProvider, ThumbnailStore, kind_pixmap  # noqa: E402
 
 SCRATCH = Path(r"C:\Users\fhani\AppData\Local\hermes\cache\scratch")
 TMP = Path(__file__).resolve().parent / "tmp" / "phase4b"
@@ -93,7 +93,7 @@ class ImageFakeProvider(FakeProvider):
                 # Simulate a phone image that cannot be decoded (corrupt / HEIC without decoder).
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 dest.write_bytes(b"x" * min(64, expected))
-                raise PhoneBridgeError("size_mismatch", "simulated junk payload", True)
+                raise FileTransferManagerError("size_mismatch", "simulated junk payload", True)
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(data)
             progress(expected, expected)
@@ -301,7 +301,7 @@ def main() -> int:
     # --- live phone thumbnail (real A34) ---------------------------------------------------
     live_result: dict = {"status": "skipped"}
     try:
-        from phonebridge.mtp.shell_com import ShellComProvider
+        from filetransfermanager.mtp.shell_com import ShellComProvider
 
         real = ShellComProvider(DEVICE)
         try:
@@ -313,7 +313,7 @@ def main() -> int:
                 for folder in ("Download", "DCIM\\Camera", "Pictures"):
                     try:
                         rows = real.list_dir(folder)
-                    except PhoneBridgeError:
+                    except FileTransferManagerError:
                         continue
                     for row in rows:
                         if row.is_dir:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T0 spike — benchmark a local VLM (llama-server + GGUF + mmproj) on real PhoneBridge images.
+"""T0 spike — benchmark a local VLM (llama-server + GGUF + mmproj) on real FileTransferManager images.
 
 Not product code: the prompt string and parser here are the T1 prototype of
 `core/taxonomy.py` (prompt v1, strict JSON parse/validate/alias/normalize).

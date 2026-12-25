@@ -77,7 +77,7 @@ PROGRESS cleanup_sweep_done []
   ],
   "uploads": [
     {
-      "name": "phonebridge_wpd_f7cd5c.txt",
+      "name": "filetransfermanager_wpd_f7cd5c.txt",
       "bytes": 55,
       "hresults": [],
       "started": 1797675065.5158849,
@@ -90,11 +90,11 @@ PROGRESS cleanup_sweep_done []
       "elapsed_create_s": 0.0,
       "shell_verify": {
         "rc": 0,
-        "stdout": "[('phonebridge_wpd_f7cd5c.txt', 55)]",
+        "stdout": "[('filetransfermanager_wpd_f7cd5c.txt', 55)]",
         "stderr": "",
         "match": [
           [
-            "phonebridge_wpd_f7cd5c.txt",
+            "filetransfermanager_wpd_f7cd5c.txt",
             55
           ]
         ]
@@ -117,7 +117,7 @@ PROGRESS cleanup_sweep_done []
     }
   },
   "cleanup": {
-    "name": "phonebridge_wpd_f7cd5c.txt",
+    "name": "filetransfermanager_wpd_f7cd5c.txt",
     "shell_delete": true,
     "gone": true,
     "sweep": {

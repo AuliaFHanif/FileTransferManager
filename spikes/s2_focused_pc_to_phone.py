@@ -4,10 +4,10 @@ import pythoncom, win32com.client
 
 PROJECT=Path(__file__).resolve().parents[1]
 TMP=PROJECT/'spikes'/'tmp'
-TEST=TMP/'phonebridge_spike.txt'
+TEST=TMP/'filetransfermanager_spike.txt'
 PNG=TMP/'名刺(他人)-Aulia Farhan Hanif.png'
 OUT=PROJECT/'spikes'/'s2_result.json'
-TEST.write_bytes(b'PhoneBridge MTP spike\n')
+TEST.write_bytes(b'FileTransferManager MTP spike\n')
 
 pythoncom.CoInitialize()
 sh=win32com.client.gencache.EnsureDispatch('Shell.Application')
@@ -27,14 +27,14 @@ def dy(item):
     return win32com.client.Dispatch(item._oleobj_)
 
 # Create fresh test folder.
-folder2=byname(sf.Items(),'PhoneBridgeTest2')
-folder_create={'method':"storageFolder.NewFolder('PhoneBridgeTest2')",'success':False}
+folder2=byname(sf.Items(),'FileTransferManagerTest2')
+folder_create={'method':"storageFolder.NewFolder('FileTransferManagerTest2')",'success':False}
 if not folder2:
     start=time.perf_counter()
     try:
-        sf.NewFolder('PhoneBridgeTest2')
+        sf.NewFolder('FileTransferManagerTest2')
         time.sleep(3)
-        folder2=byname(sf.Items(),'PhoneBridgeTest2')
+        folder2=byname(sf.Items(),'FileTransferManagerTest2')
         folder_create.update(success=bool(folder2),seconds=round(time.perf_counter()-start,3))
     except Exception as ex:
         folder_create.update(success=False,error=repr(ex))
@@ -46,7 +46,7 @@ download_folder=dy(sh.NameSpace(download))
 test2_folder=dy(sh.NameSpace(folder2)) if folder2 else None
 
 pcdir=sh.NameSpace(str(TMP))
-pcfile=dy(pcdir.ParseName('phonebridge_spike.txt'))
+pcfile=dy(pcdir.ParseName('filetransfermanager_spike.txt'))
 
 
 def listing(folder):
@@ -93,7 +93,7 @@ for label,arg,target in (
         call='target.CopyHere(..., 0x14)'
         error=repr(ex)
     pol=poll(target,{TEST.name,PNG.name},90)
-    attempts.append({'id':label,'target':'PhoneBridgeTest2' if target is test2_folder else 'Download','exact_call':call,
+    attempts.append({'id':label,'target':'FileTransferManagerTest2' if target is test2_folder else 'Download','exact_call':call,
                      'argument':str(arg),'wait_seconds':pol['wait_seconds'],'success':bool(pol['appeared']),
                      'appeared':pol['appeared'],'before':before,'after':pol['after'],'error':error})
 
@@ -109,16 +109,16 @@ if dev:
  root=sh.NameSpace(dev); st=next((root.Items().Item(i) for i in range(root.Items().Count) if root.Items().Item(i).Name=="Internal storage"),None); sf=sh.NameSpace(st)
  dl=next((sf.Items().Item(i) for i in range(sf.Items().Count) if sf.Items().Item(i).Name=="Download"),None); pf=sh.NameSpace(dl)
  local=sh.NameSpace(r"C:\Users\fhani\Documents\Code\FileTransferManager\spikes\tmp")
- fi=win32com.client.Dispatch(local.ParseName("phonebridge_spike.txt")._oleobj_) if local.ParseName("phonebridge_spike.txt") else None
+ fi=win32com.client.Dispatch(local.ParseName("filetransfermanager_spike.txt")._oleobj_) if local.ParseName("filetransfermanager_spike.txt") else None
  before={pf.Items().Item(i).Name for i in range(pf.Items().Count)}
  flag=int(sys.argv[1])
- try: pf.CopyHere(r"C:\Users\fhani\Documents\Code\FileTransferManager\spikes\tmp\phonebridge_spike.txt",flag); out["return"]="returned"
+ try: pf.CopyHere(r"C:\Users\fhani\Documents\Code\FileTransferManager\spikes\tmp\filetransfermanager_spike.txt",flag); out["return"]="returned"
  except Exception as ex: out["return"]="error:"+repr(ex)
  deadline=time.time()+60
  while time.time()<deadline:
   now={pf.Items().Item(i).Name for i in range(pf.Items().Count)}
   new=now-before
-  if "phonebridge_spike.txt" in now:
+  if "filetransfermanager_spike.txt" in now:
    out["appeared"]=sorted(now); break
   time.sleep(.5)
  out["before_count"]=len(before); out["after_count"]=len(now)
@@ -170,7 +170,7 @@ if dev:
  out['verbs']=verbs
  deadline=time.time()+60
  while time.time()<deadline:
-  if any(pf.Items().Item(i).Name=='phonebridge_spike.txt' for i in range(pf.Items().Count)): out['appeared']=True; break
+  if any(pf.Items().Item(i).Name=='filetransfermanager_spike.txt' for i in range(pf.Items().Count)): out['appeared']=True; break
   time.sleep(.5)
 print(json.dumps(out))
 '''
@@ -184,13 +184,13 @@ except Exception as ex:
 
 # Rename anything newly created in the Download/test2 folder.
 rename=[]
-for target_label,target in [('Download',download_folder),('PhoneBridgeTest2',test2_folder)]:
+for target_label,target in [('Download',download_folder),('FileTransferManagerTest2',test2_folder)]:
     if not target:
         continue
-    for desired in ('phonebridge_spike.txt','名刺(他人)-Aulia Farhan Hanif.png'):
+    for desired in ('filetransfermanager_spike.txt','名刺(他人)-Aulia Farhan Hanif.png'):
         item=next((dy(target.Items().Item(i)) for i in range(target.Items().Count) if getattr(target.Items().Item(i),'Name','')==desired),None)
         if item:
-            new='phonebridge_spike_renamed.txt' if desired=='phonebridge_spike.txt' else 'phonebridge_png_renamed.png'
+            new='filetransfermanager_spike_renamed.txt' if desired=='filetransfermanager_spike.txt' else 'filetransfermanager_png_renamed.png'
             try:
                 item.Name=new
                 time.sleep(1)
@@ -202,8 +202,8 @@ for target_label,target in [('Download',download_folder),('PhoneBridgeTest2',tes
 # Cleanup all created names with dynamic InvokeVerb(Delete).
 cleanup=[]
 for target_label,target,names in (
-    ('Download',download_folder,['phonebridge_spike.txt','phonebridge_spike_renamed.txt','名刺(他人)-Aulia Farhan Hanif.png','phonebridge_png_renamed.png']),
-    ('PhoneBridgeTest2',test2_folder,['phonebridge_spike.txt','phonebridge_spike_renamed.txt','名刺(他人)-Aulia Farhan Hanif.png','phonebridge_png_renamed.png']),
+    ('Download',download_folder,['filetransfermanager_spike.txt','filetransfermanager_spike_renamed.txt','名刺(他人)-Aulia Farhan Hanif.png','filetransfermanager_png_renamed.png']),
+    ('FileTransferManagerTest2',test2_folder,['filetransfermanager_spike.txt','filetransfermanager_spike_renamed.txt','名刺(他人)-Aulia Farhan Hanif.png','filetransfermanager_png_renamed.png']),
 ):
     if not target:
         continue
@@ -224,18 +224,18 @@ for target_label,target,names in (
 # Delete test2 folder.
 if folder2:
     try:
-        dy(folder2).InvokeVerb('Delete'); cleanup.append({'name':'PhoneBridgeTest2','target':'Internal storage','method':"dynamicItem.InvokeVerb('Delete')",'invoked':True})
+        dy(folder2).InvokeVerb('Delete'); cleanup.append({'name':'FileTransferManagerTest2','target':'Internal storage','method':"dynamicItem.InvokeVerb('Delete')",'invoked':True})
     except Exception as ex:
-        cleanup.append({'name':'PhoneBridgeTest2','target':'Internal storage','invoked':False,'error':repr(ex)})
+        cleanup.append({'name':'FileTransferManagerTest2','target':'Internal storage','invoked':False,'error':repr(ex)})
 time.sleep(5)
 # Fresh namespace re-list.
 ns=sh.NameSpace(17); dev=next((ns.Items().Item(i) for i in range(ns.Items().Count) if ns.Items().Item(i).Name=='A34 milik Farhan'),None)
 left=[]
 if dev:
     root=sh.NameSpace(dev); st=byname(root.Items(),'Internal storage'); sf=sh.NameSpace(st)
-    if byname(sf.Items(),'PhoneBridgeTest2'): left.append('Internal storage/PhoneBridgeTest2')
+    if byname(sf.Items(),'FileTransferManagerTest2'): left.append('Internal storage/FileTransferManagerTest2')
     dl=byname(sf.Items(),'Download'); dl_folder=sh.NameSpace(dl)
-    for name in ('phonebridge_spike.txt','phonebridge_spike_renamed.txt','名刺(他人)-Aulia Farhan Hanif.png','phonebridge_png_renamed.png'):
+    for name in ('filetransfermanager_spike.txt','filetransfermanager_spike_renamed.txt','名刺(他人)-Aulia Farhan Hanif.png','filetransfermanager_png_renamed.png'):
         if byname(dl_folder.Items(),name): left.append('Download/'+name)
 
 # Merge focused round into prior result.

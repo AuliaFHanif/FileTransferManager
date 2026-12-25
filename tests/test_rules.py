@@ -6,9 +6,9 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from phonebridge.core.config import Config, load
-from phonebridge.core.models import Class
-from phonebridge.core.rules import (
+from filetransfermanager.core.config import Config, load
+from filetransfermanager.core.models import Class
+from filetransfermanager.core.rules import (
     ALLOW_LIST, EXT_GROUPS, KEEP_EXTS, classify, classify_kind,
     folder_allowed, is_n_variant,
 )

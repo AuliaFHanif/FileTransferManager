@@ -35,7 +35,7 @@ FOLDER=comtypes.GUID('{27E2E392-A111-48E0-AB0C-E17705A05F85}'); STORAGE=comtypes
 for did in setupapi_device_paths():
     candidate=comtypes.client.CreateObject(api.PortableDevice,interface=api.IPortableDevice)
     vals=comtypes.client.CreateObject(types.PortableDeviceValues,interface=api.IPortableDeviceValues)
-    vals.SetStringValue(key(api,FMT_CLIENT,2),'PhoneBridge probe'); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,3),0); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,4),1); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,5),0); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,8),0x80000000|0x40000000)
+    vals.SetStringValue(key(api,FMT_CLIENT,2),'FileTransferManager probe'); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,3),0); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,4),1); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,5),0); vals.SetUnsignedIntegerValue(key(api,FMT_CLIENT,8),0x80000000|0x40000000)
     try:
         candidate.Open(did,vals)
         friendly=''
@@ -88,8 +88,8 @@ def snapshot():
         parent=safe_string(pv,kp)
         out[oid]=(unicodedata.normalize('NFC',name),size,parent)
     return out
-before=snapshot(); print('BASELINE_COUNT',len(before)); print('BASELINE_PHONEBRIDGE',[k+'=>'+repr(v) for k,v in before.items() if v[0].startswith('phonebridge_')])
-name='phonebridge_wpd_'+uuid.uuid4().hex[:8]+'.bin'; payload=b'probe'
+before=snapshot(); print('BASELINE_COUNT',len(before)); print('BASELINE_FILETRANSFERMANAGER',[k+'=>'+repr(v) for k,v in before.items() if v[0].startswith('filetransfermanager_')])
+name='filetransfermanager_wpd_'+uuid.uuid4().hex[:8]+'.bin'; payload=b'probe'
 vals=comtypes.client.CreateObject(types.PortableDeviceValues,interface=api.IPortableDeviceValues)
 vals.SetStringValue(kp,folder); vals.SetStringValue(kn,name); vals.SetStringValue(ko,name); vals.SetGuidValue(kt,FILE); vals.SetUnsignedLargeIntegerValue(ks,len(payload))
 unknown,optimal,*rest=content.CreateObjectWithPropertiesAndData(vals,0)
@@ -127,7 +127,7 @@ try:
     dev.Close(); print('DEVICE_CLOSED')
 except Exception as exc: print('CLOSE_FAIL',repr(exc))
 
-cp=subprocess.run([VENV,'-c',"from phonebridge.mtp.shell_com import ShellComProvider; p=ShellComProvider('A34 milik Farhan'); p.delete_on_phone('Download\\\\"+name+"')"],cwd=PROJECT,text=True,capture_output=True,timeout=90)
+cp=subprocess.run([VENV,'-c',"from filetransfermanager.mtp.shell_com import ShellComProvider; p=ShellComProvider('A34 milik Farhan'); p.delete_on_phone('Download\\\\"+name+"')"],cwd=PROJECT,text=True,capture_output=True,timeout=90)
 print('SHELL_DELETE_RC',cp.returncode); print('SHELL_DELETE_OUT',cp.stdout.strip(),cp.stderr.strip())
-cp=subprocess.run([VENV,'-c',"from phonebridge.mtp.shell_com import ShellComProvider; p=ShellComProvider('A34 milik Farhan'); print([e.name for e in p.list_dir('Download') if e.name.startswith('phonebridge_wpd_')])"],cwd=PROJECT,text=True,capture_output=True,timeout=90)
+cp=subprocess.run([VENV,'-c',"from filetransfermanager.mtp.shell_com import ShellComProvider; p=ShellComProvider('A34 milik Farhan'); print([e.name for e in p.list_dir('Download') if e.name.startswith('filetransfermanager_wpd_')])"],cwd=PROJECT,text=True,capture_output=True,timeout=90)
 print('CLEAN_LEFTOVERS',cp.stdout.strip())

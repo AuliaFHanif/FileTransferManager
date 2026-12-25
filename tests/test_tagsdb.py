@@ -9,9 +9,9 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core import tagsdb
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.core.taxonomy import Analysis
+from filetransfermanager.core import tagsdb
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.core.taxonomy import Analysis
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -100,7 +100,7 @@ def test_connect_creates_schema_indexes_wal_and_is_cross_thread_usable(tmp_path)
 def test_corrupt_db_is_renamed_then_recreated(tmp_path):
     path = tmp_path / "tags.db"
     path.write_bytes(b"not sqlite\x00garbage")
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         tagsdb.connect(path)
     assert exc.value.code == "db_corrupt"
     corrupt = list(tmp_path.glob("tags.db.corrupt-*"))
@@ -812,7 +812,7 @@ def test_connect_on_directory_path_raises_db_invalid_and_renames_nothing(tmp_pat
     target = tmp_path / "dir.db"
     target.mkdir()
     (target / "marker.txt").write_text("keep me")
-    with pytest.raises(PhoneBridgeError) as exc:
+    with pytest.raises(FileTransferManagerError) as exc:
         tagsdb.connect(target)
     assert exc.value.code == "db_invalid"
     assert target.is_dir() and (target / "marker.txt").read_text() == "keep me"
@@ -1107,8 +1107,8 @@ def test_mark_stale_and_stale_save_preserve_columns_and_effective_tags(conn, tmp
 # Qt-free contract
 # ---------------------------------------------------------------------------
 def test_core_tag_modules_are_qt_free():
-    for rel in ("src/phonebridge/core/taxonomy.py", "src/phonebridge/core/tagsdb.py",
-                "src/phonebridge/services/media_index.py"):
+    for rel in ("src/filetransfermanager/core/taxonomy.py", "src/filetransfermanager/core/tagsdb.py",
+                "src/filetransfermanager/services/media_index.py"):
         source = (REPO_ROOT / rel).read_text(encoding="utf-8")
         assert "PySide6" not in source, rel
         assert "from PyQt" not in source, rel

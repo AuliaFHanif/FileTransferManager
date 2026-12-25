@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from PySide6.QtCore import Qt
 
-from phonebridge.ui.models import InventoryTableModel, SimpleFileTableModel, format_size
+from filetransfermanager.ui.models import InventoryTableModel, SimpleFileTableModel, format_size
 from conftest import seed_inventory
 
 

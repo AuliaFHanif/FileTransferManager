@@ -18,18 +18,18 @@ from pathlib import Path
 import pytest
 from PIL import Image
 
-from phonebridge.core import tagsdb
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.core.taxonomy import (
+from filetransfermanager.core import tagsdb
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.core.taxonomy import (
     CATEGORY_KEYS,
     PROMPT_VERSION,
     build_messages,
     parse_analysis,
 )
-from phonebridge.services import tagger
-from phonebridge.services.media_index import IndexStats, index_dest
-from phonebridge.services.tagger import REPAIR_PROMPT, RATE_WINDOW, TaggerService
-from phonebridge.services.vision import (
+from filetransfermanager.services import tagger
+from filetransfermanager.services.media_index import IndexStats, index_dest
+from filetransfermanager.services.tagger import REPAIR_PROMPT, RATE_WINDOW, TaggerService
+from filetransfermanager.services.vision import (
     FakeVlmBackend,
     PreviewError,
     VlmError,
@@ -760,7 +760,7 @@ def test_single_mode_validation_and_filtering(conn, root, monkeypatch):
     # start() returned without touching the DB: no file_row call from the caller's thread
     assert threads == []
     assert service.wait_idle(5) is True
-    assert threads and all(name == "PhoneBridge-Tagger" for name in threads), threads
+    assert threads and all(name == "FileTransferManager-Tagger" for name in threads), threads
     snap = service.snapshot()
     assert snap["phase"] == "failed" and snap["error_kind"] == "unknown_rel"
     assert "DCIM\\Camera\\missing.jpg" in snap["error_detail"]
@@ -1298,7 +1298,7 @@ def test_db_locked_in_constructor_raises_clear_error(tmp_path):
     other = sqlite3.connect(str(db_path))
     other.execute("BEGIN IMMEDIATE")
     try:
-        with pytest.raises(PhoneBridgeError) as info:
+        with pytest.raises(FileTransferManagerError) as info:
             TaggerService(conn, tmp_path, FakeVlmBackend())
         assert info.value.code == "db_locked"
         assert "locked" in str(info.value)
@@ -1397,7 +1397,7 @@ def test_on_item_callback_exception_does_not_break_run(conn, root):
 # best-effort progress writes + no run_id=None history (L6)
 # ---------------------------------------------------------------------------
 def _tagger_thread_names() -> list[str]:
-    return [t.name for t in threading.enumerate() if t.name.startswith("PhoneBridge-Tagger")]
+    return [t.name for t in threading.enumerate() if t.name.startswith("FileTransferManager-Tagger")]
 
 
 def _wait_no_tagger_threads(timeout: float = 2.0) -> list[str]:

@@ -1,5 +1,5 @@
 """Phase 5 crash-test harness: builds the PRODUCTION context (build_context) pointed at a temp
-state/settings dir through PHONEBRIDGE_STATE_DIR / PHONEBRIDGE_CONFIG, scans Download
+state/settings dir through FILETRANSFERMANAGER_STATE_DIR / FILETRANSFERMANAGER_CONFIG, scans Download
 (scan_subpath='Download') and runs a real phone->PC sync into the configured temp dest_root.
 
 Usage:
@@ -18,7 +18,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parents[1] / "src"
 sys.path.insert(0, str(SRC))
 
-from phonebridge.ui.context import build_context  # noqa: E402
+from filetransfermanager.ui.context import build_context  # noqa: E402
 
 SCAN_SUBPATH = "Download"
 
@@ -31,8 +31,8 @@ def atomic_write(path: Path, data: str) -> None:
 
 def main() -> int:
     resume = "--resume" in sys.argv
-    if not os.environ.get("PHONEBRIDGE_STATE_DIR") or not os.environ.get("PHONEBRIDGE_CONFIG"):
-        print("PHONEBRIDGE_STATE_DIR and PHONEBRIDGE_CONFIG must be set", file=sys.stderr)
+    if not os.environ.get("FILETRANSFERMANAGER_STATE_DIR") or not os.environ.get("FILETRANSFERMANAGER_CONFIG"):
+        print("FILETRANSFERMANAGER_STATE_DIR and FILETRANSFERMANAGER_CONFIG must be set", file=sys.stderr)
         return 2
     ctx = build_context()
     state = Path(ctx.state_dir)

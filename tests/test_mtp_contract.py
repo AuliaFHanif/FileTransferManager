@@ -10,9 +10,9 @@ from threading import Event
 
 import pytest
 
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.core.inventory import connect, scan_phone, counts_by_cls, keep_stats
-from phonebridge.mtp.shell_com import ShellComProvider
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.core.inventory import connect, scan_phone, counts_by_cls, keep_stats
+from filetransfermanager.mtp.shell_com import ShellComProvider
 
 DEVICE = "A34 milik Farhan"
 PROJECT = Path(__file__).resolve().parents[1]
@@ -29,7 +29,7 @@ def live_provider():
                 yield provider
                 provider.close()
                 return
-        except PhoneBridgeError:
+        except FileTransferManagerError:
             pass
         time.sleep(30)
     provider.close()
@@ -70,8 +70,8 @@ def test_full_scan_fixture_parity(live_provider, tmp_path):
             for row in conn.execute("SELECT rel,cls FROM phone_node")}
     fixture = {}
     mismatches = fixture_only = 0
-    from phonebridge.core.models import Class
-    from phonebridge.core.rules import classify, folder_allowed, KEEP_EXTS, is_n_variant
+    from filetransfermanager.core.models import Class
+    from filetransfermanager.core.rules import classify, folder_allowed, KEEP_EXTS, is_n_variant
     with (FIXTURES / "phone_full_scan.tsv").open("r", encoding="utf-8-sig", newline="") as handle:
         for cls_name, rel, size_text, ext in csv.reader(handle, delimiter="\t"):
             key = unicodedata.normalize("NFC", rel).replace("/", "\\").lower().strip("\\")
@@ -126,9 +126,9 @@ def test_phase3_minimal_bidirectional_copy_and_cleanup(live_provider):
     assert out.is_file() and out.stat().st_size == candidate.size
     print(f"P3 phone→PC: name={candidate.name!r} size={candidate.size} seconds={phone_to_pc_s:.3f}")
 
-    test_name = f"phonebridge_p3_{secrets.token_hex(3)}.txt"
+    test_name = f"filetransfermanager_p3_{secrets.token_hex(3)}.txt"
     src = PROJECT / "spikes" / "tmp" / test_name
-    src.write_bytes(b"phonebridge-phase3\n")
+    src.write_bytes(b"filetransfermanager-phase3\n")
     t1 = time.monotonic()
     try:
         live_provider.copy_to_phone(src, "Download", lambda done, total: None, Event())
@@ -148,7 +148,7 @@ def test_phase3_minimal_bidirectional_copy_and_cleanup(live_provider):
     finally:
         try:
             live_provider.delete_on_phone(f"Download\\{test_name}")
-        except PhoneBridgeError as exc:
+        except FileTransferManagerError as exc:
             print(f"P3 cleanup delete attempt: {exc.code}: {exc.detail}")
         except Exception as exc:
             print(f"P3 cleanup delete attempt: exception={exc!r}")
@@ -170,7 +170,7 @@ def test_wpd_upload_roundtrip_sizes_and_cleanup(live_provider):
     sizes = (0, 55, 1024 * 1024, 10 * 1024 * 1024)
     try:
         for index, size in enumerate(sizes):
-            name = f"phonebridge_wpd_{secrets.token_hex(4)}_{index}.bin"
+            name = f"filetransfermanager_wpd_{secrets.token_hex(4)}_{index}.bin"
             src = src_dir / name
             payload = bytes(((i + index * 17) * 31) & 0xff for i in range(size))
             src.write_bytes(payload)
@@ -189,7 +189,7 @@ def test_wpd_upload_roundtrip_sizes_and_cleanup(live_provider):
                 try:
                     live_provider.copy_to_phone(src, "Download", lambda done, total: None, Event(), target_name=name)
                     raise AssertionError("second upload unexpectedly succeeded")
-                except PhoneBridgeError as exc:
+                except FileTransferManagerError as exc:
                     assert exc.code == "target_exists"
                     rows_again = live_provider.list_dir("Download")
                     matches = [r for r in rows_again if r.name == name]
@@ -216,7 +216,7 @@ def test_wpd_upload_roundtrip_sizes_and_cleanup(live_provider):
             except Exception as exc:
                 remaining = [f"re-list failed: {exc!r}"]
             print(f"WPD cleanup: name={name} remaining={remaining}")
-        for path in src_dir.glob("phonebridge_wpd_*"):
+        for path in src_dir.glob("filetransfermanager_wpd_*"):
             try:
                 path.unlink()
             except Exception:

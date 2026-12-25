@@ -1,7 +1,7 @@
 """Phase 5 live kill-mid-sync crash/resume test (marker: phone).
 
 Spawns spikes/phase5_crash_harness.py (production build_context + SyncService) with
-PHONEBRIDGE_STATE_DIR / PHONEBRIDGE_CONFIG pointing at a temp state/settings dir and a temp
+FILETRANSFERMANAGER_STATE_DIR / FILETRANSFERMANAGER_CONFIG pointing at a temp state/settings dir and a temp
 dest_root; scans Download, runs a real phone->PC sync into the temp dest; the parent hard-kills
 the child (taskkill /F) after >= 3 files are copied, checks leftover jobs, then relaunches the
 harness in --resume mode (build_context runs jobstore.recover once + SyncService.resume_pending)
@@ -22,10 +22,10 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core import jobstore
-from phonebridge.core.config import Config, save as save_config
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.shell_com import ShellComProvider
+from filetransfermanager.core import jobstore
+from filetransfermanager.core.config import Config, save as save_config
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.shell_com import ShellComProvider
 
 DEVICE = "A34 milik Farhan"
 PROJECT = Path(__file__).resolve().parents[1]
@@ -42,7 +42,7 @@ def _probe_phone():
             try:
                 if DEVICE in provider.devices():
                     return True
-            except PhoneBridgeError:
+            except FileTransferManagerError:
                 pass
             time.sleep(10)
         return False
@@ -61,8 +61,8 @@ def test_kill_mid_sync_then_resume_no_duplicates(tmp_path):
     config_path = state / "settings.json"
     save_config(cfg, config_path)
     env = dict(os.environ)
-    env["PHONEBRIDGE_STATE_DIR"] = str(state)
-    env["PHONEBRIDGE_CONFIG"] = str(config_path)
+    env["FILETRANSFERMANAGER_STATE_DIR"] = str(state)
+    env["FILETRANSFERMANAGER_CONFIG"] = str(config_path)
     status_path = state / "status.json"
     plan_path = state / "plan.json"
     result_path = state / "result.json"
@@ -137,7 +137,7 @@ def test_kill_mid_sync_then_resume_no_duplicates(tmp_path):
     assert in_flight, f"expected leftover queued/running jobs after kill, states={states}"
     assert done_before >= 3
     staging_leftovers = [p for p in (dest_root / DEVICE).rglob("*")
-                         if ".phonebridge-tmp" in p.parts]
+                         if ".filetransfermanager-tmp" in p.parts]
     timeline.append((time.monotonic() - t0,
                      f"staging paths present after kill: {len(staging_leftovers)}"))
 
@@ -159,7 +159,7 @@ def test_kill_mid_sync_then_resume_no_duplicates(tmp_path):
     dest_dir = dest_root / DEVICE
     files = [p for p in dest_dir.rglob("*") if p.is_file()]
     rels = {str(p.relative_to(dest_dir)).replace("\\", "/").casefold() for p in files}
-    assert not any(".phonebridge-tmp" in p.parts for p in dest_dir.rglob("*")), "staging leftovers"
+    assert not any(".filetransfermanager-tmp" in p.parts for p in dest_dir.rglob("*")), "staging leftovers"
     expected_rel = {rel.replace("\\", "/").casefold() for rel in planned}
     assert rels == expected_rel, f"unexpected dest files: {sorted(rels - expected_rel)[:5]} missing={sorted(expected_rel - rels)[:5]}"
     assert len(files) == len(planned)

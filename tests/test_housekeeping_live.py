@@ -1,4 +1,4 @@
-"""Phase 4b live tests (marker: phone) — housekeeping inside PhoneBridgeTest + real thumbnail."""
+"""Phase 4b live tests (marker: phone) — housekeeping inside FileTransferManagerTest + real thumbnail."""
 from __future__ import annotations
 
 import secrets
@@ -9,8 +9,8 @@ from threading import Event
 
 import pytest
 
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.shell_com import ShellComProvider
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.shell_com import ShellComProvider
 
 DEVICE = "A34 milik Farhan"
 PROJECT = Path(__file__).resolve().parents[1]
@@ -33,7 +33,7 @@ def live_provider():
                 yield provider
                 provider.close()
                 return
-        except PhoneBridgeError:
+        except FileTransferManagerError:
             pass
         time.sleep(10)
     provider.close()
@@ -42,17 +42,17 @@ def live_provider():
 
 @pytest.mark.phone
 def test_phase4b_housekeeping_live(live_provider):
-    """Create PhoneBridgeTest in Download, rename it, upload+delete a tiny file, remove folder.
+    """Create FileTransferManagerTest in Download, rename it, upload+delete a tiny file, remove folder.
 
     Confirms nothing else in Download changed (name set identical before/after) and cleans up
     every test artifact in `finally`.
     """
-    folder = "PhoneBridgeTest"
-    renamed = "PhoneBridgeTest_renamed"
-    name = f"phonebridge_p4b_{secrets.token_hex(4)}.txt"
+    folder = "FileTransferManagerTest"
+    renamed = "FileTransferManagerTest_renamed"
+    name = f"filetransfermanager_p4b_{secrets.token_hex(4)}.txt"
     src = PROJECT / "spikes" / "tmp" / name
     src.parent.mkdir(parents=True, exist_ok=True)
-    src.write_bytes(b"phonebridge phase4b\n")
+    src.write_bytes(b"filetransfermanager phase4b\n")
 
     # Pre-clean leftovers from an earlier interrupted run (only our own exact names).
     initial = _names(live_provider, "Download")
@@ -72,7 +72,7 @@ def test_phase4b_housekeeping_live(live_provider):
         t0 = time.monotonic()
         created = live_provider.ensure_folder(f"Download\\{folder}")
         after_create = _names(live_provider, "Download")
-        assert folder in after_create, "ensure_folder did not create PhoneBridgeTest"
+        assert folder in after_create, "ensure_folder did not create FileTransferManagerTest"
         assert created is True, "ensure_folder reported the fresh folder already existed"
         print(f"Phase4b live new folder: {folder} created={created} seconds={time.monotonic() - t0:.2f}")
 
@@ -103,7 +103,7 @@ def test_phase4b_housekeeping_live(live_provider):
         final_names = _names(live_provider, "Download")
         assert renamed not in final_names and folder not in final_names
         assert name not in final_names
-        assert not any(n.lower().startswith("phonebridge") for n in final_names), sorted(final_names)
+        assert not any(n.lower().startswith("filetransfermanager") for n in final_names), sorted(final_names)
         assert final_names == baseline, (
             f"Download changed outside test items: added={sorted(final_names - baseline)} "
             f"removed={sorted(baseline - final_names)}")
@@ -114,20 +114,20 @@ def test_phase4b_housekeeping_live(live_provider):
         for rel in (f"Download\\{folder}\\{name}", f"Download\\{renamed}\\{name}"):
             try:
                 live_provider.delete_on_phone(rel)
-            except PhoneBridgeError as exc:
+            except FileTransferManagerError as exc:
                 print(f"Phase4b live cleanup file {rel}: {exc.code}")
             except Exception as exc:  # noqa: BLE001
                 print(f"Phase4b live cleanup file {rel}: {exc!r}")
         for rel in (f"Download\\{folder}", f"Download\\{renamed}"):
             try:
                 live_provider.delete_on_phone(rel)
-            except PhoneBridgeError as exc:
+            except FileTransferManagerError as exc:
                 print(f"Phase4b live cleanup folder {rel}: {exc.code}")
             except Exception as exc:  # noqa: BLE001
                 print(f"Phase4b live cleanup folder {rel}: {exc!r}")
         try:
             leftovers = sorted(n for n in _names(live_provider, "Download")
-                               if n in (folder, renamed) or n.lower().startswith("phonebridge_p4b_"))
+                               if n in (folder, renamed) or n.lower().startswith("filetransfermanager_p4b_"))
         except Exception as exc:  # noqa: BLE001
             leftovers = [f"re-list failed: {exc!r}"]
         print(f"Phase4b live cleanup remaining: {leftovers}")
@@ -141,13 +141,13 @@ def test_phase4b_housekeeping_live(live_provider):
 @pytest.mark.phone
 def test_phase4b_live_thumbnail_from_phone(qtbot, live_provider, tmp_path):
     """Fetch a real image from the phone through ThumbnailProvider -> cached 256 px thumbnail."""
-    from phonebridge.ui.thumbs import ThumbnailProvider, ThumbnailStore, thumb_key
+    from filetransfermanager.ui.thumbs import ThumbnailProvider, ThumbnailStore, thumb_key
 
     candidates = []
     for folder in ("Download", "DCIM\\Camera", "Pictures"):
         try:
             rows = live_provider.list_dir(folder)
-        except PhoneBridgeError:
+        except FileTransferManagerError:
             continue
         for row in rows:
             if row.is_dir:

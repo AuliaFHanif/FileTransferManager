@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core.taxonomy import (
+from filetransfermanager.core.taxonomy import (
     Analysis,
     AnalysisError,
     CATEGORIES,

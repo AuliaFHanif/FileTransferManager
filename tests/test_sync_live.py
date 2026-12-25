@@ -10,12 +10,12 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core import inventory, jobstore
-from phonebridge.core.config import Config
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.shell_com import ShellComProvider
-from phonebridge.services.sync import SyncService
-from phonebridge.services.transfer import TransferService
+from filetransfermanager.core import inventory, jobstore
+from filetransfermanager.core.config import Config
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.shell_com import ShellComProvider
+from filetransfermanager.services.sync import SyncService
+from filetransfermanager.services.transfer import TransferService
 
 DEVICE = "A34 milik Farhan"
 DONE_RE = re.compile(
@@ -32,7 +32,7 @@ def live_provider():
                 yield provider
                 provider.close()
                 return
-        except PhoneBridgeError:
+        except FileTransferManagerError:
             pass
         time.sleep(10)
     provider.close()
@@ -42,9 +42,9 @@ def live_provider():
 @pytest.mark.phone
 def test_live_real_copy_leaves_no_staging_dirs(tmp_path, live_provider):
     """One real phone->PC copy through the production TransferService: exact size and no
-    .phonebridge-tmp leftovers under the destination (shell provider double-staging cleanup)."""
-    from phonebridge.mtp.base import norm_rel
-    from phonebridge.services.transfer import TransferService
+    .filetransfermanager-tmp leftovers under the destination (shell provider double-staging cleanup)."""
+    from filetransfermanager.mtp.base import norm_rel
+    from filetransfermanager.services.transfer import TransferService
 
     wanted_exts = {"txt", "docx", "pdf", "jpg", "png"}
     candidates = []
@@ -73,9 +73,9 @@ def test_live_real_copy_leaves_no_staging_dirs(tmp_path, live_provider):
         row = next(j for j in jobstore.list_jobs(jobs) if j["id"] == job_id)
         assert row["state"] == "done", dict(row)
         assert dest.exists() and dest.stat().st_size == int(pick.size)
-        leftovers = [p for p in dest.parent.parent.rglob("*") if p.name == ".phonebridge-tmp"]
+        leftovers = [p for p in dest.parent.parent.rglob("*") if p.name == ".filetransfermanager-tmp"]
         assert leftovers == []
-        assert not any(".phonebridge-tmp" in p.parts for p in dest.parent.parent.rglob("*"))
+        assert not any(".filetransfermanager-tmp" in p.parts for p in dest.parent.parent.rglob("*"))
     finally:
         try:
             transfer.stop()

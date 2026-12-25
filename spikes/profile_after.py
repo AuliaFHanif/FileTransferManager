@@ -1,5 +1,5 @@
 import time
-from phonebridge.mtp.shell_com import ShellComProvider
+from filetransfermanager.mtp.shell_com import ShellComProvider
 p=ShellComProvider()
 print('devices',p.devices())
 for rel in ('Download','DCIM\\Camera'):

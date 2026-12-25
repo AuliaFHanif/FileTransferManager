@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T3 measure spike — live READ-ONLY index of the real PhoneBridge mirror into a temp tags.db.
+"""T3 measure spike — live READ-ONLY index of the real FileTransferManager mirror into a temp tags.db.
 
 Walks `D:\\Synology-Filtered\\A34 milik Farhan` (never written: images are only opened for
 header reads and streamed for sha256) with `services.media_index.index_dest` defaults and
@@ -23,8 +23,8 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
-from phonebridge.core import tagsdb  # noqa: E402
-from phonebridge.services import media_index  # noqa: E402
+from filetransfermanager.core import tagsdb  # noqa: E402
+from filetransfermanager.services import media_index  # noqa: E402
 
 DEFAULT_DEST = r"D:\Synology-Filtered\A34 milik Farhan"
 DEFAULT_DB = r"C:\Users\fhani\AppData\Local\hermes\cache\scratch\t2_index.db"

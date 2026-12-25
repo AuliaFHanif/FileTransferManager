@@ -12,9 +12,9 @@ from pathlib import Path
 
 import pytest
 
-from phonebridge.core.models import Entry
-from phonebridge.core.planner import plan
-from phonebridge.core.rules import build_dest_index, classify, name_size_key
+from filetransfermanager.core.models import Entry
+from filetransfermanager.core.planner import plan
+from filetransfermanager.core.rules import build_dest_index, classify, name_size_key
 
 FIXTURES = Path(__file__).with_name("fixtures")
 

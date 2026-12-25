@@ -154,7 +154,7 @@ def safe_u64(vals,k):
 
 
 def shell_verify(name):
-    code=("from phonebridge.mtp.shell_com import ShellComProvider; "
+    code=("from filetransfermanager.mtp.shell_com import ShellComProvider; "
           "p=ShellComProvider('A34 milik Farhan'); "
           "items=p.list_dir('Download'); print([(e.name,e.size) for e in items if e.name=='"+name.replace("'","\\'")+"'])")
     cp=subprocess.run([VENV_PY,'-c',code],cwd=PROJECT,text=True,capture_output=True,timeout=90)
@@ -167,17 +167,17 @@ def shell_verify(name):
 
 
 def shell_delete(name):
-    code=("from phonebridge.mtp.shell_com import ShellComProvider; "
+    code=("from filetransfermanager.mtp.shell_com import ShellComProvider; "
           "p=ShellComProvider('A34 milik Farhan'); p.delete_on_phone('Download\\\\"+name+"')")
     cp=subprocess.run([VENV_PY,'-c',code],cwd=PROJECT,text=True,capture_output=True,timeout=90)
     return {'rc':cp.returncode,'stdout':cp.stdout.strip(),'stderr':cp.stderr.strip()}
 
 
 def shell_cleanup_created():
-    code=("from phonebridge.mtp.shell_com import ShellComProvider; "
+    code=("from filetransfermanager.mtp.shell_com import ShellComProvider; "
           "p=ShellComProvider('A34 milik Farhan'); "
           "items=p.list_dir('Download'); "
-          "names=[e.name for e in items if e.name.startswith('phonebridge_wpd_') and e.name.endswith('.txt')]; "
+          "names=[e.name for e in items if e.name.startswith('filetransfermanager_wpd_') and e.name.endswith('.txt')]; "
           "out=[]\n"
           "for n in names:\n"
           " out.append(n)\n"
@@ -211,7 +211,7 @@ def main():
         try:
             dev=comtypes.client.CreateObject(api.PortableDevice,interface=api.IPortableDevice)
             vals=comtypes.client.CreateObject(types.PortableDeviceValues,interface=api.IPortableDeviceValues)
-            vals.SetStringValue(key(api,FMTID_CLIENT,2),'PhoneBridge spike')
+            vals.SetStringValue(key(api,FMTID_CLIENT,2),'FileTransferManager spike')
             vals.SetUnsignedIntegerValue(key(api,FMTID_CLIENT,3),0)
             vals.SetUnsignedIntegerValue(key(api,FMTID_CLIENT,4),1)
             vals.SetUnsignedIntegerValue(key(api,FMTID_CLIENT,5),0)
@@ -311,8 +311,8 @@ def main():
 
     def upload_once():
         print('PROGRESS upload_start',flush=True)
-        local_name='phonebridge_wpd_'+uuid.uuid4().hex[:6]+'.txt'
-        payload=('PhoneBridge WPD spike '+uuid.uuid4().hex+'\n').encode('utf-8')
+        local_name='filetransfermanager_wpd_'+uuid.uuid4().hex[:6]+'.txt'
+        payload=('FileTransferManager WPD spike '+uuid.uuid4().hex+'\n').encode('utf-8')
         up={'name':local_name,'bytes':len(payload),'hresults':[],'started':time.time(),'elapsed_s':None,'bytes_written':0,'committed':False,'commit_hresult':None,'created_object_id':None,'optimal_transfer_size':None}
         vals=comtypes.client.CreateObject(types.PortableDeviceValues,interface=api.IPortableDeviceValues)
         vals.SetStringValue(key_parent,download_id)
@@ -406,7 +406,7 @@ def main():
     all_left=[]
     while time.monotonic()<deadline:
         try:
-            code=("from phonebridge.mtp.shell_com import ShellComProvider; p=ShellComProvider('A34 milik Farhan'); print([e.name for e in p.list_dir('Download') if e.name.startswith('phonebridge_wpd_')])")
+            code=("from filetransfermanager.mtp.shell_com import ShellComProvider; p=ShellComProvider('A34 milik Farhan'); print([e.name for e in p.list_dir('Download') if e.name.startswith('filetransfermanager_wpd_')])")
             cp=subprocess.run([VENV_PY,'-c',code],cwd=PROJECT,text=True,capture_output=True,timeout=90)
             text=cp.stdout.strip()
             all_left=text

@@ -17,11 +17,11 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parents[1] / "src"
 sys.path.insert(0, str(SRC))
 
-from phonebridge.core import inventory, jobstore  # noqa: E402
-from phonebridge.core.config import Config  # noqa: E402
-from phonebridge.mtp.shell_com import ShellComProvider  # noqa: E402
-from phonebridge.services.sync import SyncService  # noqa: E402
-from phonebridge.services.transfer import TransferService  # noqa: E402
+from filetransfermanager.core import inventory, jobstore  # noqa: E402
+from filetransfermanager.core.config import Config  # noqa: E402
+from filetransfermanager.mtp.shell_com import ShellComProvider  # noqa: E402
+from filetransfermanager.services.sync import SyncService  # noqa: E402
+from filetransfermanager.services.transfer import TransferService  # noqa: E402
 
 DEVICE = "A34 milik Farhan"
 DEST_ROOT = r"D:\Synology-Filtered"
@@ -47,7 +47,7 @@ def main() -> int:
     subpath = None
     if "--subpath" in sys.argv:
         subpath = sys.argv[sys.argv.index("--subpath") + 1]
-    tmp = Path(tempfile.mkdtemp(prefix="phonebridge_parity_", dir=str(Path(__file__).parent / "tmp")))
+    tmp = Path(tempfile.mkdtemp(prefix="filetransfermanager_parity_", dir=str(Path(__file__).parent / "tmp")))
     dest_dir = Path(DEST_ROOT) / DEVICE
     before = dest_snapshot(dest_dir)
     provider = ShellComProvider(DEVICE)

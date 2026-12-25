@@ -7,14 +7,14 @@ from pathlib import Path
 
 from PySide6.QtCore import QObject, QTimer, Signal
 
-from phonebridge.core import inventory, jobstore
-from phonebridge.core.config import Config
-from phonebridge.mtp.fake import FakeProvider
-from phonebridge.services.transfer import TransferService
-from phonebridge.ui.context import AppContext
-from phonebridge.ui.dedupe_dialog import DedupeDialog
-from phonebridge.ui.main_window import MainWindow
-from phonebridge.ui.pages.sync import (
+from filetransfermanager.core import inventory, jobstore
+from filetransfermanager.core.config import Config
+from filetransfermanager.mtp.fake import FakeProvider
+from filetransfermanager.services.transfer import TransferService
+from filetransfermanager.ui.context import AppContext
+from filetransfermanager.ui.dedupe_dialog import DedupeDialog
+from filetransfermanager.ui.main_window import MainWindow
+from filetransfermanager.ui.pages.sync import (
     SyncPage, format_eta, format_run_label, format_scan_progress,
 )
 

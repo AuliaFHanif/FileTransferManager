@@ -11,17 +11,17 @@ import pytest
 from PySide6.QtCore import QItemSelectionModel, Qt
 from PySide6.QtGui import QColor, QImage
 
-from phonebridge.core.config import Config
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.base import norm_rel
-from phonebridge.mtp.fake import FakeProvider
-from phonebridge.services.transfer import TransferService
-from phonebridge.ui import thumbs as thumbs_mod
-from phonebridge.ui.context import AppContext
-from phonebridge.ui.models import SimpleFileTableModel, format_size
-from phonebridge.ui.pages import browse as browse_mod
-from phonebridge.ui.pages.browse import BrowsePage
-from phonebridge.ui.thumbs import (
+from filetransfermanager.core.config import Config
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.base import norm_rel
+from filetransfermanager.mtp.fake import FakeProvider
+from filetransfermanager.services.transfer import TransferService
+from filetransfermanager.ui import thumbs as thumbs_mod
+from filetransfermanager.ui.context import AppContext
+from filetransfermanager.ui.models import SimpleFileTableModel, format_size
+from filetransfermanager.ui.pages import browse as browse_mod
+from filetransfermanager.ui.pages.browse import BrowsePage
+from filetransfermanager.ui.thumbs import (
     ThumbnailProvider,
     ThumbnailStore,
     decode_image_file,
@@ -88,10 +88,10 @@ class ImageFakeProvider(FakeProvider):
             if self.delay:
                 time.sleep(self.delay)
             if self.fail_with is not None:
-                raise PhoneBridgeError(self.fail_with, "simulated phone failure", True)
+                raise FileTransferManagerError(self.fail_with, "simulated phone failure", True)
             data = self.payloads.get(rel)
             if data is None:
-                raise PhoneBridgeError("not_found", rel)
+                raise FileTransferManagerError("not_found", rel)
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(data)
             progress(expected, expected)
@@ -581,7 +581,7 @@ class _CtxFactory:
 
     def build(self):
         cfg = Config(device=self.provider.device, dest_root=str(self.tmp_path / "dest"))
-        from phonebridge.core import inventory, jobstore
+        from filetransfermanager.core import inventory, jobstore
 
         inv = inventory.connect(self.tmp_path / "inventory.db")
         jobs = jobstore.connect(self.tmp_path / "jobs.db")

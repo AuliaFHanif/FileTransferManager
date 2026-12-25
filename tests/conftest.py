@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 @pytest.fixture()
 def inventory_conn(tmp_path):
-    from phonebridge.core import inventory
+    from filetransfermanager.core import inventory
 
     conn = inventory.connect(tmp_path / "inventory.db")
     yield conn
@@ -19,7 +19,7 @@ def inventory_conn(tmp_path):
 
 @pytest.fixture()
 def jobstore_conn(tmp_path):
-    from phonebridge.core import jobstore
+    from filetransfermanager.core import jobstore
 
     conn = jobstore.connect(tmp_path / "jobs.db")
     yield conn
@@ -28,7 +28,7 @@ def jobstore_conn(tmp_path):
 
 @pytest.fixture()
 def fake_provider():
-    from phonebridge.mtp.fake import FakeProvider
+    from filetransfermanager.mtp.fake import FakeProvider
 
     return FakeProvider([
         ("Download\\a.txt", 100),

@@ -1,7 +1,7 @@
 [project]
-name = "phonebridge"
+name = "filetransfermanager"
 version = "0.1.0"
-description = "Add your description here"
+description = "Phone <-> PC file sync, transfer, dedupe and local AI image tagging for Windows."
 readme = "README.md"
 authors = [
     { name = "Aulia Farhan Hanif", email = "fhanif180902@gmail.com" }
@@ -23,7 +23,7 @@ dev = [
 ]
 
 [project.scripts]
-phonebridge = "phonebridge:main"
+filetransfermanager = "filetransfermanager:main"
 
 [build-system]
 requires = ["uv_build>=0.12.18,<0.13.0"]

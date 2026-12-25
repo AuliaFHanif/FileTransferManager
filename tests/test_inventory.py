@@ -4,12 +4,12 @@ from __future__ import annotations
 from pathlib import Path
 from threading import Event
 
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.core.inventory import (
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.core.inventory import (
     connect, scan_phone, children, counts_by_cls, keep_stats, search,
 )
-from phonebridge.core.models import Class
-from phonebridge.mtp.fake import FakeProvider
+from filetransfermanager.core.models import Class
+from filetransfermanager.mtp.fake import FakeProvider
 
 
 def test_fake_inventory_rows_classes_children_and_queries(tmp_path):
@@ -51,7 +51,7 @@ def test_cancelled_scan_stops_and_records_complete_zero(tmp_path):
     try:
         scan_phone(provider, conn, "A34 milik Farhan", cancel=cancel)
         assert False, "cancel must raise"
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "cancelled"
     run = conn.execute("SELECT complete FROM scan_run WHERE id=(SELECT MAX(id) FROM scan_run)").fetchone()
     assert run["complete"] == 0
@@ -68,14 +68,14 @@ def test_fake_copy_stall_wrong_size_cancel_and_unicode(tmp_path):
         provider.copy_from_phone("Download\\slow.jpg", tmp_path / "slow.jpg",
                                  expected=100, progress=lambda a, b: None, cancel=cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "stalled"
 
     try:
         provider.copy_from_phone("Download\\bad.jpg", tmp_path / "bad.jpg",
                                  expected=200, progress=lambda a, b: None, cancel=cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "size_mismatch"
 
     cancel.set()
@@ -83,7 +83,7 @@ def test_fake_copy_stall_wrong_size_cancel_and_unicode(tmp_path):
         provider.copy_from_phone("Documents\\日本語.docx", tmp_path / "docx",
                                  expected=40, progress=lambda a, b: None, cancel=cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "cancelled"
 
 
@@ -118,7 +118,7 @@ def test_fake_disconnect_nfd_and_rename(tmp_path):
         provider.copy_from_phone("Documents\\café.docx", tmp_path / "copy.docx",
                                  expected=2048, progress=lambda a,b: None, cancel=Event())
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "device_gone"
 
     provider.connected = True
@@ -134,12 +134,12 @@ def test_fake_copy_to_phone_partial_cleanup(tmp_path):
     try:
         provider.copy_to_phone(src, "Download", lambda a,b: None, cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "cancelled"
 
 
 def test_copy_policy_hard_cap_and_cancel_after_success():
-    from phonebridge.mtp.base import CopyPolicy, copy_with_retries, hard_cap_seconds
+    from filetransfermanager.mtp.base import CopyPolicy, copy_with_retries, hard_cap_seconds
     policy = CopyPolicy(no_growth_s=1, hard_base_s=2, per_mb_s=1, attempts=3)
     assert hard_cap_seconds(1024 * 1024, policy) == 3
     cancel = Event()
@@ -151,14 +151,14 @@ def test_copy_policy_hard_cap_and_cancel_after_success():
 
 
 def test_stall_retry_exact_three_and_cancel_after_success(tmp_path):
-    from phonebridge.mtp.base import CopyPolicy, copy_with_retries
+    from filetransfermanager.mtp.base import CopyPolicy, copy_with_retries
     provider = FakeProvider([("Download\\stall.jpg", 4096)], policy=CopyPolicy(no_growth_s=1, attempts=3))
     provider.stall("Download\\stall.jpg")
     try:
         provider.copy_from_phone("Download\\stall.jpg", tmp_path / "stall.jpg", expected=4096,
                                  progress=lambda a,b: None, cancel=Event())
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "stalled"
     assert provider._stall_attempt_count["Download\\stall.jpg"] == 3
 
@@ -170,7 +170,7 @@ def test_stall_retry_exact_three_and_cancel_after_success(tmp_path):
         copy_with_retries(successful_attempt, 10, cancel, lambda a,b: progress_calls.append((a,b)),
                           CopyPolicy(attempts=3))
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "cancelled"
     assert progress_calls == []
 
@@ -186,7 +186,7 @@ def test_fake_partial_delete_available_unavailable_and_failure(tmp_path):
     try:
         provider.copy_to_phone(src, "Download", progress_cancel, cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "cancelled"
     assert "Download\\upload.bin" not in provider.tree
 
@@ -196,7 +196,7 @@ def test_fake_partial_delete_available_unavailable_and_failure(tmp_path):
     try:
         provider.copy_to_phone(src, "Download", progress_cancel, cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "needs_cleanup"
         assert exc.detail == "Download\\upload.bin"
 
@@ -206,7 +206,7 @@ def test_fake_partial_delete_available_unavailable_and_failure(tmp_path):
     try:
         provider.copy_to_phone(src, "Download", progress_cancel, cancel)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "needs_cleanup"
 
 
@@ -215,7 +215,7 @@ def test_unreadable_folder_stored_complete(tmp_path):
         def list_dir(self, rel):
             rel = rel.replace("/", "\\").strip("\\")
             if rel == "Locked":
-                raise PhoneBridgeError("io_error", "folder unreadable")
+                raise FileTransferManagerError("io_error", "folder unreadable")
             return super().list_dir(rel)
 
     provider = UnreadableProvider([("Locked\\file.jpg", 10)])

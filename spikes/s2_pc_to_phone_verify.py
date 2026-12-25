@@ -13,14 +13,14 @@ def find(folder,name):
 ns=sh.NameSpace(17); dev=find(ns,'A34 milik Farhan')
 root=sh.NameSpace(dev); st=find(root,'Internal storage'); sf=sh.NameSpace(st)
 dl=find(sf,'Download'); pf=sh.NameSpace(dl)
-folder=find(sf,'PhoneBridgeTest2')
+folder=find(sf,'FileTransferManagerTest2')
 if not folder:
-    sf.NewFolder('PhoneBridgeTest2'); time.sleep(3); folder=find(sf,'PhoneBridgeTest2')
+    sf.NewFolder('FileTransferManagerTest2'); time.sleep(3); folder=find(sf,'FileTransferManagerTest2')
 pf2=sh.NameSpace(folder)
 
 # Unique files so they cannot be confused with pre-existing data.
 files=[]
-for name,data in [('phonebridge_copy_path.txt',b'PC path CopyHere verification\n'),('phonebridge_copy_item.txt',b'PC item CopyHere verification\n')]:
+for name,data in [('filetransfermanager_copy_path.txt',b'PC path CopyHere verification\n'),('filetransfermanager_copy_item.txt',b'PC item CopyHere verification\n')]:
     p=TMP/name; p.write_bytes(data); files.append((name,p,data))
 pcdir=sh.NameSpace(str(TMP))
 results=[]
@@ -74,15 +74,15 @@ for r in results:
 # Delete test folder.
 if folder:
     try:
-        dy(folder).InvokeVerb('Delete'); cleanup.append({'name':'PhoneBridgeTest2','invoked':True})
+        dy(folder).InvokeVerb('Delete'); cleanup.append({'name':'FileTransferManagerTest2','invoked':True})
     except Exception as ex:
-        cleanup.append({'name':'PhoneBridgeTest2','invoked':False,'error':repr(ex)})
+        cleanup.append({'name':'FileTransferManagerTest2','invoked':False,'error':repr(ex)})
 time.sleep(5)
 # Fresh re-list.
 ns=sh.NameSpace(17); dev=find(ns,'A34 milik Farhan'); root=sh.NameSpace(dev); st=find(root,'Internal storage'); sf=sh.NameSpace(st)
 left=[]
-if find(sf,'PhoneBridgeTest2'): left.append('Internal storage/PhoneBridgeTest2')
+if find(sf,'FileTransferManagerTest2'): left.append('Internal storage/FileTransferManagerTest2')
 dl=find(sf,'Download'); pf=sh.NameSpace(dl)
-for name in ('phonebridge_copy_path.txt','phonebridge_copy_path_renamed.txt','phonebridge_copy_item.txt','phonebridge_copy_item_renamed.txt'):
+for name in ('filetransfermanager_copy_path.txt','filetransfermanager_copy_path_renamed.txt','filetransfermanager_copy_item.txt','filetransfermanager_copy_item_renamed.txt'):
     if find(pf,name): left.append('Download/'+name)
 print(json.dumps({'copy_results':results,'rename':rename,'cleanup':cleanup,'left':left},ensure_ascii=False,indent=2))

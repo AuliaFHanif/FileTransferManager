@@ -3,8 +3,8 @@ from threading import Event, Lock, Thread
 from queue import Queue
 import time
 
-from phonebridge.core.errors import PhoneBridgeError
-from phonebridge.mtp.shell_com import ShellComProvider
+from filetransfermanager.core.errors import FileTransferManagerError
+from filetransfermanager.mtp.shell_com import ShellComProvider
 
 
 def _provider_object():
@@ -45,7 +45,7 @@ def test_hung_call_isolated_and_next_call_succeeds_on_replacement_worker():
     try:
         provider._submit("hung", timeout=0.01)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "timeout"
 
     assert provider._poisoned
@@ -65,7 +65,7 @@ def test_os_error_win206_and_filename_text_map_path_too_long():
 
 def test_copy_to_phone_src_stat_maps_path_too_long(monkeypatch, tmp_path):
     from pathlib import Path
-    from phonebridge.mtp.base import CopyPolicy
+    from filetransfermanager.mtp.base import CopyPolicy
 
     provider = object.__new__(ShellComProvider)
     provider.policy = CopyPolicy()
@@ -80,7 +80,7 @@ def test_copy_to_phone_src_stat_maps_path_too_long(monkeypatch, tmp_path):
     try:
         provider.copy_to_phone(src, "Download", lambda a,b: None, Event())
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "path_too_long"
 
 
@@ -90,5 +90,5 @@ def test_shell_close_rejects_calls():
     try:
         provider._submit("anything", timeout=1)
         assert False
-    except PhoneBridgeError as exc:
+    except FileTransferManagerError as exc:
         assert exc.code == "io_error"

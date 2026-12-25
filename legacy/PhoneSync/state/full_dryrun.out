@@ -1,0 +1,204 @@
+[2026-12-17 20:28:22] === Sync start | device='A34 milik Farhan' -> 'D:\Synology-Filtered\A34 milik Farhan' | DryRun=True ScanSubpath='' MaxCopy=0
+[2026-12-17 20:28:25]   scanned Pictures\WeChat                                                        items=    1 toCopy=1
+[2026-12-17 20:28:26]   scanned Pictures\pixiv                                                         items=   19 toCopy=19
+[2026-12-17 20:28:43]   scanned Pictures\Download                                                      items=  642 toCopy=642
+[2026-12-17 20:28:44]   scanned Pictures\MyTelkomsel                                                   items=    1 toCopy=1
+[2026-12-17 20:28:44]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring\01 Text Pages items=    0 toCopy=0
+[2026-12-17 20:28:44]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring\02 Images with dialogue items=    0 toCopy=0
+[2026-12-17 20:28:44]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring\03 Images without dialogue items=    0 toCopy=0
+[2026-12-17 20:28:44]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring items=    3 toCopy=0
+[2026-12-17 20:28:44]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd items=    1 toCopy=0
+[2026-12-17 20:28:44]   scanned Pictures\DeviantArt                                                    items=    2 toCopy=1
+[2026-12-17 20:28:46]   scanned Pictures\Instagram                                                     items=   72 toCopy=72
+[2026-12-17 20:28:46]   scanned Pictures\BCA Mobile                                                    items=    1 toCopy=1
+[2026-12-17 20:29:11]   scanned Pictures\Twitter                                                       items= 1150 toCopy=1150
+[2026-12-17 20:29:22]   scanned Pictures\LINE                                                          items=  460 toCopy=460
+[2026-12-17 20:29:23]   scanned Pictures\Discord                                                       items=   16 toCopy=16
+[2026-12-17 20:29:23]   scanned Pictures\Telegram                                                      items=    1 toCopy=1
+[2026-12-17 20:29:23]   scanned Pictures                                                               items=  134 toCopy=121
+[2026-12-17 20:29:23]   scanned Geetest                                                                items=    1 toCopy=1
+[2026-12-17 20:29:23]   scanned beam                                                                   items=    0 toCopy=0
+[2026-12-17 20:29:23]   scanned log                                                                    items=    0 toCopy=0
+[2026-12-17 20:29:23]   scanned Canva                                                                  items=    1 toCopy=1
+[2026-12-17 20:29:23]   scanned Backup\PhoneClone\logs                                                 items=    1 toCopy=1
+[2026-12-17 20:29:23]   scanned Backup\PhoneClone                                                      items=    1 toCopy=0
+[2026-12-17 20:29:23]   scanned Backup                                                                 items=    1 toCopy=0
+[2026-12-17 20:29:24]   scanned SdCardBackUp\Music                                                     items=   14 toCopy=14
+[2026-12-17 20:29:31]   scanned SdCardBackUp\Camera                                                    items=  389 toCopy=389
+[2026-12-17 20:29:32]   scanned SdCardBackUp\Movies\Instagram                                          items=    3 toCopy=3
+[2026-12-17 20:29:32]   scanned SdCardBackUp\Movies                                                    items=    1 toCopy=0
+[2026-12-17 20:29:33]   scanned SdCardBackUp\DCIM\LINE                                                 items=   42 toCopy=42
+[2026-12-17 20:29:34]   scanned SdCardBackUp\DCIM\Camera 2                                             items=   31 toCopy=31
+[2026-12-17 20:29:37]   scanned SdCardBackUp\DCIM\Camera                                               items=  126 toCopy=126
+[2026-12-17 20:29:37]   scanned SdCardBackUp\DCIM\Collage                                              items=    1 toCopy=1
+[2026-12-17 20:29:37]   scanned SdCardBackUp\DCIM                                                      items=    4 toCopy=0
+[2026-12-17 20:29:38]   scanned SdCardBackUp\Download                                                  items=   89 toCopy=89
+[2026-12-17 20:29:38]   scanned SdCardBackUp\WhatsApp\Media\WhatsApp Audio                             items=    1 toCopy=1
+[2026-12-17 20:29:38]   scanned SdCardBackUp\WhatsApp\Media                                            items=    1 toCopy=0
+[2026-12-17 20:29:38]   scanned SdCardBackUp\WhatsApp                                                  items=    1 toCopy=0
+[2026-12-17 20:29:38]   scanned SdCardBackUp                                                           items=    6 toCopy=0
+[2026-12-17 20:29:39]   scanned pixiv                                                                  items=   35 toCopy=35
+[2026-12-17 20:29:39]   scanned Uno                                                                    items=    1 toCopy=1
+[2026-12-17 20:29:40]   scanned PhotoGrid                                                              items=   15 toCopy=15
+[2026-12-17 20:29:40]   scanned blockcanary                                                            items=    0 toCopy=0
+[2026-12-17 20:29:40]   scanned Movies                                                                 items=    1 toCopy=0
+[2026-12-17 20:29:40]   scanned Camera                                                                 items=    1 toCopy=1
+[2026-12-17 20:29:40]   scanned Download\X                                                             items=    1 toCopy=0
+[2026-12-17 20:29:40]   scanned Download\Adobe Acrobat                                                 items=    0 toCopy=0
+[2026-12-17 20:29:40]   scanned Download\Telegram                                                      items=    1 toCopy=0
+[2026-12-17 20:29:40]   scanned Download                                                               items=  133 toCopy=0
+[2026-12-17 20:29:40]   scanned 05_JavaBatch\05_JavaBatch\02_epiU                                      items=   20 toCopy=20
+[2026-12-17 20:29:41]   scanned 05_JavaBatch\05_JavaBatch\01_oÅEu{iU                                    items=   20 toCopy=20
+[2026-12-17 20:29:41]   scanned 05_JavaBatch\05_JavaBatch                                              items=    2 toCopy=0
+[2026-12-17 20:29:41]   scanned 05_JavaBatch                                                           items=    1 toCopy=0
+[2026-12-17 20:29:41]   scanned Audiobooks                                                             items=    0 toCopy=0
+[2026-12-17 20:29:41]   scanned Alarms                                                                 items=    0 toCopy=0
+[2026-12-17 20:29:41]   scanned Fonts                                                                  items=    1 toCopy=0
+[2026-12-17 20:29:41]   scanned Recordings\Sounds\Watch                                                items=    0 toCopy=0
+[2026-12-17 20:29:41]   scanned Recordings\Sounds                                                      items=    1 toCopy=0
+[2026-12-17 20:29:41]   scanned Recordings\Voice Recorder                                              items=    8 toCopy=8
+[2026-12-17 20:29:41]   scanned Recordings                                                             items=    3 toCopy=0
+[2026-12-17 20:29:41]   scanned tencent\Midas\Log\com.garena.game.codm                                 items=    9 toCopy=9
+[2026-12-17 20:29:41]   scanned tencent\Midas\Log                                                      items=    1 toCopy=0
+[2026-12-17 20:29:41]   scanned tencent\Midas                                                          items=    1 toCopy=0
+[2026-12-17 20:29:41]   scanned tencent\MicroMsg\browser                                               items=    0 toCopy=0
+[2026-12-17 20:29:41]   scanned tencent\MicroMsg                                                       items=    1 toCopy=0
+[2026-12-17 20:29:41]   scanned tencent                                                                items=    2 toCopy=0
+[2026-12-17 20:29:42]   scanned PowerDirector\music                                                    items=    5 toCopy=5
+[2026-12-17 20:29:42]   scanned PowerDirector                                                          items=    1 toCopy=0
+[2026-12-17 20:29:42]   scanned Android\media\com.whatsapp\WhatsApp\Databases                          items=   13 toCopy=0
+[2026-12-17 20:29:44]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Stickers\com.marsvard.stickermakerforwhatsapp.stickercontentprovider\1646614605 items=   30 toCopy=0
+[2026-12-17 20:29:44]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Stickers\com.marsvard.stickermakerforwhatsapp.stickercontentprovider items=    1 toCopy=0
+[2026-12-17 20:29:44]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Stickers                   items=   41 toCopy=0
+[2026-12-17 20:29:44]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Wallpapers                 items=    0 toCopy=0
+[2026-12-17 20:29:44]   scanned Android\media\com.whatsapp\WhatsApp\Backups                            items=   10 toCopy=0
+[2026-12-17 20:29:45]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202329  items=    2 toCopy=2
+[2026-12-17 20:29:45]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202327  items=    3 toCopy=3
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202328  items=    6 toCopy=6
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202204  items=    1 toCopy=1
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202348  items=    1 toCopy=1
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202447  items=    1 toCopy=1
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202524  items=    1 toCopy=1
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202048  items=    9 toCopy=9
+[2026-12-17 20:29:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202104  items=    3 toCopy=3
+[2026-12-17 20:29:47]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202049  items=    1 toCopy=1
+[2026-12-17 20:29:47]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202211  items=    1 toCopy=1
+[2026-12-17 20:29:47]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202332  items=    1 toCopy=0
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202014  items=   27 toCopy=27
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202234  items=    1 toCopy=1
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202330  items=    3 toCopy=3
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202331  items=    1 toCopy=1
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202351  items=    0 toCopy=0
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202052  items=    1 toCopy=1
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202537  items=    1 toCopy=1
+[2026-12-17 20:29:48]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202116  items=    1 toCopy=1
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202039  items=    6 toCopy=6
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202513  items=    2 toCopy=2
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202634  items=    1 toCopy=1
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202037  items=    1 toCopy=1
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202114  items=    1 toCopy=1
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202213  items=    1 toCopy=1
+[2026-12-17 20:29:49]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202115  items=    1 toCopy=1
+[2026-12-17 20:29:50]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202038  items=   19 toCopy=19
+[2026-12-17 20:29:50]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202244  items=    1 toCopy=1
+[2026-12-17 20:29:50]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202046  items=    1 toCopy=1
+[2026-12-17 20:29:50]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202124  items=    1 toCopy=1
+[2026-12-17 20:29:50]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202047  items=    2 toCopy=2
+[2026-12-17 20:29:50]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202344  items=    1 toCopy=1
+[2026-12-17 20:29:51]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202044  items=    7 toCopy=7
+[2026-12-17 20:29:51]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202121  items=    1 toCopy=1
+[2026-12-17 20:29:57]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045  items=  108 toCopy=108
+[2026-12-17 20:29:57]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202144  items=    2 toCopy=2
+[2026-12-17 20:29:57]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202540  items=    0 toCopy=0
+[2026-12-17 20:29:57]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202043  items=    2 toCopy=2
+[2026-12-17 20:30:01]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202040  items=   60 toCopy=60
+[2026-12-17 20:30:01]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202041  items=    8 toCopy=8
+[2026-12-17 20:30:01]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes         items=   42 toCopy=0
+[2026-12-17 20:30:06]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Private       items=   48 toCopy=47
+[2026-12-17 20:30:07]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Sent          items=   35 toCopy=34
+[2026-12-17 20:30:08]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video               items=  107 toCopy=105
+[2026-12-17 20:30:08]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\Private       items=    1 toCopy=0
+[2026-12-17 20:30:10]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\Sent          items=   27 toCopy=25
+[2026-12-17 20:30:10]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio               items=   25 toCopy=23
+[2026-12-17 20:30:10]   scanned Android\media\com.whatsapp\WhatsApp\Media\ AI Media                    items=    1 toCopy=0
+[2026-12-17 20:33:42]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent         items= 1428 toCopy=1427
+[2026-12-17 20:34:03]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private      items=  682 toCopy=681
+[2026-12-17 20:34:04]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images              items= 6495 toCopy=6493
+[2026-12-17 20:34:04]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Backup Excluded Stickers items=   14 toCopy=13
+[2026-12-17 20:34:04]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Sticker Packs       items=    1 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs\Private items=    1 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs\Sent  items=    1 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs       items=   13 toCopy=11
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Bug Report Attachments items=    1 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp AI Media\WhatsApp AI Editor Cache items=    1 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp AI Media            items=    2 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WallPaper                    items=    0 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video Notes\202630  items=    1 toCopy=1
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video Notes\202637  items=    0 toCopy=0
+[2026-12-17 20:34:05]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video Notes         items=    3 toCopy=0
+[2026-12-17 20:34:16]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Private   items=    1 toCopy=0
+[2026-12-17 20:34:16]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Tailieuhoctiengnhat.com_Shin_Kanzen_Masuta_N2-Bunpou items=    0 toCopy=0
+[2026-12-17 20:34:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent      items=  155 toCopy=135
+[2026-12-17 20:34:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents           items=  690 toCopy=684
+[2026-12-17 20:34:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Profile Photos      items=    0 toCopy=0
+[2026-12-17 20:36:06]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers            items= 4123 toCopy=4122
+[2026-12-17 20:36:06]   scanned Android\media\com.whatsapp\WhatsApp\Media                              items=   20 toCopy=0
+[2026-12-17 20:36:06]   scanned Android\media\com.whatsapp\WhatsApp                                    items=    7 toCopy=0
+[2026-12-17 20:36:06]   scanned Android\media\com.whatsapp                                             items=    1 toCopy=0
+[2026-12-17 20:36:06]   scanned Android\media\com.samsung.android.kmxservice                           items=    0 toCopy=0
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Calm                 items=    1 toCopy=1
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Treasure             items=    1 toCopy=1
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Tennis               items=    1 toCopy=1
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Whistle              items=    1 toCopy=1
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Shrink_ray           items=    1 toCopy=1
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Tones                items=    1 toCopy=1
+[2026-12-17 20:36:06]   scanned Android\media\com.google.android.gm\Notifications\Music_box            items=    1 toCopy=1
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm\Notifications\Sweet                items=    1 toCopy=1
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm\Notifications\Nudge                items=    1 toCopy=1
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm\Notifications\Welcome              items=    1 toCopy=1
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm\Notifications\Piggyback            items=    1 toCopy=1
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm\Notifications\Snap                 items=    1 toCopy=1
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm\Notifications                      items=   12 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\com.google.android.gm                                    items=    1 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\com.sec.android.gallery3d                                items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\com.boc.bocsoft.bocmbovsa.buss                           items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\com.oceanwing.soundcore                                  items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\org.telegram.messenger\Telegram\Telegram Video           items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\org.telegram.messenger\Telegram\Telegram Images          items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\org.telegram.messenger\Telegram                          items=    2 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\org.telegram.messenger                                   items=    1 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media\com.instagram.android                                    items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Android\media                                                          items=    8 toCopy=0
+[2026-12-17 20:36:07]   scanned Android                                                                items=    4 toCopy=0
+[2026-12-17 20:36:07]   scanned Voice Recorder                                                         items=    9 toCopy=9
+[2026-12-17 20:36:07]   scanned Saved Searches                                                         items=    0 toCopy=0
+[2026-12-17 20:36:07]   scanned Music\Voice Recorder                                                   items=   11 toCopy=11
+[2026-12-17 20:36:08]   scanned Music\Samsung                                                          items=    1 toCopy=1
+[2026-12-17 20:36:08]   scanned Music                                                                  items=    4 toCopy=1
+[2026-12-17 20:36:08]   scanned Documents                                                              items=    7 toCopy=6
+[2026-12-17 20:36:08]   scanned Podcasts                                                               items=    0 toCopy=0
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?\02_eÑ°iso?eA\02_epiU items=    4 toCopy=4
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?\02_eÑ°iso?eA\01_oÅEu{iU items=    4 toCopy=4
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?\02_eÑ°iso?eA items=    2 toCopy=0
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?\01_eÅPabAmAÅ‚\02_epiU items=    4 toCopy=4
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?\01_eÅPabAmAÅ‚\01_oÅEu{iU items=    4 toCopy=4
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?\01_eÅPabAmAÅ‚ items=    2 toCopy=0
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_JavaeÉ u?     items=    2 toCopy=0
+[2026-12-17 20:36:08]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m                 items=    1 toCopy=0
+[2026-12-17 20:36:08]   scanned Samsung\Music                                                          items=    1 toCopy=1
+[2026-12-17 20:36:08]   scanned Samsung                                                                items=    1 toCopy=0
+[2026-12-17 20:36:34]   scanned DCIM\Screenshots                                                       items= 1265 toCopy=1265
+[2026-12-17 20:36:34]   scanned DCIM\Screen recordings                                                 items=    0 toCopy=0
+[2026-12-17 20:36:34]   scanned DCIM\LINE                                                              items=   11 toCopy=11
+[2026-12-17 20:36:35]   scanned DCIM\PhotoScan                                                         items=   44 toCopy=44
+[2026-12-17 20:36:35]   scanned DCIM\Photo Editor                                                      items=    1 toCopy=1
+[2026-12-17 20:36:37]   scanned DCIM\Camera                                                            items= 2218 toCopy=2218
+[2026-12-17 20:36:39]   scanned DCIM\GenshinImpact                                                     items=   70 toCopy=70
+[2026-12-17 20:36:39]   scanned DCIM\Stories                                                           items=    0 toCopy=0
+[2026-12-17 20:36:39]   scanned DCIM\Videocaptures                                                     items=    0 toCopy=0
+[2026-12-17 20:36:39]   scanned DCIM                                                                   items=   12 toCopy=2
+[2026-12-17 20:36:39]   scanned Notifications                                                          items=    0 toCopy=0
+[2026-12-17 20:36:39]   scanned Ringtones                                                              items=    1 toCopy=1
+[2026-12-17 20:36:39]   scanned <root>                                                                 items=   34 toCopy=1
+[2026-12-17 20:36:39] === Done in 497s | on phone (wanted)=21183 | already present=124 | would copy=21059 | failed=0 | deferred=0
+[2026-12-17 20:36:39]     manifest -> C:\Users\fhani\PhoneSync\state\phone_manifest.csv

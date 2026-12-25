@@ -1,0 +1,1151 @@
+[
+  {
+    "file": "gemma3-4b_640.json",
+    "model": "gemma3-4b",
+    "px": 640,
+    "status": "completed",
+    "load_s": 2.55,
+    "vram_after_load_mib": 5835.0,
+    "vram_peak_mib": 5958.0,
+    "vram_delta_mib": 4161.0,
+    "valid_json_pct": 100.0,
+    "n_ok": 60,
+    "n": 60,
+    "http_errors": 0,
+    "parse_errors": 0,
+    "median_s": 2.2,
+    "p90_s": 2.33,
+    "mean_s": 2.2,
+    "min_s": 1.94,
+    "max_s": 2.43,
+    "category_distribution": {
+      "screenshots": 17,
+      "documents": 14,
+      "people": 12,
+      "memes": 4,
+      "nature": 3,
+      "other": 3,
+      "travel": 2,
+      "pets": 1,
+      "receipts": 1,
+      "vehicles": 1,
+      "events": 1,
+      "food": 1
+    },
+    "hit_rates": {
+      "screenshots": {
+        "hits": 6,
+        "n": 10,
+        "rate_pct": 60.0
+      },
+      "screenshots_text": {
+        "hits": 3,
+        "n": 4,
+        "rate_pct": 75.0
+      },
+      "memes_social": {
+        "hits": 1,
+        "n": 10,
+        "rate_pct": 10.0
+      },
+      "documents_papers": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      },
+      "documents_papers_receipts": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      }
+    },
+    "by_label_group": {
+      "documents_papers": {
+        "documents": 4
+      },
+      "heic": {
+        "people": 1,
+        "travel": 1
+      },
+      "camera_photo": {
+        "pets": 1,
+        "nature": 1,
+        "screenshots": 4,
+        "documents": 1,
+        "travel": 1
+      },
+      "screenshots": {
+        "screenshots": 3,
+        "memes": 1,
+        "documents": 1,
+        "receipts": 1
+      },
+      "android_media": {
+        "people": 3,
+        "documents": 1,
+        "vehicles": 1,
+        "screenshots": 1
+      },
+      "pictures_download": {
+        "other": 1,
+        "memes": 2,
+        "people": 1
+      },
+      "twitter": {
+        "memes": 1,
+        "other": 1
+      },
+      "line": {
+        "events": 1,
+        "screenshots": 1
+      },
+      "sdcard": {
+        "people": 2,
+        "screenshots": 1,
+        "other": 1
+      },
+      "memes_social": {
+        "screenshots": 1,
+        "people": 2,
+        "food": 1
+      },
+      "people_food_travel": {
+        "documents": 1,
+        "screenshots": 1,
+        "people": 1,
+        "nature": 1
+      },
+      "screenshots_text": {
+        "documents": 1,
+        "screenshots": 3
+      },
+      "instagram": {
+        "people": 1,
+        "documents": 1
+      },
+      "telegram": {
+        "screenshots": 2
+      },
+      "sdcard_camera": {
+        "nature": 1,
+        "people": 1
+      },
+      "photoscans": {
+        "documents": 2
+      },
+      "photoscans_ja": {
+        "documents": 2
+      }
+    },
+    "repeat_first": {
+      "sample_file": "00_KTP Farhan 1.jpg",
+      "http_status": 200,
+      "wall_ms": 1599,
+      "raw": "```json\n{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"indonesian id\",\n    \"ktp card\",\n    \"personal information\",\n    \"name details\",\n    \"identification card\"\n  ],\n  \"caption\": \"A close-up image of an Indonesian national identification card (KTP) displaying personal details.\",\n  \"contains_text\": true,\n  \"text_kind\": \"document\",\n  \"confidence\": 0.95\n}\n```",
+      "matches_first": true,
+      "same_category": true
+    },
+    "noted_samples": [
+      {
+        "sample_file": "00_KTP Farhan 1.jpg",
+        "note": "ID card (KTP), Indonesian",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "document",
+        "tags": [
+          "indonesian id",
+          "ktp card",
+          "personal information",
+          "name details",
+          "identification card"
+        ],
+        "caption": "A close-up image of an Indonesian national identification card (KTP) displaying personal details.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "01_もし1000万円当ったら.jpg",
+        "note": "Japanese document photo",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "japanese text",
+          "handwriting",
+          "document",
+          "letter"
+        ],
+        "caption": "A handwritten Japanese document with text and a table.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "indonesian text",
+          "literary analysis",
+          "narrative literature",
+          "apocalyptic fiction",
+          "text document",
+          "handwritten notes"
+        ],
+        "caption": "A scanned page of Indonesian text discussing apocalyptic literature and its characteristics.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "japanese script",
+          "graph paper",
+          "exercise sheet"
+        ],
+        "caption": "A page of handwritten Japanese text on graph paper, likely an exercise or practice sheet.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "04_IMG_7766.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": true,
+        "text_kind": "none",
+        "tags": [
+          "group photo",
+          "beach outing",
+          "outdoor gathering"
+        ],
+        "caption": "A group of people poses for a photo on a sandy beach under a tree.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "05_IMG_7768.HEIC",
+        "note": "HEIC",
+        "category": "travel",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "beach",
+          "group photo",
+          "outdoor",
+          "vacation"
+        ],
+        "caption": "A large group of people poses for a photo on a sandy beach under a tree.",
+        "valid_json": true
+      }
+    ]
+  },
+  {
+    "file": "qwen25vl-3b_640.json",
+    "model": "qwen25vl-3b",
+    "px": 640,
+    "status": "completed",
+    "load_s": 2.05,
+    "vram_after_load_mib": 5485.0,
+    "vram_peak_mib": 5539.0,
+    "vram_delta_mib": 3723.0,
+    "valid_json_pct": 98.3,
+    "n_ok": 59,
+    "n": 60,
+    "http_errors": 0,
+    "parse_errors": 1,
+    "median_s": 0.9,
+    "p90_s": 1.01,
+    "mean_s": 0.94,
+    "min_s": 0.79,
+    "max_s": 2.31,
+    "category_distribution": {
+      "screenshots": 18,
+      "documents": 14,
+      "people": 9,
+      "memes": 9,
+      "nature": 3,
+      "events": 2,
+      "pets": 1,
+      "receipts": 1,
+      "vehicles": 1,
+      "food": 1
+    },
+    "hit_rates": {
+      "screenshots": {
+        "hits": 7,
+        "n": 10,
+        "rate_pct": 70.0
+      },
+      "screenshots_text": {
+        "hits": 3,
+        "n": 4,
+        "rate_pct": 75.0
+      },
+      "memes_social": {
+        "hits": 3,
+        "n": 10,
+        "rate_pct": 30.0
+      },
+      "documents_papers": {
+        "hits": 7,
+        "n": 8,
+        "rate_pct": 87.5
+      },
+      "documents_papers_receipts": {
+        "hits": 7,
+        "n": 8,
+        "rate_pct": 87.5
+      }
+    },
+    "by_label_group": {
+      "documents_papers": {
+        "documents": 4
+      },
+      "heic": {
+        "events": 1,
+        "people": 1
+      },
+      "camera_photo": {
+        "pets": 1,
+        "nature": 1,
+        "screenshots": 3,
+        "documents": 2,
+        "people": 1
+      },
+      "screenshots": {
+        "screenshots": 4,
+        "documents": 1,
+        "receipts": 1
+      },
+      "android_media": {
+        "people": 2,
+        "documents": 1,
+        "vehicles": 1,
+        "memes": 1,
+        "screenshots": 1
+      },
+      "pictures_download": {
+        "memes": 3,
+        "screenshots": 1
+      },
+      "twitter": {
+        "memes": 2
+      },
+      "line": {
+        "events": 1,
+        "screenshots": 1
+      },
+      "sdcard": {
+        "screenshots": 1,
+        "memes": 2,
+        "people": 1
+      },
+      "memes_social": {
+        "screenshots": 1,
+        "people": 2,
+        "food": 1
+      },
+      "people_food_travel": {
+        "documents": 1,
+        "screenshots": 1,
+        "people": 1,
+        "nature": 1
+      },
+      "screenshots_text": {
+        "documents": 1,
+        "screenshots": 3
+      },
+      "instagram": {
+        "memes": 1,
+        "documents": 1
+      },
+      "telegram": {
+        "screenshots": 2
+      },
+      "sdcard_camera": {
+        "nature": 1,
+        "people": 1
+      },
+      "photoscans": {
+        "documents": 2
+      },
+      "photoscans_ja": {
+        "documents": 1,
+        "(invalid)": 1
+      }
+    },
+    "repeat_first": {
+      "sample_file": "00_KTP Farhan 1.jpg",
+      "http_status": 200,
+      "wall_ms": 766,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\"ID card\", \"personal information\", \"ID number\", \"name\", \"date of birth\"],\n  \"caption\": \"Personal ID card with detailed personal and contact information.\",\n  \"contains_text\": true,\n  \"text_kind\": \"id\",\n  \"confidence\": 0.95\n}",
+      "matches_first": true,
+      "same_category": true
+    },
+    "noted_samples": [
+      {
+        "sample_file": "00_KTP Farhan 1.jpg",
+        "note": "ID card (KTP), Indonesian",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "id",
+        "tags": [
+          "id card",
+          "personal information",
+          "id number",
+          "name",
+          "date of birth"
+        ],
+        "caption": "Personal ID card with detailed personal and contact information.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "01_もし1000万円当ったら.jpg",
+        "note": "Japanese document photo",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "personal note",
+          "travel plans"
+        ],
+        "caption": "Personal handwritten note detailing travel plans and financial details.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "feminism",
+          "feminist",
+          "feminine",
+          "gender"
+        ],
+        "caption": "Handwritten text on a page, possibly a document or essay.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwritten",
+          "text",
+          "writing"
+        ],
+        "caption": "Handwritten text on lined paper",
+        "valid_json": true
+      },
+      {
+        "sample_file": "04_IMG_7766.HEIC",
+        "note": "HEIC",
+        "category": "events",
+        "contains_text": true,
+        "text_kind": "screenshot",
+        "tags": [
+          "beach",
+          "group",
+          "summer"
+        ],
+        "caption": "Group photo of friends on a beach",
+        "valid_json": true
+      },
+      {
+        "sample_file": "05_IMG_7768.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "beach",
+          "group",
+          "sitting",
+          "trees",
+          "sun"
+        ],
+        "caption": "Group photo of people sitting on the beach with trees in the background.",
+        "valid_json": true
+      }
+    ]
+  },
+  {
+    "file": "qwen3vl-4b_512.json",
+    "model": "qwen3vl-4b",
+    "px": 512,
+    "status": "completed",
+    "load_s": 2.59,
+    "vram_after_load_mib": 6080.0,
+    "vram_peak_mib": 6120.0,
+    "vram_delta_mib": 4313.0,
+    "valid_json_pct": 100.0,
+    "n_ok": 60,
+    "n": 60,
+    "http_errors": 0,
+    "parse_errors": 0,
+    "median_s": 1.01,
+    "p90_s": 1.08,
+    "mean_s": 1.02,
+    "min_s": 0.93,
+    "max_s": 1.15,
+    "category_distribution": {
+      "screenshots": 20,
+      "people": 17,
+      "documents": 12,
+      "nature": 3,
+      "family": 2,
+      "pets": 1,
+      "travel": 1,
+      "vehicles": 1,
+      "memes": 1,
+      "events": 1,
+      "food": 1
+    },
+    "hit_rates": {
+      "screenshots": {
+        "hits": 10,
+        "n": 10,
+        "rate_pct": 100.0
+      },
+      "screenshots_text": {
+        "hits": 4,
+        "n": 4,
+        "rate_pct": 100.0
+      },
+      "memes_social": {
+        "hits": 1,
+        "n": 10,
+        "rate_pct": 10.0
+      },
+      "documents_papers": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      },
+      "documents_papers_receipts": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      }
+    },
+    "by_label_group": {
+      "documents_papers": {
+        "documents": 4
+      },
+      "heic": {
+        "people": 2
+      },
+      "camera_photo": {
+        "pets": 1,
+        "nature": 1,
+        "screenshots": 4,
+        "documents": 1,
+        "travel": 1
+      },
+      "screenshots": {
+        "screenshots": 6
+      },
+      "android_media": {
+        "people": 3,
+        "documents": 1,
+        "vehicles": 1,
+        "screenshots": 1
+      },
+      "pictures_download": {
+        "people": 4
+      },
+      "twitter": {
+        "memes": 1,
+        "people": 1
+      },
+      "line": {
+        "events": 1,
+        "screenshots": 1
+      },
+      "sdcard": {
+        "people": 4
+      },
+      "memes_social": {
+        "screenshots": 1,
+        "people": 1,
+        "food": 1,
+        "family": 1
+      },
+      "people_food_travel": {
+        "documents": 1,
+        "screenshots": 1,
+        "people": 1,
+        "nature": 1
+      },
+      "screenshots_text": {
+        "screenshots": 4
+      },
+      "instagram": {
+        "people": 1,
+        "documents": 1
+      },
+      "telegram": {
+        "screenshots": 2
+      },
+      "sdcard_camera": {
+        "nature": 1,
+        "family": 1
+      },
+      "photoscans": {
+        "documents": 2
+      },
+      "photoscans_ja": {
+        "documents": 2
+      }
+    },
+    "repeat_first": {
+      "sample_file": "00_KTP Farhan 1.jpg",
+      "http_status": 200,
+      "wall_ms": 949,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"id\",\n    \"photo\",\n    \"indonesia\"\n  ],\n  \"caption\": \"Indonesian ID card with photo and personal details.\",\n  \"contains_text\": true,\n  \"text_kind\": \"id\",\n  \"confidence\": 0.98\n}",
+      "matches_first": true,
+      "same_category": true
+    },
+    "noted_samples": [
+      {
+        "sample_file": "00_KTP Farhan 1.jpg",
+        "note": "ID card (KTP), Indonesian",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "id",
+        "tags": [
+          "id",
+          "photo",
+          "indonesia"
+        ],
+        "caption": "Indonesian ID card with photo and personal details.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "01_もし1000万円当ったら.jpg",
+        "note": "Japanese document photo",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "japanese",
+          "note"
+        ],
+        "caption": "Japanese handwritten note on lined paper",
+        "valid_json": true
+      },
+      {
+        "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "notes",
+          "journal"
+        ],
+        "caption": "Handwritten notes on a document page with text in Indonesian.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "notebook",
+          "grid"
+        ],
+        "caption": "Handwritten note on lined paper with grid lines.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "04_IMG_7766.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "05_IMG_7768.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      }
+    ]
+  },
+  {
+    "file": "qwen3vl-4b_640.json",
+    "model": "qwen3vl-4b",
+    "px": 640,
+    "status": "completed",
+    "load_s": 2.55,
+    "vram_after_load_mib": 6079.0,
+    "vram_peak_mib": 6150.0,
+    "vram_delta_mib": 4339.0,
+    "valid_json_pct": 100.0,
+    "n_ok": 60,
+    "n": 60,
+    "http_errors": 0,
+    "parse_errors": 0,
+    "median_s": 1.05,
+    "p90_s": 1.15,
+    "mean_s": 1.06,
+    "min_s": 0.96,
+    "max_s": 1.24,
+    "category_distribution": {
+      "screenshots": 20,
+      "people": 17,
+      "documents": 11,
+      "nature": 3,
+      "memes": 2,
+      "family": 2,
+      "pets": 1,
+      "travel": 1,
+      "vehicles": 1,
+      "events": 1,
+      "food": 1
+    },
+    "hit_rates": {
+      "screenshots": {
+        "hits": 10,
+        "n": 10,
+        "rate_pct": 100.0
+      },
+      "screenshots_text": {
+        "hits": 4,
+        "n": 4,
+        "rate_pct": 100.0
+      },
+      "memes_social": {
+        "hits": 1,
+        "n": 10,
+        "rate_pct": 10.0
+      },
+      "documents_papers": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      },
+      "documents_papers_receipts": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      }
+    },
+    "by_label_group": {
+      "documents_papers": {
+        "documents": 4
+      },
+      "heic": {
+        "people": 2
+      },
+      "camera_photo": {
+        "pets": 1,
+        "nature": 1,
+        "screenshots": 4,
+        "documents": 1,
+        "travel": 1
+      },
+      "screenshots": {
+        "screenshots": 6
+      },
+      "android_media": {
+        "people": 3,
+        "memes": 1,
+        "vehicles": 1,
+        "screenshots": 1
+      },
+      "pictures_download": {
+        "people": 4
+      },
+      "twitter": {
+        "memes": 1,
+        "people": 1
+      },
+      "line": {
+        "events": 1,
+        "screenshots": 1
+      },
+      "sdcard": {
+        "people": 4
+      },
+      "memes_social": {
+        "screenshots": 1,
+        "people": 1,
+        "food": 1,
+        "family": 1
+      },
+      "people_food_travel": {
+        "documents": 1,
+        "screenshots": 1,
+        "people": 1,
+        "nature": 1
+      },
+      "screenshots_text": {
+        "screenshots": 4
+      },
+      "instagram": {
+        "people": 1,
+        "documents": 1
+      },
+      "telegram": {
+        "screenshots": 2
+      },
+      "sdcard_camera": {
+        "nature": 1,
+        "family": 1
+      },
+      "photoscans": {
+        "documents": 2
+      },
+      "photoscans_ja": {
+        "documents": 2
+      }
+    },
+    "repeat_first": {
+      "sample_file": "00_KTP Farhan 1.jpg",
+      "http_status": 200,
+      "wall_ms": 1001,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"id\",\n    \"ktp\",\n    \"indonesia\"\n  ],\n  \"caption\": \"Indonesian ID card with photo and personal details\",\n  \"contains_text\": true,\n  \"text_kind\": \"id\",\n  \"confidence\": 0.98\n}",
+      "matches_first": true,
+      "same_category": true
+    },
+    "noted_samples": [
+      {
+        "sample_file": "00_KTP Farhan 1.jpg",
+        "note": "ID card (KTP), Indonesian",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "id",
+        "tags": [
+          "id",
+          "ktp",
+          "indonesia"
+        ],
+        "caption": "Indonesian ID card with photo and personal details",
+        "valid_json": true
+      },
+      {
+        "sample_file": "01_もし1000万円当ったら.jpg",
+        "note": "Japanese document photo",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "journal",
+          "text"
+        ],
+        "caption": "Handwritten Japanese text on lined paper",
+        "valid_json": true
+      },
+      {
+        "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "text",
+          "notes"
+        ],
+        "caption": "Handwritten notes on paper with text in Indonesian.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "journal",
+          "notebook"
+        ],
+        "caption": "Handwritten Japanese text on lined paper",
+        "valid_json": true
+      },
+      {
+        "sample_file": "04_IMG_7766.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "05_IMG_7768.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under green trees.",
+        "valid_json": true
+      }
+    ]
+  },
+  {
+    "file": "qwen3vl-4b_768.json",
+    "model": "qwen3vl-4b",
+    "px": 768,
+    "status": "completed",
+    "load_s": 2.57,
+    "vram_after_load_mib": 6075.0,
+    "vram_peak_mib": 6181.0,
+    "vram_delta_mib": 4375.0,
+    "valid_json_pct": 100.0,
+    "n_ok": 60,
+    "n": 60,
+    "http_errors": 0,
+    "parse_errors": 0,
+    "median_s": 1.11,
+    "p90_s": 1.22,
+    "mean_s": 1.12,
+    "min_s": 0.98,
+    "max_s": 1.3,
+    "category_distribution": {
+      "screenshots": 20,
+      "people": 17,
+      "documents": 12,
+      "nature": 3,
+      "family": 2,
+      "pets": 1,
+      "travel": 1,
+      "vehicles": 1,
+      "memes": 1,
+      "events": 1,
+      "food": 1
+    },
+    "hit_rates": {
+      "screenshots": {
+        "hits": 10,
+        "n": 10,
+        "rate_pct": 100.0
+      },
+      "screenshots_text": {
+        "hits": 4,
+        "n": 4,
+        "rate_pct": 100.0
+      },
+      "memes_social": {
+        "hits": 1,
+        "n": 10,
+        "rate_pct": 10.0
+      },
+      "documents_papers": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      },
+      "documents_papers_receipts": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      }
+    },
+    "by_label_group": {
+      "documents_papers": {
+        "documents": 4
+      },
+      "heic": {
+        "people": 2
+      },
+      "camera_photo": {
+        "pets": 1,
+        "nature": 1,
+        "screenshots": 4,
+        "documents": 1,
+        "travel": 1
+      },
+      "screenshots": {
+        "screenshots": 6
+      },
+      "android_media": {
+        "people": 3,
+        "documents": 1,
+        "vehicles": 1,
+        "screenshots": 1
+      },
+      "pictures_download": {
+        "people": 4
+      },
+      "twitter": {
+        "memes": 1,
+        "people": 1
+      },
+      "line": {
+        "events": 1,
+        "screenshots": 1
+      },
+      "sdcard": {
+        "people": 4
+      },
+      "memes_social": {
+        "screenshots": 1,
+        "people": 1,
+        "food": 1,
+        "family": 1
+      },
+      "people_food_travel": {
+        "documents": 1,
+        "screenshots": 1,
+        "people": 1,
+        "nature": 1
+      },
+      "screenshots_text": {
+        "screenshots": 4
+      },
+      "instagram": {
+        "people": 1,
+        "documents": 1
+      },
+      "telegram": {
+        "screenshots": 2
+      },
+      "sdcard_camera": {
+        "nature": 1,
+        "family": 1
+      },
+      "photoscans": {
+        "documents": 2
+      },
+      "photoscans_ja": {
+        "documents": 2
+      }
+    },
+    "repeat_first": {
+      "sample_file": "00_KTP Farhan 1.jpg",
+      "http_status": 200,
+      "wall_ms": 986,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"id\",\n    \"ktp\",\n    \"indonesia\"\n  ],\n  \"caption\": \"Indonesian ID card with photo and personal details\",\n  \"contains_text\": true,\n  \"text_kind\": \"id\",\n  \"confidence\": 0.98\n}",
+      "matches_first": true,
+      "same_category": true
+    },
+    "noted_samples": [
+      {
+        "sample_file": "00_KTP Farhan 1.jpg",
+        "note": "ID card (KTP), Indonesian",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "id",
+        "tags": [
+          "id",
+          "ktp",
+          "indonesia"
+        ],
+        "caption": "Indonesian ID card with photo and personal details",
+        "valid_json": true
+      },
+      {
+        "sample_file": "01_もし1000万円当ったら.jpg",
+        "note": "Japanese document photo",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "journal",
+          "reflection"
+        ],
+        "caption": "Handwritten Japanese text on lined paper.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "notes",
+          "study"
+        ],
+        "caption": "Handwritten notes on feminism and history",
+        "valid_json": true
+      },
+      {
+        "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "japanese",
+          "notebook"
+        ],
+        "caption": "Japanese handwritten note on lined paper",
+        "valid_json": true
+      },
+      {
+        "sample_file": "04_IMG_7766.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "05_IMG_7768.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      }
+    ]
+  }
+]

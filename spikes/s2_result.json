@@ -1,0 +1,3599 @@
+{
+  "device_present": true,
+  "device_name": "A34 milik Farhan",
+  "enum_seconds": 0.066,
+  "download_folder_seconds": 0.967,
+  "download_items": 133,
+  "download_listing": [
+    {
+      "name": "名刺(他人)-Aulia Farhan Hanif.png",
+      "size": 186607,
+      "size_type": "int",
+      "size_is_real_int": true,
+      "date_modified": "2023-05-02 03:54:27+00:00"
+    },
+    {
+      "name": "08311349 Fariz Wahyu Prigandana.pdf",
+      "size": 6221045,
+      "size_type": "int",
+      "size_is_real_int": true,
+      "date_modified": "2022-10-14 08:28:54+00:00"
+    },
+    {
+      "name": "Rencana Skripsi.docx",
+      "size": 715443,
+      "size_type": "int",
+      "size_is_real_int": true,
+      "date_modified": "2023-11-25 07:03:50+00:00"
+    },
+    {
+      "name": "19032025014248.pdf",
+      "size": 329762,
+      "size_type": "int",
+      "size_is_real_int": true,
+      "date_modified": "2025-03-19 08:14:48+00:00"
+    },
+    {
+      "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+      "size": 5324029,
+      "size_type": "int",
+      "size_is_real_int": true,
+      "date_modified": "2021-04-08 14:55:01+00:00"
+    }
+  ],
+  "phone_to_pc": {
+    "name": "名刺(他人)-Aulia Farhan Hanif.png",
+    "phone_size": 186607,
+    "local_size": 186607,
+    "success": true,
+    "seconds": 0.297,
+    "api": "shell.NameSpace(localDir).CopyHere(srcFolderItem, 0x14)"
+  },
+  "pc_to_phone": {
+    "local_size": 22,
+    "methods": [
+      {
+        "method": "string_path",
+        "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\phonebridge_spike.txt",
+        "success": false,
+        "size": 0,
+        "right_size": false,
+        "seconds": 14.043,
+        "api": "phone_folder.CopyHere(arg, 0x14)"
+      },
+      {
+        "method": "FolderItem",
+        "argument": "phonebridge_spike.txt",
+        "success": false,
+        "size": 0,
+        "right_size": false,
+        "seconds": 14.021,
+        "api": "phone_folder.CopyHere(arg, 0x14)"
+      }
+    ]
+  },
+  "delete": {
+    "api": "item.InvokeVerb('Delete') in 45 s subprocess",
+    "events": [
+      {
+        "name": "phonebridge_spike.txt / phonebridge_spike_renamed.txt",
+        "kind": "test file",
+        "success": false,
+        "reason": "test file was never created, so there was no phone test file to delete"
+      },
+      {
+        "name": "PhoneBridgeTest",
+        "kind": "folder",
+        "verbs": [
+          "&Open",
+          "Pin to &Quick access",
+          "&Pin to Start",
+          "Create Playlist",
+          "Cu&t",
+          "&Copy",
+          "&Delete",
+          "Rena&me",
+          "P&roperties"
+        ],
+        "invoke_method": "dynamic FolderItem.InvokeVerb('Delete')",
+        "success": true
+      }
+    ],
+    "prompts_or_modal_risk": "unknown"
+  },
+  "create_folder": [
+    {
+      "method": "CopyHere_string_path",
+      "api": "storage_folder.CopyHere(arg, 0x14)",
+      "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\PhoneBridgeTest",
+      "success": false,
+      "seconds": 5.038
+    },
+    {
+      "method": "CopyHere_FolderItem",
+      "api": "storage_folder.CopyHere(arg, 0x14)",
+      "argument": "PhoneBridgeTest",
+      "success": false,
+      "seconds": 5.038
+    },
+    {
+      "method": "NewFolder",
+      "api": "storage_folder.NewFolder('PhoneBridgeTest')",
+      "success": true,
+      "seconds": 3.485
+    },
+    {
+      "method": "InvokeVerb",
+      "api": "storage_folder.Self.Verbs()/InvokeVerb(applicable verb)",
+      "attempted": true,
+      "methods": [
+        {
+          "verb": "verbs_error:AttributeError(\"'<win32com.gen_py.Microsoft Shell Controls And Automation.Folder instance at 0x2064566310080>' object has no attribute 'Verbs'\")",
+          "invoked": false,
+          "error": "AttributeError(\"'<win32com.gen_py.Microsoft Shell Controls And Automation.Folder instance at 0x2064566310080>' object has no attribute 'InvokeVerb'\")"
+        }
+      ],
+      "error": null,
+      "verbs": [
+        "verbs_error:AttributeError(\"'<win32com.gen_py.Microsoft Shell Controls And Automation.Folder instance at 0x2064566310080>' object has no attribute 'Verbs'\")"
+      ],
+      "applicable_verbs": [
+        "verbs_error:AttributeError(\"'<win32com.gen_py.Microsoft Shell Controls And Automation.Folder instance at 0x2064566310080>' object has no attribute 'Verbs'\")"
+      ]
+    }
+  ],
+  "rename": {
+    "success": false,
+    "reason": "test file not present"
+  },
+  "phone_artifacts_left": [
+    "Download/phonebridge_copy_item.txt",
+    "Download/phonebridge_copy_path.txt",
+    "Download/phonebridge_copy_path_renamed.txt",
+    "Internal storage/PhoneBridgeTest2"
+  ],
+  "download_folder_name": "Download",
+  "pc_to_phone_focused_round": {
+    "folder_create": {
+      "method": "storageFolder.NewFolder('PhoneBridgeTest2')",
+      "success": true,
+      "seconds": 3.073
+    },
+    "attempts": [
+      {
+        "id": "A_download_path",
+        "target": "Download",
+        "exact_call": "target.CopyHere(pathString, 0x14)",
+        "argument": "C:\\Users\\fhani\\Projects\\phone-bridge\\spikes\\tmp\\phonebridge_spike.txt",
+        "wait_seconds": 27.733,
+        "success": true,
+        "appeared": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          }
+        ],
+        "before": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          },
+          {
+            "name": "08311349 Fariz Wahyu Prigandana.pdf",
+            "size": 6221045
+          },
+          {
+            "name": "Rencana Skripsi.docx",
+            "size": 715443
+          },
+          {
+            "name": "19032025014248.pdf",
+            "size": 329762
+          },
+          {
+            "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 5324029
+          },
+          {
+            "name": "Skripsi Format Jurnal.pdf",
+            "size": 701855
+          },
+          {
+            "name": "420bb0b57689ac8a83c966abf38c7d09.pdf",
+            "size": 946575
+          },
+          {
+            "name": "Lembar Pengesahan 2-1.pdf",
+            "size": 50905
+          },
+          {
+            "name": "Lembar Pengesahan.pdf",
+            "size": 230633
+          },
+          {
+            "name": "Lembar Pengesahan_edit TTD.pdf",
+            "size": 244036
+          },
+          {
+            "name": "BAB_I.pdf",
+            "size": 20932
+          },
+          {
+            "name": "1086-2626-1-SM.pdf",
+            "size": 796055
+          },
+          {
+            "name": ".td28f583_ADB97FE4A7306F3F2F1993704B171FEDA7F3AED22D46BCC5F98000AE8E5CD455A3E29533AD907A07F334F0CE0A7F609A",
+            "size": 0
+          },
+          {
+            "name": "Form Penyerahan Skripsi.pdf",
+            "size": 559192
+          },
+          {
+            "name": "SINATRA.pdf",
+            "size": 96152
+          },
+          {
+            "name": "Aulia Farhan Hanif TM3 – Penerjemahan Sosiokultural 漫画：苺ましまろ.docx",
+            "size": 18477
+          },
+          {
+            "name": "mx700-mx800-administrator-guide-ce91.pdf",
+            "size": 11317043
+          },
+          {
+            "name": "5064a9ff-7.png",
+            "size": 2212068
+          },
+          {
+            "name": "worddetail.html",
+            "size": 10312
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-2.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1).pdf",
+            "size": 442536
+          },
+          {
+            "name": "1585401198106.jpg",
+            "size": 124382
+          },
+          {
+            "name": "IMG_7766.HEIC",
+            "size": 3669008
+          },
+          {
+            "name": "133_20220324080910_Materi  3 Etika Bisnis.pptx",
+            "size": 1091072
+          },
+          {
+            "name": "TI02a - Sistem Komputer.pdf",
+            "size": 3231566
+          },
+          {
+            "name": "Screenshot_20231204-094034_BCA_mobile.jpg",
+            "size": 101212
+          },
+          {
+            "name": ".exmu-cfg1.data",
+            "size": 32
+          },
+          {
+            "name": "Surat-Keterangan-Lulus.pdf",
+            "size": 58498
+          },
+          {
+            "name": "kanjidetail.html",
+            "size": 11143
+          },
+          {
+            "name": "Tema_dan_kelompok_PKBJ.docx",
+            "size": 20913
+          },
+          {
+            "name": "Book_4085100700-R2---1318_light.cleaned-f6e735527445ef4510379567361cc330.pdf",
+            "size": 2158236
+          },
+          {
+            "name": "Surat Keteranga Aktif Aulia Farhan Hanif.pdf",
+            "size": 150189
+          },
+          {
+            "name": "Kuis 4 Aulia Farhan Hanif.pdf",
+            "size": 11722490
+          },
+          {
+            "name": "daa0217e-5.png",
+            "size": 1974568
+          },
+          {
+            "name": "play-pause-stop-audio.pdf",
+            "size": 273154
+          },
+          {
+            "name": "UTS Moji-Goi Kelas A Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 292849
+          },
+          {
+            "name": "reSeleipt_58461_07_12_12_10_25.png",
+            "size": 567409
+          },
+          {
+            "name": "Laporan Individu MMD.docx",
+            "size": 38062
+          },
+          {
+            "name": "Kanji Bab 6 & 7 Intermediate Kanji.pdf",
+            "size": 483284
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1-20.pdf",
+            "size": 441802
+          },
+          {
+            "name": "quiz-meaning.html",
+            "size": 29575
+          },
+          {
+            "name": "Materi Bunpo6 N2 - SKM Bunpo N2 01-10.pdf",
+            "size": 8704871
+          },
+          {
+            "name": "Kompre 21-02-2025.docx",
+            "size": 1642780
+          },
+          {
+            "name": "19032025005938.pdf",
+            "size": 3737581
+          },
+          {
+            "name": "tutorial-aplikasi-penjumlahan.pdf",
+            "size": 486878
+          },
+          {
+            "name": "twibbon sasjep__.png",
+            "size": 4911685
+          },
+          {
+            "name": ".thumbcache_001",
+            "size": 148
+          },
+          {
+            "name": "X",
+            "size": 0
+          },
+          {
+            "name": "image.jpg",
+            "size": 2281544
+          },
+          {
+            "name": "Sertifikat JLPT N2 - Aulia Farhan Hanif.pdf",
+            "size": 3266096
+          },
+          {
+            "name": "25877197.pdf",
+            "size": 2017435
+          },
+          {
+            "name": "c6c12a39-c.png",
+            "size": 1804172
+          },
+          {
+            "name": "IMG_7768.HEIC",
+            "size": 3661646
+          },
+          {
+            "name": "Kata Pengantar.pdf",
+            "size": 294847
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.PDF",
+            "size": 495844
+          },
+          {
+            "name": "Dekiru Nihongo Shokyuu.pdf",
+            "size": 71035102
+          },
+          {
+            "name": "Lembar Pengesahan 2.pdf",
+            "size": 50905
+          },
+          {
+            "name": "UAS Jurnalistik - Aulia Farhan Hanif.pdf",
+            "size": 587163
+          },
+          {
+            "name": "a5747e20-c.png",
+            "size": 1889359
+          },
+          {
+            "name": "sdp110320f.pdf",
+            "size": 824340
+          },
+          {
+            "name": "AULIA FARHAN HANIF.pdf",
+            "size": 985211
+          },
+          {
+            "name": "Form Penyerahan MMD.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang.pdf",
+            "size": 605788
+          },
+          {
+            "name": "Panduan.pdf",
+            "size": 989219
+          },
+          {
+            "name": "toaz.info-shin-kanzen-master-n3-grammar-pr_e9b3beaa9e8ffba4546a3b238608c21b.pdf",
+            "size": 17384564
+          },
+          {
+            "name": "4594_91328286902_3420581_n.jpg",
+            "size": 43277
+          },
+          {
+            "name": "Air Cond Operation Manual SED_SMD.pdf",
+            "size": 2279279
+          },
+          {
+            "name": "Vaksin Farhan ke 1.jpg",
+            "size": 676806
+          },
+          {
+            "name": "TTD.pdf",
+            "size": 399424
+          },
+          {
+            "name": "TestCaseSuite.zip",
+            "size": 193684
+          },
+          {
+            "name": "C103Appset.pdf",
+            "size": 5786034
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.PDF",
+            "size": 24860
+          },
+          {
+            "name": "carey_on_the_telegraph.pdf",
+            "size": 1762945
+          },
+          {
+            "name": "Menu Updatedpdf.pdf",
+            "size": 13434096
+          },
+          {
+            "name": "Cerpen - Aulia Farhan Hanif V1.docx",
+            "size": 18049
+          },
+          {
+            "name": "977689.pdf",
+            "size": 313178
+          },
+          {
+            "name": "IMG-20260407-WA0001.jpg",
+            "size": 70013
+          },
+          {
+            "name": "Tracking-Yudisium.pdf",
+            "size": 32924
+          },
+          {
+            "name": "Adobe Acrobat",
+            "size": 0
+          },
+          {
+            "name": "Cluster.pdf",
+            "size": 27978
+          },
+          {
+            "name": "SOP-Akademik-Pendaftaran-Yudisium.pdf",
+            "size": 367706
+          },
+          {
+            "name": "28596530-e.png",
+            "size": 1815038
+          },
+          {
+            "name": "ELE MET-COM A-8191.pdf",
+            "size": 2925295
+          },
+          {
+            "name": "205110200111006.pdf",
+            "size": 493838
+          },
+          {
+            "name": "OGQ0YjNmNjAxOTc3ZjI0ZGM0MDdkYTJlOGFjYWQ0Y2NlMDkwODg3MQ==.pdf",
+            "size": 568619
+          },
+          {
+            "name": "3641 Aulia Farhan Hanif.pdf",
+            "size": 126941
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(1).PDF",
+            "size": 495669
+          },
+          {
+            "name": "9420aeef-7.png",
+            "size": 1225623
+          },
+          {
+            "name": "Script.docx",
+            "size": 22924
+          },
+          {
+            "name": "PhoneBG.jpg",
+            "size": 367912
+          },
+          {
+            "name": "dolby-atmos_sound-bar-setup-guide.pdf",
+            "size": 218999
+          },
+          {
+            "name": "UAS Metode Penelitian Budaya - Aulia Farhan Hanif.pdf",
+            "size": 633016
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang",
+            "size": 704983
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.php_&id=8bba88a83d3fe7eb81e701ddb0ea029aa27dac0d.docx",
+            "size": 80147
+          },
+          {
+            "name": "UTS Ilmu Komunikasi - Aulia Farhan Hanif - 205110200111006.docx",
+            "size": 18385
+          },
+          {
+            "name": "TTD2.pdf",
+            "size": 253000
+          },
+          {
+            "name": "PhoneBG1.jpg",
+            "size": 383856
+          },
+          {
+            "name": "Skripsi Aulia Farhan Hanif.docx",
+            "size": 38515
+          },
+          {
+            "name": "Pengumuman JLPT 2023 Desember - Malang_231202_174055.pdf",
+            "size": 586459
+          },
+          {
+            "name": "SKRIPSI_FIB_AULIA FARHAN HANIF_205110200111006.pdf",
+            "size": 3478540
+          },
+          {
+            "name": "tutorial-dragndrop.pdf",
+            "size": 281112
+          },
+          {
+            "name": "reSeleipt_58461_07_12_08_41_55.png",
+            "size": 567409
+          },
+          {
+            "name": "A_01-DOC001-TIN_Card_in_V1-fo-xsl_DN261775098178328170845ce.pdf",
+            "size": 1009171
+          },
+          {
+            "name": "quiz.html",
+            "size": 26620
+          },
+          {
+            "name": "1000045310.pdf",
+            "size": 79264
+          },
+          {
+            "name": "Skripsi (12-12-2023).docx",
+            "size": 195179
+          },
+          {
+            "name": "Kuis Kajian Budaya A - Aulia Farhan Hanif.docx",
+            "size": 15083
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.docx",
+            "size": 11526
+          },
+          {
+            "name": "JLPT N1 Test Voucher_231202_174111.pdf",
+            "size": 50489
+          },
+          {
+            "name": "Telegram",
+            "size": 0
+          },
+          {
+            "name": "combinepdf.pdf",
+            "size": 11743688
+          },
+          {
+            "name": "Skripsi BAB 1-3 (08-03-2024).docx",
+            "size": 357361
+          },
+          {
+            "name": "jiptummpp-gdl-adishuzain-49662-3-babii.pdf",
+            "size": 281905
+          },
+          {
+            "name": "名刺(個人)-Aulia Farhan Hanif.png",
+            "size": 270165
+          },
+          {
+            "name": "TestCaseSuite.csv",
+            "size": 267741
+          },
+          {
+            "name": "71829_050118.pdf",
+            "size": 5858713
+          },
+          {
+            "name": "Vaksin Farhan ke 2.jpg",
+            "size": 605358
+          },
+          {
+            "name": "Laporan Individu MMD.pdf",
+            "size": 2046799
+          },
+          {
+            "name": "Kontrak Probation - Aulia Farhan Hanif.pdf",
+            "size": 3744152
+          },
+          {
+            "name": "IMG_7766.jpg",
+            "size": 3220214
+          },
+          {
+            "name": "IMG_7768.jpg",
+            "size": 3098008
+          },
+          {
+            "name": "9-12-1-PB.pdf",
+            "size": 382989
+          },
+          {
+            "name": "Form Sumbangan Buku.pdf",
+            "size": 560845
+          },
+          {
+            "name": "0c2cca3b-5.png",
+            "size": 1770131
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(2).PDF",
+            "size": 496339
+          },
+          {
+            "name": "50be035cfbaac6901beea0cf5104af26.pdf",
+            "size": 73709
+          },
+          {
+            "name": "espresso-coffee-maker-moderna.pdf",
+            "size": 147153
+          },
+          {
+            "name": "ch9-introduction_to_actionscript.pdf",
+            "size": 251331
+          },
+          {
+            "name": "Prosedur-yudisium-2025.pdf",
+            "size": 446140
+          },
+          {
+            "name": "Formulir Yudiisum Aulia Farhan Hanif.pdf",
+            "size": 148832
+          },
+          {
+            "name": "Form SAC - Aulia Farhan Hanif.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Ariete-Coffee-Maker-1318-AR0.pdf",
+            "size": 1548536
+          }
+        ],
+        "after": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          },
+          {
+            "name": "08311349 Fariz Wahyu Prigandana.pdf",
+            "size": 6221045
+          },
+          {
+            "name": "Rencana Skripsi.docx",
+            "size": 715443
+          },
+          {
+            "name": "19032025014248.pdf",
+            "size": 329762
+          },
+          {
+            "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 5324029
+          },
+          {
+            "name": "Skripsi Format Jurnal.pdf",
+            "size": 701855
+          },
+          {
+            "name": "420bb0b57689ac8a83c966abf38c7d09.pdf",
+            "size": 946575
+          },
+          {
+            "name": "Lembar Pengesahan 2-1.pdf",
+            "size": 50905
+          },
+          {
+            "name": "Lembar Pengesahan.pdf",
+            "size": 230633
+          },
+          {
+            "name": "Lembar Pengesahan_edit TTD.pdf",
+            "size": 244036
+          },
+          {
+            "name": "BAB_I.pdf",
+            "size": 20932
+          },
+          {
+            "name": "1086-2626-1-SM.pdf",
+            "size": 796055
+          },
+          {
+            "name": ".td28f583_ADB97FE4A7306F3F2F1993704B171FEDA7F3AED22D46BCC5F98000AE8E5CD455A3E29533AD907A07F334F0CE0A7F609A",
+            "size": 0
+          },
+          {
+            "name": "Form Penyerahan Skripsi.pdf",
+            "size": 559192
+          },
+          {
+            "name": "SINATRA.pdf",
+            "size": 96152
+          },
+          {
+            "name": "Aulia Farhan Hanif TM3 – Penerjemahan Sosiokultural 漫画：苺ましまろ.docx",
+            "size": 18477
+          },
+          {
+            "name": "mx700-mx800-administrator-guide-ce91.pdf",
+            "size": 11317043
+          },
+          {
+            "name": "5064a9ff-7.png",
+            "size": 2212068
+          },
+          {
+            "name": "worddetail.html",
+            "size": 10312
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-2.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1).pdf",
+            "size": 442536
+          },
+          {
+            "name": "1585401198106.jpg",
+            "size": 124382
+          },
+          {
+            "name": "IMG_7766.HEIC",
+            "size": 3669008
+          },
+          {
+            "name": "133_20220324080910_Materi  3 Etika Bisnis.pptx",
+            "size": 1091072
+          },
+          {
+            "name": "TI02a - Sistem Komputer.pdf",
+            "size": 3231566
+          },
+          {
+            "name": "Screenshot_20231204-094034_BCA_mobile.jpg",
+            "size": 101212
+          },
+          {
+            "name": ".exmu-cfg1.data",
+            "size": 32
+          },
+          {
+            "name": "Surat-Keterangan-Lulus.pdf",
+            "size": 58498
+          },
+          {
+            "name": "kanjidetail.html",
+            "size": 11143
+          },
+          {
+            "name": "Tema_dan_kelompok_PKBJ.docx",
+            "size": 20913
+          },
+          {
+            "name": "Book_4085100700-R2---1318_light.cleaned-f6e735527445ef4510379567361cc330.pdf",
+            "size": 2158236
+          },
+          {
+            "name": "Surat Keteranga Aktif Aulia Farhan Hanif.pdf",
+            "size": 150189
+          },
+          {
+            "name": "Kuis 4 Aulia Farhan Hanif.pdf",
+            "size": 11722490
+          },
+          {
+            "name": "daa0217e-5.png",
+            "size": 1974568
+          },
+          {
+            "name": "play-pause-stop-audio.pdf",
+            "size": 273154
+          },
+          {
+            "name": "UTS Moji-Goi Kelas A Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 292849
+          },
+          {
+            "name": "reSeleipt_58461_07_12_12_10_25.png",
+            "size": 567409
+          },
+          {
+            "name": "Laporan Individu MMD.docx",
+            "size": 38062
+          },
+          {
+            "name": "Kanji Bab 6 & 7 Intermediate Kanji.pdf",
+            "size": 483284
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1-20.pdf",
+            "size": 441802
+          },
+          {
+            "name": "quiz-meaning.html",
+            "size": 29575
+          },
+          {
+            "name": "Materi Bunpo6 N2 - SKM Bunpo N2 01-10.pdf",
+            "size": 8704871
+          },
+          {
+            "name": "Kompre 21-02-2025.docx",
+            "size": 1642780
+          },
+          {
+            "name": "19032025005938.pdf",
+            "size": 3737581
+          },
+          {
+            "name": "tutorial-aplikasi-penjumlahan.pdf",
+            "size": 486878
+          },
+          {
+            "name": "twibbon sasjep__.png",
+            "size": 4911685
+          },
+          {
+            "name": ".thumbcache_001",
+            "size": 148
+          },
+          {
+            "name": "X",
+            "size": 0
+          },
+          {
+            "name": "image.jpg",
+            "size": 2281544
+          },
+          {
+            "name": "Sertifikat JLPT N2 - Aulia Farhan Hanif.pdf",
+            "size": 3266096
+          },
+          {
+            "name": "25877197.pdf",
+            "size": 2017435
+          },
+          {
+            "name": "c6c12a39-c.png",
+            "size": 1804172
+          },
+          {
+            "name": "IMG_7768.HEIC",
+            "size": 3661646
+          },
+          {
+            "name": "Kata Pengantar.pdf",
+            "size": 294847
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.PDF",
+            "size": 495844
+          },
+          {
+            "name": "Dekiru Nihongo Shokyuu.pdf",
+            "size": 71035102
+          },
+          {
+            "name": "Lembar Pengesahan 2.pdf",
+            "size": 50905
+          },
+          {
+            "name": "UAS Jurnalistik - Aulia Farhan Hanif.pdf",
+            "size": 587163
+          },
+          {
+            "name": "a5747e20-c.png",
+            "size": 1889359
+          },
+          {
+            "name": "sdp110320f.pdf",
+            "size": 824340
+          },
+          {
+            "name": "AULIA FARHAN HANIF.pdf",
+            "size": 985211
+          },
+          {
+            "name": "Form Penyerahan MMD.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang.pdf",
+            "size": 605788
+          },
+          {
+            "name": "Panduan.pdf",
+            "size": 989219
+          },
+          {
+            "name": "toaz.info-shin-kanzen-master-n3-grammar-pr_e9b3beaa9e8ffba4546a3b238608c21b.pdf",
+            "size": 17384564
+          },
+          {
+            "name": "4594_91328286902_3420581_n.jpg",
+            "size": 43277
+          },
+          {
+            "name": "Air Cond Operation Manual SED_SMD.pdf",
+            "size": 2279279
+          },
+          {
+            "name": "Vaksin Farhan ke 1.jpg",
+            "size": 676806
+          },
+          {
+            "name": "TTD.pdf",
+            "size": 399424
+          },
+          {
+            "name": "TestCaseSuite.zip",
+            "size": 193684
+          },
+          {
+            "name": "C103Appset.pdf",
+            "size": 5786034
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.PDF",
+            "size": 24860
+          },
+          {
+            "name": "carey_on_the_telegraph.pdf",
+            "size": 1762945
+          },
+          {
+            "name": "Menu Updatedpdf.pdf",
+            "size": 13434096
+          },
+          {
+            "name": "Cerpen - Aulia Farhan Hanif V1.docx",
+            "size": 18049
+          },
+          {
+            "name": "977689.pdf",
+            "size": 313178
+          },
+          {
+            "name": "IMG-20260407-WA0001.jpg",
+            "size": 70013
+          },
+          {
+            "name": "Tracking-Yudisium.pdf",
+            "size": 32924
+          },
+          {
+            "name": "Adobe Acrobat",
+            "size": 0
+          },
+          {
+            "name": "Cluster.pdf",
+            "size": 27978
+          },
+          {
+            "name": "SOP-Akademik-Pendaftaran-Yudisium.pdf",
+            "size": 367706
+          },
+          {
+            "name": "28596530-e.png",
+            "size": 1815038
+          },
+          {
+            "name": "ELE MET-COM A-8191.pdf",
+            "size": 2925295
+          },
+          {
+            "name": "205110200111006.pdf",
+            "size": 493838
+          },
+          {
+            "name": "OGQ0YjNmNjAxOTc3ZjI0ZGM0MDdkYTJlOGFjYWQ0Y2NlMDkwODg3MQ==.pdf",
+            "size": 568619
+          },
+          {
+            "name": "3641 Aulia Farhan Hanif.pdf",
+            "size": 126941
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(1).PDF",
+            "size": 495669
+          },
+          {
+            "name": "9420aeef-7.png",
+            "size": 1225623
+          },
+          {
+            "name": "Script.docx",
+            "size": 22924
+          },
+          {
+            "name": "PhoneBG.jpg",
+            "size": 367912
+          },
+          {
+            "name": "dolby-atmos_sound-bar-setup-guide.pdf",
+            "size": 218999
+          },
+          {
+            "name": "UAS Metode Penelitian Budaya - Aulia Farhan Hanif.pdf",
+            "size": 633016
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang",
+            "size": 704983
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.php_&id=8bba88a83d3fe7eb81e701ddb0ea029aa27dac0d.docx",
+            "size": 80147
+          },
+          {
+            "name": "UTS Ilmu Komunikasi - Aulia Farhan Hanif - 205110200111006.docx",
+            "size": 18385
+          },
+          {
+            "name": "TTD2.pdf",
+            "size": 253000
+          },
+          {
+            "name": "PhoneBG1.jpg",
+            "size": 383856
+          },
+          {
+            "name": "Skripsi Aulia Farhan Hanif.docx",
+            "size": 38515
+          },
+          {
+            "name": "Pengumuman JLPT 2023 Desember - Malang_231202_174055.pdf",
+            "size": 586459
+          },
+          {
+            "name": "SKRIPSI_FIB_AULIA FARHAN HANIF_205110200111006.pdf",
+            "size": 3478540
+          },
+          {
+            "name": "tutorial-dragndrop.pdf",
+            "size": 281112
+          },
+          {
+            "name": "reSeleipt_58461_07_12_08_41_55.png",
+            "size": 567409
+          },
+          {
+            "name": "A_01-DOC001-TIN_Card_in_V1-fo-xsl_DN261775098178328170845ce.pdf",
+            "size": 1009171
+          },
+          {
+            "name": "quiz.html",
+            "size": 26620
+          },
+          {
+            "name": "1000045310.pdf",
+            "size": 79264
+          },
+          {
+            "name": "Skripsi (12-12-2023).docx",
+            "size": 195179
+          },
+          {
+            "name": "Kuis Kajian Budaya A - Aulia Farhan Hanif.docx",
+            "size": 15083
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.docx",
+            "size": 11526
+          },
+          {
+            "name": "JLPT N1 Test Voucher_231202_174111.pdf",
+            "size": 50489
+          },
+          {
+            "name": "Telegram",
+            "size": 0
+          },
+          {
+            "name": "combinepdf.pdf",
+            "size": 11743688
+          },
+          {
+            "name": "Skripsi BAB 1-3 (08-03-2024).docx",
+            "size": 357361
+          },
+          {
+            "name": "jiptummpp-gdl-adishuzain-49662-3-babii.pdf",
+            "size": 281905
+          },
+          {
+            "name": "名刺(個人)-Aulia Farhan Hanif.png",
+            "size": 270165
+          },
+          {
+            "name": "TestCaseSuite.csv",
+            "size": 267741
+          },
+          {
+            "name": "71829_050118.pdf",
+            "size": 5858713
+          },
+          {
+            "name": "Vaksin Farhan ke 2.jpg",
+            "size": 605358
+          },
+          {
+            "name": "Laporan Individu MMD.pdf",
+            "size": 2046799
+          },
+          {
+            "name": "Kontrak Probation - Aulia Farhan Hanif.pdf",
+            "size": 3744152
+          },
+          {
+            "name": "IMG_7766.jpg",
+            "size": 3220214
+          },
+          {
+            "name": "IMG_7768.jpg",
+            "size": 3098008
+          },
+          {
+            "name": "9-12-1-PB.pdf",
+            "size": 382989
+          },
+          {
+            "name": "Form Sumbangan Buku.pdf",
+            "size": 560845
+          },
+          {
+            "name": "0c2cca3b-5.png",
+            "size": 1770131
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(2).PDF",
+            "size": 496339
+          },
+          {
+            "name": "50be035cfbaac6901beea0cf5104af26.pdf",
+            "size": 73709
+          },
+          {
+            "name": "espresso-coffee-maker-moderna.pdf",
+            "size": 147153
+          },
+          {
+            "name": "ch9-introduction_to_actionscript.pdf",
+            "size": 251331
+          },
+          {
+            "name": "Prosedur-yudisium-2025.pdf",
+            "size": 446140
+          },
+          {
+            "name": "Formulir Yudiisum Aulia Farhan Hanif.pdf",
+            "size": 148832
+          },
+          {
+            "name": "Form SAC - Aulia Farhan Hanif.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Ariete-Coffee-Maker-1318-AR0.pdf",
+            "size": 1548536
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "B_download_folderitem",
+        "target": "Download",
+        "exact_call": "target.CopyHere(localFolderItem, 0x14)",
+        "argument": "phonebridge_spike.txt",
+        "wait_seconds": 27.538,
+        "success": true,
+        "appeared": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          }
+        ],
+        "before": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          },
+          {
+            "name": "08311349 Fariz Wahyu Prigandana.pdf",
+            "size": 6221045
+          },
+          {
+            "name": "Rencana Skripsi.docx",
+            "size": 715443
+          },
+          {
+            "name": "19032025014248.pdf",
+            "size": 329762
+          },
+          {
+            "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 5324029
+          },
+          {
+            "name": "Skripsi Format Jurnal.pdf",
+            "size": 701855
+          },
+          {
+            "name": "420bb0b57689ac8a83c966abf38c7d09.pdf",
+            "size": 946575
+          },
+          {
+            "name": "Lembar Pengesahan 2-1.pdf",
+            "size": 50905
+          },
+          {
+            "name": "Lembar Pengesahan.pdf",
+            "size": 230633
+          },
+          {
+            "name": "Lembar Pengesahan_edit TTD.pdf",
+            "size": 244036
+          },
+          {
+            "name": "BAB_I.pdf",
+            "size": 20932
+          },
+          {
+            "name": "1086-2626-1-SM.pdf",
+            "size": 796055
+          },
+          {
+            "name": ".td28f583_ADB97FE4A7306F3F2F1993704B171FEDA7F3AED22D46BCC5F98000AE8E5CD455A3E29533AD907A07F334F0CE0A7F609A",
+            "size": 0
+          },
+          {
+            "name": "Form Penyerahan Skripsi.pdf",
+            "size": 559192
+          },
+          {
+            "name": "SINATRA.pdf",
+            "size": 96152
+          },
+          {
+            "name": "Aulia Farhan Hanif TM3 – Penerjemahan Sosiokultural 漫画：苺ましまろ.docx",
+            "size": 18477
+          },
+          {
+            "name": "mx700-mx800-administrator-guide-ce91.pdf",
+            "size": 11317043
+          },
+          {
+            "name": "5064a9ff-7.png",
+            "size": 2212068
+          },
+          {
+            "name": "worddetail.html",
+            "size": 10312
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-2.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1).pdf",
+            "size": 442536
+          },
+          {
+            "name": "1585401198106.jpg",
+            "size": 124382
+          },
+          {
+            "name": "IMG_7766.HEIC",
+            "size": 3669008
+          },
+          {
+            "name": "133_20220324080910_Materi  3 Etika Bisnis.pptx",
+            "size": 1091072
+          },
+          {
+            "name": "TI02a - Sistem Komputer.pdf",
+            "size": 3231566
+          },
+          {
+            "name": "Screenshot_20231204-094034_BCA_mobile.jpg",
+            "size": 101212
+          },
+          {
+            "name": ".exmu-cfg1.data",
+            "size": 32
+          },
+          {
+            "name": "Surat-Keterangan-Lulus.pdf",
+            "size": 58498
+          },
+          {
+            "name": "kanjidetail.html",
+            "size": 11143
+          },
+          {
+            "name": "Tema_dan_kelompok_PKBJ.docx",
+            "size": 20913
+          },
+          {
+            "name": "Book_4085100700-R2---1318_light.cleaned-f6e735527445ef4510379567361cc330.pdf",
+            "size": 2158236
+          },
+          {
+            "name": "Surat Keteranga Aktif Aulia Farhan Hanif.pdf",
+            "size": 150189
+          },
+          {
+            "name": "Kuis 4 Aulia Farhan Hanif.pdf",
+            "size": 11722490
+          },
+          {
+            "name": "daa0217e-5.png",
+            "size": 1974568
+          },
+          {
+            "name": "play-pause-stop-audio.pdf",
+            "size": 273154
+          },
+          {
+            "name": "UTS Moji-Goi Kelas A Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 292849
+          },
+          {
+            "name": "reSeleipt_58461_07_12_12_10_25.png",
+            "size": 567409
+          },
+          {
+            "name": "Laporan Individu MMD.docx",
+            "size": 38062
+          },
+          {
+            "name": "Kanji Bab 6 & 7 Intermediate Kanji.pdf",
+            "size": 483284
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1-20.pdf",
+            "size": 441802
+          },
+          {
+            "name": "quiz-meaning.html",
+            "size": 29575
+          },
+          {
+            "name": "Materi Bunpo6 N2 - SKM Bunpo N2 01-10.pdf",
+            "size": 8704871
+          },
+          {
+            "name": "Kompre 21-02-2025.docx",
+            "size": 1642780
+          },
+          {
+            "name": "19032025005938.pdf",
+            "size": 3737581
+          },
+          {
+            "name": "tutorial-aplikasi-penjumlahan.pdf",
+            "size": 486878
+          },
+          {
+            "name": "twibbon sasjep__.png",
+            "size": 4911685
+          },
+          {
+            "name": ".thumbcache_001",
+            "size": 148
+          },
+          {
+            "name": "X",
+            "size": 0
+          },
+          {
+            "name": "image.jpg",
+            "size": 2281544
+          },
+          {
+            "name": "Sertifikat JLPT N2 - Aulia Farhan Hanif.pdf",
+            "size": 3266096
+          },
+          {
+            "name": "25877197.pdf",
+            "size": 2017435
+          },
+          {
+            "name": "c6c12a39-c.png",
+            "size": 1804172
+          },
+          {
+            "name": "IMG_7768.HEIC",
+            "size": 3661646
+          },
+          {
+            "name": "Kata Pengantar.pdf",
+            "size": 294847
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.PDF",
+            "size": 495844
+          },
+          {
+            "name": "Dekiru Nihongo Shokyuu.pdf",
+            "size": 71035102
+          },
+          {
+            "name": "Lembar Pengesahan 2.pdf",
+            "size": 50905
+          },
+          {
+            "name": "UAS Jurnalistik - Aulia Farhan Hanif.pdf",
+            "size": 587163
+          },
+          {
+            "name": "a5747e20-c.png",
+            "size": 1889359
+          },
+          {
+            "name": "sdp110320f.pdf",
+            "size": 824340
+          },
+          {
+            "name": "AULIA FARHAN HANIF.pdf",
+            "size": 985211
+          },
+          {
+            "name": "Form Penyerahan MMD.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang.pdf",
+            "size": 605788
+          },
+          {
+            "name": "Panduan.pdf",
+            "size": 989219
+          },
+          {
+            "name": "toaz.info-shin-kanzen-master-n3-grammar-pr_e9b3beaa9e8ffba4546a3b238608c21b.pdf",
+            "size": 17384564
+          },
+          {
+            "name": "4594_91328286902_3420581_n.jpg",
+            "size": 43277
+          },
+          {
+            "name": "Air Cond Operation Manual SED_SMD.pdf",
+            "size": 2279279
+          },
+          {
+            "name": "Vaksin Farhan ke 1.jpg",
+            "size": 676806
+          },
+          {
+            "name": "TTD.pdf",
+            "size": 399424
+          },
+          {
+            "name": "TestCaseSuite.zip",
+            "size": 193684
+          },
+          {
+            "name": "C103Appset.pdf",
+            "size": 5786034
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.PDF",
+            "size": 24860
+          },
+          {
+            "name": "carey_on_the_telegraph.pdf",
+            "size": 1762945
+          },
+          {
+            "name": "Menu Updatedpdf.pdf",
+            "size": 13434096
+          },
+          {
+            "name": "Cerpen - Aulia Farhan Hanif V1.docx",
+            "size": 18049
+          },
+          {
+            "name": "977689.pdf",
+            "size": 313178
+          },
+          {
+            "name": "IMG-20260407-WA0001.jpg",
+            "size": 70013
+          },
+          {
+            "name": "Tracking-Yudisium.pdf",
+            "size": 32924
+          },
+          {
+            "name": "Adobe Acrobat",
+            "size": 0
+          },
+          {
+            "name": "Cluster.pdf",
+            "size": 27978
+          },
+          {
+            "name": "SOP-Akademik-Pendaftaran-Yudisium.pdf",
+            "size": 367706
+          },
+          {
+            "name": "28596530-e.png",
+            "size": 1815038
+          },
+          {
+            "name": "ELE MET-COM A-8191.pdf",
+            "size": 2925295
+          },
+          {
+            "name": "205110200111006.pdf",
+            "size": 493838
+          },
+          {
+            "name": "OGQ0YjNmNjAxOTc3ZjI0ZGM0MDdkYTJlOGFjYWQ0Y2NlMDkwODg3MQ==.pdf",
+            "size": 568619
+          },
+          {
+            "name": "3641 Aulia Farhan Hanif.pdf",
+            "size": 126941
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(1).PDF",
+            "size": 495669
+          },
+          {
+            "name": "9420aeef-7.png",
+            "size": 1225623
+          },
+          {
+            "name": "Script.docx",
+            "size": 22924
+          },
+          {
+            "name": "PhoneBG.jpg",
+            "size": 367912
+          },
+          {
+            "name": "dolby-atmos_sound-bar-setup-guide.pdf",
+            "size": 218999
+          },
+          {
+            "name": "UAS Metode Penelitian Budaya - Aulia Farhan Hanif.pdf",
+            "size": 633016
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang",
+            "size": 704983
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.php_&id=8bba88a83d3fe7eb81e701ddb0ea029aa27dac0d.docx",
+            "size": 80147
+          },
+          {
+            "name": "UTS Ilmu Komunikasi - Aulia Farhan Hanif - 205110200111006.docx",
+            "size": 18385
+          },
+          {
+            "name": "TTD2.pdf",
+            "size": 253000
+          },
+          {
+            "name": "PhoneBG1.jpg",
+            "size": 383856
+          },
+          {
+            "name": "Skripsi Aulia Farhan Hanif.docx",
+            "size": 38515
+          },
+          {
+            "name": "Pengumuman JLPT 2023 Desember - Malang_231202_174055.pdf",
+            "size": 586459
+          },
+          {
+            "name": "SKRIPSI_FIB_AULIA FARHAN HANIF_205110200111006.pdf",
+            "size": 3478540
+          },
+          {
+            "name": "tutorial-dragndrop.pdf",
+            "size": 281112
+          },
+          {
+            "name": "reSeleipt_58461_07_12_08_41_55.png",
+            "size": 567409
+          },
+          {
+            "name": "A_01-DOC001-TIN_Card_in_V1-fo-xsl_DN261775098178328170845ce.pdf",
+            "size": 1009171
+          },
+          {
+            "name": "quiz.html",
+            "size": 26620
+          },
+          {
+            "name": "1000045310.pdf",
+            "size": 79264
+          },
+          {
+            "name": "Skripsi (12-12-2023).docx",
+            "size": 195179
+          },
+          {
+            "name": "Kuis Kajian Budaya A - Aulia Farhan Hanif.docx",
+            "size": 15083
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.docx",
+            "size": 11526
+          },
+          {
+            "name": "JLPT N1 Test Voucher_231202_174111.pdf",
+            "size": 50489
+          },
+          {
+            "name": "Telegram",
+            "size": 0
+          },
+          {
+            "name": "combinepdf.pdf",
+            "size": 11743688
+          },
+          {
+            "name": "Skripsi BAB 1-3 (08-03-2024).docx",
+            "size": 357361
+          },
+          {
+            "name": "jiptummpp-gdl-adishuzain-49662-3-babii.pdf",
+            "size": 281905
+          },
+          {
+            "name": "名刺(個人)-Aulia Farhan Hanif.png",
+            "size": 270165
+          },
+          {
+            "name": "TestCaseSuite.csv",
+            "size": 267741
+          },
+          {
+            "name": "71829_050118.pdf",
+            "size": 5858713
+          },
+          {
+            "name": "Vaksin Farhan ke 2.jpg",
+            "size": 605358
+          },
+          {
+            "name": "Laporan Individu MMD.pdf",
+            "size": 2046799
+          },
+          {
+            "name": "Kontrak Probation - Aulia Farhan Hanif.pdf",
+            "size": 3744152
+          },
+          {
+            "name": "IMG_7766.jpg",
+            "size": 3220214
+          },
+          {
+            "name": "IMG_7768.jpg",
+            "size": 3098008
+          },
+          {
+            "name": "9-12-1-PB.pdf",
+            "size": 382989
+          },
+          {
+            "name": "Form Sumbangan Buku.pdf",
+            "size": 560845
+          },
+          {
+            "name": "0c2cca3b-5.png",
+            "size": 1770131
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(2).PDF",
+            "size": 496339
+          },
+          {
+            "name": "50be035cfbaac6901beea0cf5104af26.pdf",
+            "size": 73709
+          },
+          {
+            "name": "espresso-coffee-maker-moderna.pdf",
+            "size": 147153
+          },
+          {
+            "name": "ch9-introduction_to_actionscript.pdf",
+            "size": 251331
+          },
+          {
+            "name": "Prosedur-yudisium-2025.pdf",
+            "size": 446140
+          },
+          {
+            "name": "Formulir Yudiisum Aulia Farhan Hanif.pdf",
+            "size": 148832
+          },
+          {
+            "name": "Form SAC - Aulia Farhan Hanif.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Ariete-Coffee-Maker-1318-AR0.pdf",
+            "size": 1548536
+          }
+        ],
+        "after": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          },
+          {
+            "name": "08311349 Fariz Wahyu Prigandana.pdf",
+            "size": 6221045
+          },
+          {
+            "name": "Rencana Skripsi.docx",
+            "size": 715443
+          },
+          {
+            "name": "19032025014248.pdf",
+            "size": 329762
+          },
+          {
+            "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 5324029
+          },
+          {
+            "name": "Skripsi Format Jurnal.pdf",
+            "size": 701855
+          },
+          {
+            "name": "420bb0b57689ac8a83c966abf38c7d09.pdf",
+            "size": 946575
+          },
+          {
+            "name": "Lembar Pengesahan 2-1.pdf",
+            "size": 50905
+          },
+          {
+            "name": "Lembar Pengesahan.pdf",
+            "size": 230633
+          },
+          {
+            "name": "Lembar Pengesahan_edit TTD.pdf",
+            "size": 244036
+          },
+          {
+            "name": "BAB_I.pdf",
+            "size": 20932
+          },
+          {
+            "name": "1086-2626-1-SM.pdf",
+            "size": 796055
+          },
+          {
+            "name": ".td28f583_ADB97FE4A7306F3F2F1993704B171FEDA7F3AED22D46BCC5F98000AE8E5CD455A3E29533AD907A07F334F0CE0A7F609A",
+            "size": 0
+          },
+          {
+            "name": "Form Penyerahan Skripsi.pdf",
+            "size": 559192
+          },
+          {
+            "name": "SINATRA.pdf",
+            "size": 96152
+          },
+          {
+            "name": "Aulia Farhan Hanif TM3 – Penerjemahan Sosiokultural 漫画：苺ましまろ.docx",
+            "size": 18477
+          },
+          {
+            "name": "mx700-mx800-administrator-guide-ce91.pdf",
+            "size": 11317043
+          },
+          {
+            "name": "5064a9ff-7.png",
+            "size": 2212068
+          },
+          {
+            "name": "worddetail.html",
+            "size": 10312
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-2.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1).pdf",
+            "size": 442536
+          },
+          {
+            "name": "1585401198106.jpg",
+            "size": 124382
+          },
+          {
+            "name": "IMG_7766.HEIC",
+            "size": 3669008
+          },
+          {
+            "name": "133_20220324080910_Materi  3 Etika Bisnis.pptx",
+            "size": 1091072
+          },
+          {
+            "name": "TI02a - Sistem Komputer.pdf",
+            "size": 3231566
+          },
+          {
+            "name": "Screenshot_20231204-094034_BCA_mobile.jpg",
+            "size": 101212
+          },
+          {
+            "name": ".exmu-cfg1.data",
+            "size": 32
+          },
+          {
+            "name": "Surat-Keterangan-Lulus.pdf",
+            "size": 58498
+          },
+          {
+            "name": "kanjidetail.html",
+            "size": 11143
+          },
+          {
+            "name": "Tema_dan_kelompok_PKBJ.docx",
+            "size": 20913
+          },
+          {
+            "name": "Book_4085100700-R2---1318_light.cleaned-f6e735527445ef4510379567361cc330.pdf",
+            "size": 2158236
+          },
+          {
+            "name": "Surat Keteranga Aktif Aulia Farhan Hanif.pdf",
+            "size": 150189
+          },
+          {
+            "name": "Kuis 4 Aulia Farhan Hanif.pdf",
+            "size": 11722490
+          },
+          {
+            "name": "daa0217e-5.png",
+            "size": 1974568
+          },
+          {
+            "name": "play-pause-stop-audio.pdf",
+            "size": 273154
+          },
+          {
+            "name": "UTS Moji-Goi Kelas A Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 292849
+          },
+          {
+            "name": "reSeleipt_58461_07_12_12_10_25.png",
+            "size": 567409
+          },
+          {
+            "name": "Laporan Individu MMD.docx",
+            "size": 38062
+          },
+          {
+            "name": "Kanji Bab 6 & 7 Intermediate Kanji.pdf",
+            "size": 483284
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1-20.pdf",
+            "size": 441802
+          },
+          {
+            "name": "quiz-meaning.html",
+            "size": 29575
+          },
+          {
+            "name": "Materi Bunpo6 N2 - SKM Bunpo N2 01-10.pdf",
+            "size": 8704871
+          },
+          {
+            "name": "Kompre 21-02-2025.docx",
+            "size": 1642780
+          },
+          {
+            "name": "19032025005938.pdf",
+            "size": 3737581
+          },
+          {
+            "name": "tutorial-aplikasi-penjumlahan.pdf",
+            "size": 486878
+          },
+          {
+            "name": "twibbon sasjep__.png",
+            "size": 4911685
+          },
+          {
+            "name": ".thumbcache_001",
+            "size": 148
+          },
+          {
+            "name": "X",
+            "size": 0
+          },
+          {
+            "name": "image.jpg",
+            "size": 2281544
+          },
+          {
+            "name": "Sertifikat JLPT N2 - Aulia Farhan Hanif.pdf",
+            "size": 3266096
+          },
+          {
+            "name": "25877197.pdf",
+            "size": 2017435
+          },
+          {
+            "name": "c6c12a39-c.png",
+            "size": 1804172
+          },
+          {
+            "name": "IMG_7768.HEIC",
+            "size": 3661646
+          },
+          {
+            "name": "Kata Pengantar.pdf",
+            "size": 294847
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.PDF",
+            "size": 495844
+          },
+          {
+            "name": "Dekiru Nihongo Shokyuu.pdf",
+            "size": 71035102
+          },
+          {
+            "name": "Lembar Pengesahan 2.pdf",
+            "size": 50905
+          },
+          {
+            "name": "UAS Jurnalistik - Aulia Farhan Hanif.pdf",
+            "size": 587163
+          },
+          {
+            "name": "a5747e20-c.png",
+            "size": 1889359
+          },
+          {
+            "name": "sdp110320f.pdf",
+            "size": 824340
+          },
+          {
+            "name": "AULIA FARHAN HANIF.pdf",
+            "size": 985211
+          },
+          {
+            "name": "Form Penyerahan MMD.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang.pdf",
+            "size": 605788
+          },
+          {
+            "name": "Panduan.pdf",
+            "size": 989219
+          },
+          {
+            "name": "toaz.info-shin-kanzen-master-n3-grammar-pr_e9b3beaa9e8ffba4546a3b238608c21b.pdf",
+            "size": 17384564
+          },
+          {
+            "name": "4594_91328286902_3420581_n.jpg",
+            "size": 43277
+          },
+          {
+            "name": "Air Cond Operation Manual SED_SMD.pdf",
+            "size": 2279279
+          },
+          {
+            "name": "Vaksin Farhan ke 1.jpg",
+            "size": 676806
+          },
+          {
+            "name": "TTD.pdf",
+            "size": 399424
+          },
+          {
+            "name": "TestCaseSuite.zip",
+            "size": 193684
+          },
+          {
+            "name": "C103Appset.pdf",
+            "size": 5786034
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.PDF",
+            "size": 24860
+          },
+          {
+            "name": "carey_on_the_telegraph.pdf",
+            "size": 1762945
+          },
+          {
+            "name": "Menu Updatedpdf.pdf",
+            "size": 13434096
+          },
+          {
+            "name": "Cerpen - Aulia Farhan Hanif V1.docx",
+            "size": 18049
+          },
+          {
+            "name": "977689.pdf",
+            "size": 313178
+          },
+          {
+            "name": "IMG-20260407-WA0001.jpg",
+            "size": 70013
+          },
+          {
+            "name": "Tracking-Yudisium.pdf",
+            "size": 32924
+          },
+          {
+            "name": "Adobe Acrobat",
+            "size": 0
+          },
+          {
+            "name": "Cluster.pdf",
+            "size": 27978
+          },
+          {
+            "name": "SOP-Akademik-Pendaftaran-Yudisium.pdf",
+            "size": 367706
+          },
+          {
+            "name": "28596530-e.png",
+            "size": 1815038
+          },
+          {
+            "name": "ELE MET-COM A-8191.pdf",
+            "size": 2925295
+          },
+          {
+            "name": "205110200111006.pdf",
+            "size": 493838
+          },
+          {
+            "name": "OGQ0YjNmNjAxOTc3ZjI0ZGM0MDdkYTJlOGFjYWQ0Y2NlMDkwODg3MQ==.pdf",
+            "size": 568619
+          },
+          {
+            "name": "3641 Aulia Farhan Hanif.pdf",
+            "size": 126941
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(1).PDF",
+            "size": 495669
+          },
+          {
+            "name": "9420aeef-7.png",
+            "size": 1225623
+          },
+          {
+            "name": "Script.docx",
+            "size": 22924
+          },
+          {
+            "name": "PhoneBG.jpg",
+            "size": 367912
+          },
+          {
+            "name": "dolby-atmos_sound-bar-setup-guide.pdf",
+            "size": 218999
+          },
+          {
+            "name": "UAS Metode Penelitian Budaya - Aulia Farhan Hanif.pdf",
+            "size": 633016
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang",
+            "size": 704983
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.php_&id=8bba88a83d3fe7eb81e701ddb0ea029aa27dac0d.docx",
+            "size": 80147
+          },
+          {
+            "name": "UTS Ilmu Komunikasi - Aulia Farhan Hanif - 205110200111006.docx",
+            "size": 18385
+          },
+          {
+            "name": "TTD2.pdf",
+            "size": 253000
+          },
+          {
+            "name": "PhoneBG1.jpg",
+            "size": 383856
+          },
+          {
+            "name": "Skripsi Aulia Farhan Hanif.docx",
+            "size": 38515
+          },
+          {
+            "name": "Pengumuman JLPT 2023 Desember - Malang_231202_174055.pdf",
+            "size": 586459
+          },
+          {
+            "name": "SKRIPSI_FIB_AULIA FARHAN HANIF_205110200111006.pdf",
+            "size": 3478540
+          },
+          {
+            "name": "tutorial-dragndrop.pdf",
+            "size": 281112
+          },
+          {
+            "name": "reSeleipt_58461_07_12_08_41_55.png",
+            "size": 567409
+          },
+          {
+            "name": "A_01-DOC001-TIN_Card_in_V1-fo-xsl_DN261775098178328170845ce.pdf",
+            "size": 1009171
+          },
+          {
+            "name": "quiz.html",
+            "size": 26620
+          },
+          {
+            "name": "1000045310.pdf",
+            "size": 79264
+          },
+          {
+            "name": "Skripsi (12-12-2023).docx",
+            "size": 195179
+          },
+          {
+            "name": "Kuis Kajian Budaya A - Aulia Farhan Hanif.docx",
+            "size": 15083
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.docx",
+            "size": 11526
+          },
+          {
+            "name": "JLPT N1 Test Voucher_231202_174111.pdf",
+            "size": 50489
+          },
+          {
+            "name": "Telegram",
+            "size": 0
+          },
+          {
+            "name": "combinepdf.pdf",
+            "size": 11743688
+          },
+          {
+            "name": "Skripsi BAB 1-3 (08-03-2024).docx",
+            "size": 357361
+          },
+          {
+            "name": "jiptummpp-gdl-adishuzain-49662-3-babii.pdf",
+            "size": 281905
+          },
+          {
+            "name": "名刺(個人)-Aulia Farhan Hanif.png",
+            "size": 270165
+          },
+          {
+            "name": "TestCaseSuite.csv",
+            "size": 267741
+          },
+          {
+            "name": "71829_050118.pdf",
+            "size": 5858713
+          },
+          {
+            "name": "Vaksin Farhan ke 2.jpg",
+            "size": 605358
+          },
+          {
+            "name": "Laporan Individu MMD.pdf",
+            "size": 2046799
+          },
+          {
+            "name": "Kontrak Probation - Aulia Farhan Hanif.pdf",
+            "size": 3744152
+          },
+          {
+            "name": "IMG_7766.jpg",
+            "size": 3220214
+          },
+          {
+            "name": "IMG_7768.jpg",
+            "size": 3098008
+          },
+          {
+            "name": "9-12-1-PB.pdf",
+            "size": 382989
+          },
+          {
+            "name": "Form Sumbangan Buku.pdf",
+            "size": 560845
+          },
+          {
+            "name": "0c2cca3b-5.png",
+            "size": 1770131
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(2).PDF",
+            "size": 496339
+          },
+          {
+            "name": "50be035cfbaac6901beea0cf5104af26.pdf",
+            "size": 73709
+          },
+          {
+            "name": "espresso-coffee-maker-moderna.pdf",
+            "size": 147153
+          },
+          {
+            "name": "ch9-introduction_to_actionscript.pdf",
+            "size": 251331
+          },
+          {
+            "name": "Prosedur-yudisium-2025.pdf",
+            "size": 446140
+          },
+          {
+            "name": "Formulir Yudiisum Aulia Farhan Hanif.pdf",
+            "size": 148832
+          },
+          {
+            "name": "Form SAC - Aulia Farhan Hanif.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Ariete-Coffee-Maker-1318-AR0.pdf",
+            "size": 1548536
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "C_test2_folderitem",
+        "target": "PhoneBridgeTest2",
+        "exact_call": "target.CopyHere(localFolderItem, 0x14)",
+        "argument": "phonebridge_spike.txt",
+        "wait_seconds": 90.479,
+        "success": false,
+        "appeared": [],
+        "before": [],
+        "after": [],
+        "error": null
+      },
+      {
+        "id": "D_download_png",
+        "target": "Download",
+        "exact_call": "target.CopyHere(localFolderItem, 0x14)",
+        "argument": "名刺(他人)-Aulia Farhan Hanif.png",
+        "wait_seconds": 27.732,
+        "success": true,
+        "appeared": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          }
+        ],
+        "before": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          },
+          {
+            "name": "08311349 Fariz Wahyu Prigandana.pdf",
+            "size": 6221045
+          },
+          {
+            "name": "Rencana Skripsi.docx",
+            "size": 715443
+          },
+          {
+            "name": "19032025014248.pdf",
+            "size": 329762
+          },
+          {
+            "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 5324029
+          },
+          {
+            "name": "Skripsi Format Jurnal.pdf",
+            "size": 701855
+          },
+          {
+            "name": "420bb0b57689ac8a83c966abf38c7d09.pdf",
+            "size": 946575
+          },
+          {
+            "name": "Lembar Pengesahan 2-1.pdf",
+            "size": 50905
+          },
+          {
+            "name": "Lembar Pengesahan.pdf",
+            "size": 230633
+          },
+          {
+            "name": "Lembar Pengesahan_edit TTD.pdf",
+            "size": 244036
+          },
+          {
+            "name": "BAB_I.pdf",
+            "size": 20932
+          },
+          {
+            "name": "1086-2626-1-SM.pdf",
+            "size": 796055
+          },
+          {
+            "name": ".td28f583_ADB97FE4A7306F3F2F1993704B171FEDA7F3AED22D46BCC5F98000AE8E5CD455A3E29533AD907A07F334F0CE0A7F609A",
+            "size": 0
+          },
+          {
+            "name": "Form Penyerahan Skripsi.pdf",
+            "size": 559192
+          },
+          {
+            "name": "SINATRA.pdf",
+            "size": 96152
+          },
+          {
+            "name": "Aulia Farhan Hanif TM3 – Penerjemahan Sosiokultural 漫画：苺ましまろ.docx",
+            "size": 18477
+          },
+          {
+            "name": "mx700-mx800-administrator-guide-ce91.pdf",
+            "size": 11317043
+          },
+          {
+            "name": "5064a9ff-7.png",
+            "size": 2212068
+          },
+          {
+            "name": "worddetail.html",
+            "size": 10312
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-2.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1).pdf",
+            "size": 442536
+          },
+          {
+            "name": "1585401198106.jpg",
+            "size": 124382
+          },
+          {
+            "name": "IMG_7766.HEIC",
+            "size": 3669008
+          },
+          {
+            "name": "133_20220324080910_Materi  3 Etika Bisnis.pptx",
+            "size": 1091072
+          },
+          {
+            "name": "TI02a - Sistem Komputer.pdf",
+            "size": 3231566
+          },
+          {
+            "name": "Screenshot_20231204-094034_BCA_mobile.jpg",
+            "size": 101212
+          },
+          {
+            "name": ".exmu-cfg1.data",
+            "size": 32
+          },
+          {
+            "name": "Surat-Keterangan-Lulus.pdf",
+            "size": 58498
+          },
+          {
+            "name": "kanjidetail.html",
+            "size": 11143
+          },
+          {
+            "name": "Tema_dan_kelompok_PKBJ.docx",
+            "size": 20913
+          },
+          {
+            "name": "Book_4085100700-R2---1318_light.cleaned-f6e735527445ef4510379567361cc330.pdf",
+            "size": 2158236
+          },
+          {
+            "name": "Surat Keteranga Aktif Aulia Farhan Hanif.pdf",
+            "size": 150189
+          },
+          {
+            "name": "Kuis 4 Aulia Farhan Hanif.pdf",
+            "size": 11722490
+          },
+          {
+            "name": "daa0217e-5.png",
+            "size": 1974568
+          },
+          {
+            "name": "play-pause-stop-audio.pdf",
+            "size": 273154
+          },
+          {
+            "name": "UTS Moji-Goi Kelas A Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 292849
+          },
+          {
+            "name": "reSeleipt_58461_07_12_12_10_25.png",
+            "size": 567409
+          },
+          {
+            "name": "Laporan Individu MMD.docx",
+            "size": 38062
+          },
+          {
+            "name": "Kanji Bab 6 & 7 Intermediate Kanji.pdf",
+            "size": 483284
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1-20.pdf",
+            "size": 441802
+          },
+          {
+            "name": "quiz-meaning.html",
+            "size": 29575
+          },
+          {
+            "name": "Materi Bunpo6 N2 - SKM Bunpo N2 01-10.pdf",
+            "size": 8704871
+          },
+          {
+            "name": "Kompre 21-02-2025.docx",
+            "size": 1642780
+          },
+          {
+            "name": "19032025005938.pdf",
+            "size": 3737581
+          },
+          {
+            "name": "tutorial-aplikasi-penjumlahan.pdf",
+            "size": 486878
+          },
+          {
+            "name": "twibbon sasjep__.png",
+            "size": 4911685
+          },
+          {
+            "name": ".thumbcache_001",
+            "size": 148
+          },
+          {
+            "name": "X",
+            "size": 0
+          },
+          {
+            "name": "image.jpg",
+            "size": 2281544
+          },
+          {
+            "name": "Sertifikat JLPT N2 - Aulia Farhan Hanif.pdf",
+            "size": 3266096
+          },
+          {
+            "name": "25877197.pdf",
+            "size": 2017435
+          },
+          {
+            "name": "c6c12a39-c.png",
+            "size": 1804172
+          },
+          {
+            "name": "IMG_7768.HEIC",
+            "size": 3661646
+          },
+          {
+            "name": "Kata Pengantar.pdf",
+            "size": 294847
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.PDF",
+            "size": 495844
+          },
+          {
+            "name": "Dekiru Nihongo Shokyuu.pdf",
+            "size": 71035102
+          },
+          {
+            "name": "Lembar Pengesahan 2.pdf",
+            "size": 50905
+          },
+          {
+            "name": "UAS Jurnalistik - Aulia Farhan Hanif.pdf",
+            "size": 587163
+          },
+          {
+            "name": "a5747e20-c.png",
+            "size": 1889359
+          },
+          {
+            "name": "sdp110320f.pdf",
+            "size": 824340
+          },
+          {
+            "name": "AULIA FARHAN HANIF.pdf",
+            "size": 985211
+          },
+          {
+            "name": "Form Penyerahan MMD.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang.pdf",
+            "size": 605788
+          },
+          {
+            "name": "Panduan.pdf",
+            "size": 989219
+          },
+          {
+            "name": "toaz.info-shin-kanzen-master-n3-grammar-pr_e9b3beaa9e8ffba4546a3b238608c21b.pdf",
+            "size": 17384564
+          },
+          {
+            "name": "4594_91328286902_3420581_n.jpg",
+            "size": 43277
+          },
+          {
+            "name": "Air Cond Operation Manual SED_SMD.pdf",
+            "size": 2279279
+          },
+          {
+            "name": "Vaksin Farhan ke 1.jpg",
+            "size": 676806
+          },
+          {
+            "name": "TTD.pdf",
+            "size": 399424
+          },
+          {
+            "name": "TestCaseSuite.zip",
+            "size": 193684
+          },
+          {
+            "name": "C103Appset.pdf",
+            "size": 5786034
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.PDF",
+            "size": 24860
+          },
+          {
+            "name": "carey_on_the_telegraph.pdf",
+            "size": 1762945
+          },
+          {
+            "name": "Menu Updatedpdf.pdf",
+            "size": 13434096
+          },
+          {
+            "name": "Cerpen - Aulia Farhan Hanif V1.docx",
+            "size": 18049
+          },
+          {
+            "name": "977689.pdf",
+            "size": 313178
+          },
+          {
+            "name": "IMG-20260407-WA0001.jpg",
+            "size": 70013
+          },
+          {
+            "name": "Tracking-Yudisium.pdf",
+            "size": 32924
+          },
+          {
+            "name": "Adobe Acrobat",
+            "size": 0
+          },
+          {
+            "name": "Cluster.pdf",
+            "size": 27978
+          },
+          {
+            "name": "SOP-Akademik-Pendaftaran-Yudisium.pdf",
+            "size": 367706
+          },
+          {
+            "name": "28596530-e.png",
+            "size": 1815038
+          },
+          {
+            "name": "ELE MET-COM A-8191.pdf",
+            "size": 2925295
+          },
+          {
+            "name": "205110200111006.pdf",
+            "size": 493838
+          },
+          {
+            "name": "OGQ0YjNmNjAxOTc3ZjI0ZGM0MDdkYTJlOGFjYWQ0Y2NlMDkwODg3MQ==.pdf",
+            "size": 568619
+          },
+          {
+            "name": "3641 Aulia Farhan Hanif.pdf",
+            "size": 126941
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(1).PDF",
+            "size": 495669
+          },
+          {
+            "name": "9420aeef-7.png",
+            "size": 1225623
+          },
+          {
+            "name": "Script.docx",
+            "size": 22924
+          },
+          {
+            "name": "PhoneBG.jpg",
+            "size": 367912
+          },
+          {
+            "name": "dolby-atmos_sound-bar-setup-guide.pdf",
+            "size": 218999
+          },
+          {
+            "name": "UAS Metode Penelitian Budaya - Aulia Farhan Hanif.pdf",
+            "size": 633016
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang",
+            "size": 704983
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.php_&id=8bba88a83d3fe7eb81e701ddb0ea029aa27dac0d.docx",
+            "size": 80147
+          },
+          {
+            "name": "UTS Ilmu Komunikasi - Aulia Farhan Hanif - 205110200111006.docx",
+            "size": 18385
+          },
+          {
+            "name": "TTD2.pdf",
+            "size": 253000
+          },
+          {
+            "name": "PhoneBG1.jpg",
+            "size": 383856
+          },
+          {
+            "name": "Skripsi Aulia Farhan Hanif.docx",
+            "size": 38515
+          },
+          {
+            "name": "Pengumuman JLPT 2023 Desember - Malang_231202_174055.pdf",
+            "size": 586459
+          },
+          {
+            "name": "SKRIPSI_FIB_AULIA FARHAN HANIF_205110200111006.pdf",
+            "size": 3478540
+          },
+          {
+            "name": "tutorial-dragndrop.pdf",
+            "size": 281112
+          },
+          {
+            "name": "reSeleipt_58461_07_12_08_41_55.png",
+            "size": 567409
+          },
+          {
+            "name": "A_01-DOC001-TIN_Card_in_V1-fo-xsl_DN261775098178328170845ce.pdf",
+            "size": 1009171
+          },
+          {
+            "name": "quiz.html",
+            "size": 26620
+          },
+          {
+            "name": "1000045310.pdf",
+            "size": 79264
+          },
+          {
+            "name": "Skripsi (12-12-2023).docx",
+            "size": 195179
+          },
+          {
+            "name": "Kuis Kajian Budaya A - Aulia Farhan Hanif.docx",
+            "size": 15083
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.docx",
+            "size": 11526
+          },
+          {
+            "name": "JLPT N1 Test Voucher_231202_174111.pdf",
+            "size": 50489
+          },
+          {
+            "name": "Telegram",
+            "size": 0
+          },
+          {
+            "name": "combinepdf.pdf",
+            "size": 11743688
+          },
+          {
+            "name": "Skripsi BAB 1-3 (08-03-2024).docx",
+            "size": 357361
+          },
+          {
+            "name": "jiptummpp-gdl-adishuzain-49662-3-babii.pdf",
+            "size": 281905
+          },
+          {
+            "name": "名刺(個人)-Aulia Farhan Hanif.png",
+            "size": 270165
+          },
+          {
+            "name": "TestCaseSuite.csv",
+            "size": 267741
+          },
+          {
+            "name": "71829_050118.pdf",
+            "size": 5858713
+          },
+          {
+            "name": "Vaksin Farhan ke 2.jpg",
+            "size": 605358
+          },
+          {
+            "name": "Laporan Individu MMD.pdf",
+            "size": 2046799
+          },
+          {
+            "name": "Kontrak Probation - Aulia Farhan Hanif.pdf",
+            "size": 3744152
+          },
+          {
+            "name": "IMG_7766.jpg",
+            "size": 3220214
+          },
+          {
+            "name": "IMG_7768.jpg",
+            "size": 3098008
+          },
+          {
+            "name": "9-12-1-PB.pdf",
+            "size": 382989
+          },
+          {
+            "name": "Form Sumbangan Buku.pdf",
+            "size": 560845
+          },
+          {
+            "name": "0c2cca3b-5.png",
+            "size": 1770131
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(2).PDF",
+            "size": 496339
+          },
+          {
+            "name": "50be035cfbaac6901beea0cf5104af26.pdf",
+            "size": 73709
+          },
+          {
+            "name": "espresso-coffee-maker-moderna.pdf",
+            "size": 147153
+          },
+          {
+            "name": "ch9-introduction_to_actionscript.pdf",
+            "size": 251331
+          },
+          {
+            "name": "Prosedur-yudisium-2025.pdf",
+            "size": 446140
+          },
+          {
+            "name": "Formulir Yudiisum Aulia Farhan Hanif.pdf",
+            "size": 148832
+          },
+          {
+            "name": "Form SAC - Aulia Farhan Hanif.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Ariete-Coffee-Maker-1318-AR0.pdf",
+            "size": 1548536
+          }
+        ],
+        "after": [
+          {
+            "name": "名刺(他人)-Aulia Farhan Hanif.png",
+            "size": 186607
+          },
+          {
+            "name": "08311349 Fariz Wahyu Prigandana.pdf",
+            "size": 6221045
+          },
+          {
+            "name": "Rencana Skripsi.docx",
+            "size": 715443
+          },
+          {
+            "name": "19032025014248.pdf",
+            "size": 329762
+          },
+          {
+            "name": "UTS Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 5324029
+          },
+          {
+            "name": "Skripsi Format Jurnal.pdf",
+            "size": 701855
+          },
+          {
+            "name": "420bb0b57689ac8a83c966abf38c7d09.pdf",
+            "size": 946575
+          },
+          {
+            "name": "Lembar Pengesahan 2-1.pdf",
+            "size": 50905
+          },
+          {
+            "name": "Lembar Pengesahan.pdf",
+            "size": 230633
+          },
+          {
+            "name": "Lembar Pengesahan_edit TTD.pdf",
+            "size": 244036
+          },
+          {
+            "name": "BAB_I.pdf",
+            "size": 20932
+          },
+          {
+            "name": "1086-2626-1-SM.pdf",
+            "size": 796055
+          },
+          {
+            "name": ".td28f583_ADB97FE4A7306F3F2F1993704B171FEDA7F3AED22D46BCC5F98000AE8E5CD455A3E29533AD907A07F334F0CE0A7F609A",
+            "size": 0
+          },
+          {
+            "name": "Form Penyerahan Skripsi.pdf",
+            "size": 559192
+          },
+          {
+            "name": "SINATRA.pdf",
+            "size": 96152
+          },
+          {
+            "name": "Aulia Farhan Hanif TM3 – Penerjemahan Sosiokultural 漫画：苺ましまろ.docx",
+            "size": 18477
+          },
+          {
+            "name": "mx700-mx800-administrator-guide-ce91.pdf",
+            "size": 11317043
+          },
+          {
+            "name": "5064a9ff-7.png",
+            "size": 2212068
+          },
+          {
+            "name": "worddetail.html",
+            "size": 10312
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-2.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1).pdf",
+            "size": 442536
+          },
+          {
+            "name": "1585401198106.jpg",
+            "size": 124382
+          },
+          {
+            "name": "IMG_7766.HEIC",
+            "size": 3669008
+          },
+          {
+            "name": "133_20220324080910_Materi  3 Etika Bisnis.pptx",
+            "size": 1091072
+          },
+          {
+            "name": "TI02a - Sistem Komputer.pdf",
+            "size": 3231566
+          },
+          {
+            "name": "Screenshot_20231204-094034_BCA_mobile.jpg",
+            "size": 101212
+          },
+          {
+            "name": ".exmu-cfg1.data",
+            "size": 32
+          },
+          {
+            "name": "Surat-Keterangan-Lulus.pdf",
+            "size": 58498
+          },
+          {
+            "name": "kanjidetail.html",
+            "size": 11143
+          },
+          {
+            "name": "Tema_dan_kelompok_PKBJ.docx",
+            "size": 20913
+          },
+          {
+            "name": "Book_4085100700-R2---1318_light.cleaned-f6e735527445ef4510379567361cc330.pdf",
+            "size": 2158236
+          },
+          {
+            "name": "Surat Keteranga Aktif Aulia Farhan Hanif.pdf",
+            "size": 150189
+          },
+          {
+            "name": "Kuis 4 Aulia Farhan Hanif.pdf",
+            "size": 11722490
+          },
+          {
+            "name": "daa0217e-5.png",
+            "size": 1974568
+          },
+          {
+            "name": "play-pause-stop-audio.pdf",
+            "size": 273154
+          },
+          {
+            "name": "UTS Moji-Goi Kelas A Aulia Farhan Hanif 205110200111006.pdf",
+            "size": 292849
+          },
+          {
+            "name": "reSeleipt_58461_07_12_12_10_25.png",
+            "size": 567409
+          },
+          {
+            "name": "Laporan Individu MMD.docx",
+            "size": 38062
+          },
+          {
+            "name": "Kanji Bab 6 & 7 Intermediate Kanji.pdf",
+            "size": 483284
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1-20.pdf",
+            "size": 441802
+          },
+          {
+            "name": "quiz-meaning.html",
+            "size": 29575
+          },
+          {
+            "name": "Materi Bunpo6 N2 - SKM Bunpo N2 01-10.pdf",
+            "size": 8704871
+          },
+          {
+            "name": "Kompre 21-02-2025.docx",
+            "size": 1642780
+          },
+          {
+            "name": "19032025005938.pdf",
+            "size": 3737581
+          },
+          {
+            "name": "tutorial-aplikasi-penjumlahan.pdf",
+            "size": 486878
+          },
+          {
+            "name": "twibbon sasjep__.png",
+            "size": 4911685
+          },
+          {
+            "name": ".thumbcache_001",
+            "size": 148
+          },
+          {
+            "name": "X",
+            "size": 0
+          },
+          {
+            "name": "image.jpg",
+            "size": 2281544
+          },
+          {
+            "name": "Sertifikat JLPT N2 - Aulia Farhan Hanif.pdf",
+            "size": 3266096
+          },
+          {
+            "name": "25877197.pdf",
+            "size": 2017435
+          },
+          {
+            "name": "c6c12a39-c.png",
+            "size": 1804172
+          },
+          {
+            "name": "IMG_7768.HEIC",
+            "size": 3661646
+          },
+          {
+            "name": "Kata Pengantar.pdf",
+            "size": 294847
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.PDF",
+            "size": 495844
+          },
+          {
+            "name": "Dekiru Nihongo Shokyuu.pdf",
+            "size": 71035102
+          },
+          {
+            "name": "Lembar Pengesahan 2.pdf",
+            "size": 50905
+          },
+          {
+            "name": "UAS Jurnalistik - Aulia Farhan Hanif.pdf",
+            "size": 587163
+          },
+          {
+            "name": "a5747e20-c.png",
+            "size": 1889359
+          },
+          {
+            "name": "sdp110320f.pdf",
+            "size": 824340
+          },
+          {
+            "name": "AULIA FARHAN HANIF.pdf",
+            "size": 985211
+          },
+          {
+            "name": "Form Penyerahan MMD.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang.pdf",
+            "size": 605788
+          },
+          {
+            "name": "Panduan.pdf",
+            "size": 989219
+          },
+          {
+            "name": "toaz.info-shin-kanzen-master-n3-grammar-pr_e9b3beaa9e8ffba4546a3b238608c21b.pdf",
+            "size": 17384564
+          },
+          {
+            "name": "4594_91328286902_3420581_n.jpg",
+            "size": 43277
+          },
+          {
+            "name": "Air Cond Operation Manual SED_SMD.pdf",
+            "size": 2279279
+          },
+          {
+            "name": "Vaksin Farhan ke 1.jpg",
+            "size": 676806
+          },
+          {
+            "name": "TTD.pdf",
+            "size": 399424
+          },
+          {
+            "name": "TestCaseSuite.zip",
+            "size": 193684
+          },
+          {
+            "name": "C103Appset.pdf",
+            "size": 5786034
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.PDF",
+            "size": 24860
+          },
+          {
+            "name": "carey_on_the_telegraph.pdf",
+            "size": 1762945
+          },
+          {
+            "name": "Menu Updatedpdf.pdf",
+            "size": 13434096
+          },
+          {
+            "name": "Cerpen - Aulia Farhan Hanif V1.docx",
+            "size": 18049
+          },
+          {
+            "name": "977689.pdf",
+            "size": 313178
+          },
+          {
+            "name": "IMG-20260407-WA0001.jpg",
+            "size": 70013
+          },
+          {
+            "name": "Tracking-Yudisium.pdf",
+            "size": 32924
+          },
+          {
+            "name": "Adobe Acrobat",
+            "size": 0
+          },
+          {
+            "name": "Cluster.pdf",
+            "size": 27978
+          },
+          {
+            "name": "SOP-Akademik-Pendaftaran-Yudisium.pdf",
+            "size": 367706
+          },
+          {
+            "name": "28596530-e.png",
+            "size": 1815038
+          },
+          {
+            "name": "ELE MET-COM A-8191.pdf",
+            "size": 2925295
+          },
+          {
+            "name": "205110200111006.pdf",
+            "size": 493838
+          },
+          {
+            "name": "OGQ0YjNmNjAxOTc3ZjI0ZGM0MDdkYTJlOGFjYWQ0Y2NlMDkwODg3MQ==.pdf",
+            "size": 568619
+          },
+          {
+            "name": "3641 Aulia Farhan Hanif.pdf",
+            "size": 126941
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(1).PDF",
+            "size": 495669
+          },
+          {
+            "name": "9420aeef-7.png",
+            "size": 1225623
+          },
+          {
+            "name": "Script.docx",
+            "size": 22924
+          },
+          {
+            "name": "PhoneBG.jpg",
+            "size": 367912
+          },
+          {
+            "name": "dolby-atmos_sound-bar-setup-guide.pdf",
+            "size": 218999
+          },
+          {
+            "name": "UAS Metode Penelitian Budaya - Aulia Farhan Hanif.pdf",
+            "size": 633016
+          },
+          {
+            "name": "Artikel Ilmiah_Aulia_Farhan_Hanif (24 Maret) (1)-1.pdf",
+            "size": 442536
+          },
+          {
+            "name": "Proposal MMD 120_Desa Dilem_Kecamatan Kepanjen_Kabupaten Malang",
+            "size": 704983
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint.php_&id=8bba88a83d3fe7eb81e701ddb0ea029aa27dac0d.docx",
+            "size": 80147
+          },
+          {
+            "name": "UTS Ilmu Komunikasi - Aulia Farhan Hanif - 205110200111006.docx",
+            "size": 18385
+          },
+          {
+            "name": "TTD2.pdf",
+            "size": 253000
+          },
+          {
+            "name": "PhoneBG1.jpg",
+            "size": 383856
+          },
+          {
+            "name": "Skripsi Aulia Farhan Hanif.docx",
+            "size": 38515
+          },
+          {
+            "name": "Pengumuman JLPT 2023 Desember - Malang_231202_174055.pdf",
+            "size": 586459
+          },
+          {
+            "name": "SKRIPSI_FIB_AULIA FARHAN HANIF_205110200111006.pdf",
+            "size": 3478540
+          },
+          {
+            "name": "tutorial-dragndrop.pdf",
+            "size": 281112
+          },
+          {
+            "name": "reSeleipt_58461_07_12_08_41_55.png",
+            "size": 567409
+          },
+          {
+            "name": "A_01-DOC001-TIN_Card_in_V1-fo-xsl_DN261775098178328170845ce.pdf",
+            "size": 1009171
+          },
+          {
+            "name": "quiz.html",
+            "size": 26620
+          },
+          {
+            "name": "1000045310.pdf",
+            "size": 79264
+          },
+          {
+            "name": "Skripsi (12-12-2023).docx",
+            "size": 195179
+          },
+          {
+            "name": "Kuis Kajian Budaya A - Aulia Farhan Hanif.docx",
+            "size": 15083
+          },
+          {
+            "name": "BUKTI REGISTRASI MAHASISWA BARU.docx",
+            "size": 11526
+          },
+          {
+            "name": "JLPT N1 Test Voucher_231202_174111.pdf",
+            "size": 50489
+          },
+          {
+            "name": "Telegram",
+            "size": 0
+          },
+          {
+            "name": "combinepdf.pdf",
+            "size": 11743688
+          },
+          {
+            "name": "Skripsi BAB 1-3 (08-03-2024).docx",
+            "size": 357361
+          },
+          {
+            "name": "jiptummpp-gdl-adishuzain-49662-3-babii.pdf",
+            "size": 281905
+          },
+          {
+            "name": "名刺(個人)-Aulia Farhan Hanif.png",
+            "size": 270165
+          },
+          {
+            "name": "TestCaseSuite.csv",
+            "size": 267741
+          },
+          {
+            "name": "71829_050118.pdf",
+            "size": 5858713
+          },
+          {
+            "name": "Vaksin Farhan ke 2.jpg",
+            "size": 605358
+          },
+          {
+            "name": "Laporan Individu MMD.pdf",
+            "size": 2046799
+          },
+          {
+            "name": "Kontrak Probation - Aulia Farhan Hanif.pdf",
+            "size": 3744152
+          },
+          {
+            "name": "IMG_7766.jpg",
+            "size": 3220214
+          },
+          {
+            "name": "IMG_7768.jpg",
+            "size": 3098008
+          },
+          {
+            "name": "9-12-1-PB.pdf",
+            "size": 382989
+          },
+          {
+            "name": "Form Sumbangan Buku.pdf",
+            "size": 560845
+          },
+          {
+            "name": "0c2cca3b-5.png",
+            "size": 1770131
+          },
+          {
+            "name": "apps-fib.ub.ac.id_surat_pages_sacprint(2).PDF",
+            "size": 496339
+          },
+          {
+            "name": "50be035cfbaac6901beea0cf5104af26.pdf",
+            "size": 73709
+          },
+          {
+            "name": "espresso-coffee-maker-moderna.pdf",
+            "size": 147153
+          },
+          {
+            "name": "ch9-introduction_to_actionscript.pdf",
+            "size": 251331
+          },
+          {
+            "name": "Prosedur-yudisium-2025.pdf",
+            "size": 446140
+          },
+          {
+            "name": "Formulir Yudiisum Aulia Farhan Hanif.pdf",
+            "size": 148832
+          },
+          {
+            "name": "Form SAC - Aulia Farhan Hanif.pdf",
+            "size": 669551
+          },
+          {
+            "name": "Ariete-Coffee-Maker-1318-AR0.pdf",
+            "size": 1548536
+          }
+        ],
+        "error": null
+      }
+    ],
+    "flag_attempts": [
+      {
+        "flag": "0x0",
+        "exact_call": "downloadFolder.CopyHere(pathString, 0x0)",
+        "timeout_seconds": 60,
+        "timeout": true,
+        "prompt_or_modal_risk": "hard 60 s timeout reached"
+      },
+      {
+        "flag": "0x10",
+        "exact_call": "downloadFolder.CopyHere(pathString, 0x10)",
+        "timeout_seconds": 60,
+        "timeout": true,
+        "prompt_or_modal_risk": "hard 60 s timeout reached"
+      },
+      {
+        "flag": "0x200",
+        "exact_call": "downloadFolder.CopyHere(pathString, 0x200)",
+        "timeout_seconds": 60,
+        "timeout": true,
+        "prompt_or_modal_risk": "hard 60 s timeout reached"
+      },
+      {
+        "flag": "0x400",
+        "exact_call": "downloadFolder.CopyHere(pathString, 0x400)",
+        "timeout_seconds": 60,
+        "timeout": true,
+        "prompt_or_modal_risk": "hard 60 s timeout reached"
+      }
+    ],
+    "folder_verbs": [
+      "error:AttributeError(\"'<win32com.gen_py.Microsoft Shell Controls And Automation.Folder3 instance at 0x1456695048240>' object has no attribute 'Verbs'\")"
+    ],
+    "file_verbs": [
+      "&Open",
+      "Edit with Photo Viewer",
+      "Ask Copilot",
+      "Edit with Clipchamp",
+      "Set as desktop &background",
+      "&Print",
+      "",
+      "Edit in Notepad",
+      "Add to &Favorites",
+      "Cu&t",
+      "&Copy"
+    ],
+    "clipboard_paste": {
+      "attempted": true,
+      "set_clipboard_returncode": 0,
+      "error": "no stdout",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\n  File \"C:\\Users\\fhani\\Projects\\phone-bridge\\.venv\\Lib\\site-packages\\win32com\\client\\__init__.py\", line 589, in __getattr__\n    raise AttributeError(f\"'{self!r}' object has no attribute '{attr}'\")\nAttributeError: '<win32com.gen_py.Microsoft Shell Controls And Automation.Folder3 instance at 0x2386015281248>' object has no attribute 'Verbs'\n"
+    },
+    "rename": [
+      {
+        "target": "Download",
+        "from": "phonebridge_spike.txt",
+        "to": "phonebridge_spike_renamed.txt",
+        "api": "item.Name = '...'+",
+        "success": true
+      },
+      {
+        "target": "Download",
+        "from": "名刺(他人)-Aulia Farhan Hanif.png",
+        "to": "phonebridge_png_renamed.png",
+        "api": "item.Name = '...'+",
+        "success": true
+      },
+      {
+        "target": "PhoneBridgeTest2",
+        "from": "phonebridge_spike.txt",
+        "to": "phonebridge_spike_renamed.txt",
+        "api": "item.Name = '...'+",
+        "success": true
+      }
+    ],
+    "cleanup": [
+      {
+        "name": "phonebridge_spike_renamed.txt",
+        "target": "Download",
+        "method": "dynamicItem.InvokeVerb('Delete')",
+        "invoked": true
+      },
+      {
+        "name": "phonebridge_png_renamed.png",
+        "target": "Download",
+        "method": "dynamicItem.InvokeVerb('Delete')",
+        "invoked": true
+      },
+      {
+        "name": "phonebridge_spike_renamed.txt",
+        "target": "PhoneBridgeTest2",
+        "method": "dynamicItem.InvokeVerb('Delete')",
+        "invoked": true
+      },
+      {
+        "name": "PhoneBridgeTest2",
+        "target": "Internal storage",
+        "method": "dynamicItem.InvokeVerb('Delete')",
+        "invoked": true
+      }
+    ],
+    "phone_artifacts_left": []
+  },
+  "pc_to_phone_verification_verdict": {
+    "possible": true,
+    "working_methods": [
+      "phone_download_folder.CopyHere(pathString,0x14)",
+      "phone_download_folder.CopyHere(localFolderItem,0x14)"
+    ],
+    "timing": {
+      "string_path_poll": 27.733,
+      "folderitem_poll": 27.538,
+      "unique_verification": "files appeared with 30-byte phone sizes"
+    },
+    "unique_copy_results": [
+      {
+        "name": "phonebridge_copy_path.txt",
+        "method": "pathString",
+        "local_size": 30,
+        "phone_size": 30,
+        "right_size": true
+      },
+      {
+        "name": "phonebridge_copy_item.txt",
+        "method": "FolderItem",
+        "local_size": 30,
+        "phone_size": 30,
+        "right_size": true
+      }
+    ],
+    "copy_into_folder2": "not verified by verification pass; original focused round showed no appearance in 90.479 s for test2 FolderItem",
+    "png_copy": "not determinable: 186607-byte PNG name existed before attempt",
+    "flag_attempts": [
+      {
+        "flag": "0x0",
+        "timeout": true
+      },
+      {
+        "flag": "0x10",
+        "timeout": true
+      },
+      {
+        "flag": "0x200",
+        "timeout": true
+      },
+      {
+        "flag": "0x400",
+        "timeout": true
+      }
+    ],
+    "clipboard_paste": {
+      "set_clipboard": true,
+      "dynamic_phone_folder_verbs": "AttributeError Verbs unavailable",
+      "invoked": false
+    },
+    "folder_verbs": [
+      "Verbs unavailable on dynamic phone folder item"
+    ],
+    "rename": {
+      "success": true,
+      "api": "item.Name = 'phonebridge_spike_renamed.txt'",
+      "verified_names": [
+        "phonebridge_copy_path_renamed.txt",
+        "phonebridge_copy_item.txt in original round"
+      ]
+    },
+    "cleanup_status": "incomplete: 3 test files and PhoneBridgeTest2 remain because dynamic delete invokes failed/hung; no confirmed deletion prompt completion",
+    "phone_artifacts_left": [
+      "Download/phonebridge_copy_item.txt",
+      "Download/phonebridge_copy_path.txt",
+      "Download/phonebridge_copy_path_renamed.txt",
+      "Internal storage/PhoneBridgeTest2"
+    ]
+  }
+}

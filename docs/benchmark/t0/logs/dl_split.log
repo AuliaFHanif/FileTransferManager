@@ -1,0 +1,173 @@
+=== 00:13:34 START C:/models/vision/qwen3vl-4b/model.gguf
+  model.gguf: 0/2497 MB  0.00 MB/s  elapsed 0s
+  model.gguf: 44/2497 MB  1.47 MB/s  elapsed 30s
+  model.gguf: 115/2497 MB  1.92 MB/s  elapsed 60s
+  model.gguf: 146/2497 MB  1.62 MB/s  elapsed 90s
+  model.gguf: 204/2497 MB  1.70 MB/s  elapsed 120s
+  model.gguf: 278/2497 MB  1.85 MB/s  elapsed 150s
+  model.gguf: 361/2497 MB  2.00 MB/s  elapsed 180s
+  model.gguf: 420/2497 MB  2.00 MB/s  elapsed 210s
+  model.gguf: 505/2497 MB  2.10 MB/s  elapsed 240s
+  model.gguf: 593/2497 MB  2.20 MB/s  elapsed 270s
+  model.gguf: 654/2497 MB  2.18 MB/s  elapsed 300s
+  model.gguf: 697/2497 MB  2.11 MB/s  elapsed 330s
+  model.gguf: 736/2497 MB  2.04 MB/s  elapsed 360s
+  model.gguf: 787/2497 MB  2.02 MB/s  elapsed 390s
+  model.gguf: 844/2497 MB  2.01 MB/s  elapsed 420s
+  model.gguf: 907/2497 MB  2.02 MB/s  elapsed 450s
+  model.gguf: 966/2497 MB  2.01 MB/s  elapsed 480s
+  model.gguf: 1015/2497 MB  1.99 MB/s  elapsed 510s
+  model.gguf: 1037/2497 MB  1.92 MB/s  elapsed 540s
+  model.gguf: 1068/2497 MB  1.87 MB/s  elapsed 570s
+  model.gguf: 1135/2497 MB  1.89 MB/s  elapsed 600s
+  model.gguf: 1211/2497 MB  1.92 MB/s  elapsed 630s
+  model.gguf: 1284/2497 MB  1.94 MB/s  elapsed 660s
+  model.gguf: 1378/2497 MB  2.00 MB/s  elapsed 690s
+  model.gguf: 1448/2497 MB  2.01 MB/s  elapsed 720s
+  model.gguf: 1542/2497 MB  2.06 MB/s  elapsed 750s
+  model.gguf: 1627/2497 MB  2.09 MB/s  elapsed 780s
+  model.gguf: 1687/2497 MB  2.08 MB/s  elapsed 810s
+  model.gguf: 1709/2497 MB  2.03 MB/s  elapsed 840s
+  model.gguf: 1746/2497 MB  2.01 MB/s  elapsed 870s
+  model.gguf: 1807/2497 MB  2.01 MB/s  elapsed 900s
+  model.gguf: 1867/2497 MB  2.01 MB/s  elapsed 930s
+  model.gguf: 1917/2497 MB  2.00 MB/s  elapsed 960s
+  model.gguf: 1946/2497 MB  1.96 MB/s  elapsed 990s
+  model.gguf: 1979/2497 MB  1.94 MB/s  elapsed 1020s
+  model.gguf: 2008/2497 MB  1.91 MB/s  elapsed 1050s
+  model.gguf: 2058/2497 MB  1.90 MB/s  elapsed 1080s
+  model.gguf: 2148/2497 MB  1.93 MB/s  elapsed 1110s
+  model.gguf: 2200/2497 MB  1.93 MB/s  elapsed 1140s
+  model.gguf: 2253/2497 MB  1.93 MB/s  elapsed 1170s
+  model.gguf: 2314/2497 MB  1.93 MB/s  elapsed 1200s
+  model.gguf: 2374/2497 MB  1.93 MB/s  elapsed 1230s
+  model.gguf: 2441/2497 MB  1.94 MB/s  elapsed 1260s
+DONE C:/models/vision/qwen3vl-4b/model.gguf size=2497282336 sha256=d4dcd426bfba75752a312b266b80fec8136fbaca13c62d93b7ac41fa67f0492b elapsed=1285s avg=1.94MB/s verify=OK
+=== 00:35:03 END rc=0 C:/models/vision/qwen3vl-4b/model.gguf
+=== 00:35:03 START C:/models/vision/qwen3vl-4b/mmproj.gguf
+Exception in thread Thread-1 (prog):
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\fhani\AppData\Local\hermes\cache\scratch\t0\split_dl.py", line 74, in prog
+    print(f"  {os.path.basename(out)}: {got/1e6:.0f}/{total/1e6:.0f} MB  {got/el/1e6:.2f} MB/s  elapsed {el:.0f}s", flush=True)
+                                                                          ~~~^~~
+ZeroDivisionError: float division by zero
+DONE C:/models/vision/qwen3vl-4b/mmproj.gguf size=836180640 sha256=1b9f4e92f0fbda14d7d7b58baed86039b8a980fe503d9d6a9393f25c0028f1fc elapsed=369s avg=2.27MB/s verify=OK
+=== 00:41:12 END rc=0 C:/models/vision/qwen3vl-4b/mmproj.gguf
+=== QWEN3 PAIR DONE 00:41:12
+=== 00:41:12 START C:/models/vision/qwen25vl-3b/model.gguf
+  model.gguf: 0/1930 MB  0.00 MB/s  elapsed 0s
+  model.gguf: 52/1930 MB  1.74 MB/s  elapsed 30s
+  model.gguf: 103/1930 MB  1.71 MB/s  elapsed 60s
+  model.gguf: 128/1930 MB  1.43 MB/s  elapsed 90s
+  model.gguf: 172/1930 MB  1.43 MB/s  elapsed 120s
+  model.gguf: 215/1930 MB  1.43 MB/s  elapsed 150s
+  model.gguf: 273/1930 MB  1.51 MB/s  elapsed 180s
+  model.gguf: 319/1930 MB  1.52 MB/s  elapsed 210s
+  model.gguf: 362/1930 MB  1.51 MB/s  elapsed 240s
+  model.gguf: 405/1930 MB  1.50 MB/s  elapsed 270s
+  model.gguf: 488/1930 MB  1.62 MB/s  elapsed 300s
+  model.gguf: 556/1930 MB  1.68 MB/s  elapsed 330s
+  model.gguf: 621/1930 MB  1.72 MB/s  elapsed 360s
+  model.gguf: 667/1930 MB  1.71 MB/s  elapsed 390s
+  model.gguf: 728/1930 MB  1.73 MB/s  elapsed 420s
+  model.gguf: 801/1930 MB  1.78 MB/s  elapsed 450s
+  model.gguf: 877/1930 MB  1.83 MB/s  elapsed 480s
+  model.gguf: 954/1930 MB  1.87 MB/s  elapsed 510s
+  model.gguf: 1019/1930 MB  1.89 MB/s  elapsed 540s
+  model.gguf: 1073/1930 MB  1.88 MB/s  elapsed 570s
+  model.gguf: 1157/1930 MB  1.93 MB/s  elapsed 600s
+  model.gguf: 1245/1930 MB  1.98 MB/s  elapsed 630s
+  model.gguf: 1291/1930 MB  1.96 MB/s  elapsed 660s
+  model.gguf: 1377/1930 MB  1.99 MB/s  elapsed 690s
+  model.gguf: 1446/1930 MB  2.01 MB/s  elapsed 720s
+  model.gguf: 1485/1930 MB  1.98 MB/s  elapsed 750s
+  model.gguf: 1540/1930 MB  1.97 MB/s  elapsed 780s
+  model.gguf: 1579/1930 MB  1.95 MB/s  elapsed 810s
+  model.gguf: 1633/1930 MB  1.94 MB/s  elapsed 840s
+  model.gguf: 1683/1930 MB  1.93 MB/s  elapsed 870s
+  model.gguf: 1736/1930 MB  1.93 MB/s  elapsed 900s
+  model.gguf: 1783/1930 MB  1.92 MB/s  elapsed 930s
+  model.gguf: 1850/1930 MB  1.93 MB/s  elapsed 960s
+  model.gguf: 1912/1930 MB  1.93 MB/s  elapsed 990s
+DONE C:/models/vision/qwen25vl-3b/model.gguf size=1929901056 sha256=d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12 elapsed=1005s avg=1.92MB/s verify=OK
+=== 00:57:59 END rc=0 C:/models/vision/qwen25vl-3b/model.gguf
+=== 00:57:59 START C:/models/vision/qwen25vl-3b/mmproj.gguf
+  mmproj.gguf: 0/845 MB  0.00 MB/s  elapsed 0s
+  mmproj.gguf: 53/845 MB  1.78 MB/s  elapsed 30s
+  mmproj.gguf: 112/845 MB  1.86 MB/s  elapsed 60s
+  mmproj.gguf: 142/845 MB  1.58 MB/s  elapsed 90s
+  mmproj.gguf: 179/845 MB  1.49 MB/s  elapsed 120s
+  mmproj.gguf: 215/845 MB  1.44 MB/s  elapsed 150s
+  mmproj.gguf: 245/845 MB  1.36 MB/s  elapsed 180s
+  mmproj.gguf: 257/845 MB  1.23 MB/s  elapsed 210s
+  mmproj.gguf: 274/845 MB  1.14 MB/s  elapsed 240s
+  mmproj.gguf: 289/845 MB  1.07 MB/s  elapsed 270s
+  mmproj.gguf: 310/845 MB  1.03 MB/s  elapsed 300s
+  mmproj.gguf: 372/845 MB  1.13 MB/s  elapsed 330s
+  mmproj.gguf: 440/845 MB  1.22 MB/s  elapsed 360s
+  mmproj.gguf: 492/845 MB  1.26 MB/s  elapsed 390s
+  mmproj.gguf: 528/845 MB  1.26 MB/s  elapsed 420s
+  mmproj.gguf: 573/845 MB  1.27 MB/s  elapsed 450s
+  mmproj.gguf: 634/845 MB  1.32 MB/s  elapsed 480s
+  mmproj.gguf: 694/845 MB  1.36 MB/s  elapsed 510s
+  mmproj.gguf: 758/845 MB  1.40 MB/s  elapsed 540s
+  mmproj.gguf: 838/845 MB  1.47 MB/s  elapsed 570s
+DONE C:/models/vision/qwen25vl-3b/mmproj.gguf size=844757728 sha256=980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904 elapsed=574s avg=1.47MB/s verify=OK
+=== 01:07:34 END rc=0 C:/models/vision/qwen25vl-3b/mmproj.gguf
+=== QWEN25 PAIR DONE 01:07:34
+=== 01:07:34 START C:/models/vision/gemma3-4b/model.gguf
+  model.gguf: 0/2490 MB  0.00 MB/s  elapsed 0s
+  model.gguf: 54/2490 MB  1.79 MB/s  elapsed 30s
+  model.gguf: 113/2490 MB  1.87 MB/s  elapsed 60s
+  model.gguf: 167/2490 MB  1.86 MB/s  elapsed 90s
+  model.gguf: 215/2490 MB  1.79 MB/s  elapsed 120s
+  model.gguf: 275/2490 MB  1.84 MB/s  elapsed 150s
+  model.gguf: 325/2490 MB  1.80 MB/s  elapsed 180s
+  model.gguf: 382/2490 MB  1.82 MB/s  elapsed 210s
+  model.gguf: 431/2490 MB  1.80 MB/s  elapsed 240s
+  model.gguf: 486/2490 MB  1.80 MB/s  elapsed 270s
+  model.gguf: 538/2490 MB  1.79 MB/s  elapsed 300s
+  model.gguf: 597/2490 MB  1.81 MB/s  elapsed 330s
+  model.gguf: 678/2490 MB  1.88 MB/s  elapsed 360s
+  model.gguf: 761/2490 MB  1.95 MB/s  elapsed 390s
+  model.gguf: 811/2490 MB  1.93 MB/s  elapsed 420s
+  model.gguf: 876/2490 MB  1.95 MB/s  elapsed 450s
+  model.gguf: 927/2490 MB  1.93 MB/s  elapsed 480s
+  model.gguf: 1019/2490 MB  2.00 MB/s  elapsed 510s
+  model.gguf: 1082/2490 MB  2.00 MB/s  elapsed 540s
+  model.gguf: 1138/2490 MB  2.00 MB/s  elapsed 570s
+  model.gguf: 1204/2490 MB  2.01 MB/s  elapsed 600s
+  model.gguf: 1270/2490 MB  2.02 MB/s  elapsed 630s
+  model.gguf: 1340/2490 MB  2.03 MB/s  elapsed 660s
+  model.gguf: 1437/2490 MB  2.08 MB/s  elapsed 690s
+  model.gguf: 1535/2490 MB  2.13 MB/s  elapsed 720s
+  model.gguf: 1631/2490 MB  2.17 MB/s  elapsed 750s
+  model.gguf: 1704/2490 MB  2.18 MB/s  elapsed 780s
+  model.gguf: 1782/2490 MB  2.20 MB/s  elapsed 810s
+  model.gguf: 1886/2490 MB  2.24 MB/s  elapsed 840s
+  model.gguf: 1986/2490 MB  2.28 MB/s  elapsed 870s
+  model.gguf: 2088/2490 MB  2.32 MB/s  elapsed 900s
+  model.gguf: 2189/2490 MB  2.35 MB/s  elapsed 930s
+  model.gguf: 2292/2490 MB  2.39 MB/s  elapsed 960s
+  model.gguf: 2389/2490 MB  2.41 MB/s  elapsed 990s
+  model.gguf: 2468/2490 MB  2.42 MB/s  elapsed 1020s
+DONE C:/models/vision/gemma3-4b/model.gguf size=2489757856 sha256=882e8d2db44dc554fb0ea5077cb7e4bc49e7342a1f0da57901c0802ea21a0863 elapsed=1030s avg=2.42MB/s verify=OK
+=== 01:24:46 END rc=0 C:/models/vision/gemma3-4b/model.gguf
+=== 01:24:46 START C:/models/vision/gemma3-4b/mmproj.gguf
+  mmproj.gguf: 0/851 MB  0.00 MB/s  elapsed 0s
+  mmproj.gguf: 76/851 MB  2.54 MB/s  elapsed 30s
+  mmproj.gguf: 164/851 MB  2.73 MB/s  elapsed 60s
+  mmproj.gguf: 254/851 MB  2.82 MB/s  elapsed 90s
+  mmproj.gguf: 342/851 MB  2.85 MB/s  elapsed 120s
+  mmproj.gguf: 433/851 MB  2.89 MB/s  elapsed 150s
+  mmproj.gguf: 524/851 MB  2.91 MB/s  elapsed 180s
+  mmproj.gguf: 602/851 MB  2.86 MB/s  elapsed 210s
+  mmproj.gguf: 697/851 MB  2.90 MB/s  elapsed 240s
+  mmproj.gguf: 789/851 MB  2.92 MB/s  elapsed 270s
+DONE C:/models/vision/gemma3-4b/mmproj.gguf size=851251104 sha256=8c0fb064b019a6972856aaae2c7e4792858af3ca4561be2dbf649123ba6c40cb elapsed=292s avg=2.91MB/s verify=OK
+=== 01:29:39 END rc=0 C:/models/vision/gemma3-4b/mmproj.gguf
+=== ALL DONE 01:29:39

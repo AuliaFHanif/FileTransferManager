@@ -1,0 +1,131 @@
+PROGRESS device_open_ok \\?\usb#vid_04e8&pid_6860&ms_comp_mtp&samsung_android#7&3ad197d6&3&0000#{6ac27878-a6fa-4155-ba85-f98f491d4f33}
+PROGRESS enumerating root objects
+PROGRESS root_object_count 1
+PROGRESS root_object s10001 name=Internal storage storage=True
+PROGRESS storage_ids ['s10001']
+PROGRESS child o7 name=Pictures depth=0
+PROGRESS child o1A name=Geetest depth=0
+PROGRESS child oE name=beam depth=0
+PROGRESS child o1F name=log depth=0
+PROGRESS child o11 name=Canva depth=0
+PROGRESS child o18 name=Backup depth=0
+PROGRESS child oF name=SdCardBackUp depth=0
+PROGRESS child o19 name=GBASE_IL2CppHotUpdate.txt depth=0
+PROGRESS child o12 name=pixiv depth=0
+PROGRESS child o1B name=Uno depth=0
+PROGRESS child o13 name=PhotoGrid depth=0
+PROGRESS child o1D name=blockcanary depth=0
+PROGRESS child o8 name=Movies depth=0
+PROGRESS child o10 name=Camera depth=0
+PROGRESS child o21 name=05_JavaBatch depth=0
+PROGRESS child oC name=Audiobooks depth=0
+PROGRESS child o5 name=Alarms depth=0
+PROGRESS child o1E name=Fonts depth=0
+PROGRESS child oD name=Recordings depth=0
+PROGRESS child o17 name=tencent depth=0
+PROGRESS child o14 name=PowerDirector depth=0
+PROGRESS child o1C name=142x142.grey depth=0
+PROGRESS child o2 name=Android depth=0
+PROGRESS child o15 name=Voice Recorder depth=0
+PROGRESS child o22 name=Saved Searches depth=0
+PROGRESS child o1 name=Music depth=0
+PROGRESS child oB name=Documents depth=0
+PROGRESS child o3 name=Podcasts depth=0
+PROGRESS child o20 name=0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m depth=0
+PROGRESS child o16 name=Samsung depth=0
+PROGRESS child oA name=DCIM depth=0
+PROGRESS child o6 name=Notifications depth=0
+PROGRESS child o4 name=Ringtones depth=0
+PROGRESS child o9 name=Download depth=0
+PROGRESS download_id o9
+PROGRESS upload_start
+PROGRESS Create returned; optimal_transfer_size=262144
+PROGRESS Write bytes=55
+PROGRESS Commit HRESULT=0x00000000
+PROGRESS stream released
+PROGRESS device closed
+PROGRESS post-close verify appeared=True size=55
+PROGRESS shell delete rc=0
+PROGRESS post-delete gone=True
+PROGRESS cleanup_sweep_start
+PROGRESS cleanup_sweep_done []
+{
+  "device_ids": [
+    "\\\\?\\usb#vid_04e8&pid_6860&ms_comp_mtp&samsung_android#7&3ad197d6&3&0000#{6ac27878-a6fa-4155-ba85-f98f491d4f33}"
+  ],
+  "a34_device_id": "\\\\?\\usb#vid_04e8&pid_6860&ms_comp_mtp&samsung_android#7&3ad197d6&3&0000#{6ac27878-a6fa-4155-ba85-f98f491d4f33}",
+  "friendly_names": {
+    "\\\\?\\usb#vid_04e8&pid_6860&ms_comp_mtp&samsung_android#7&3ad197d6&3&0000#{6ac27878-a6fa-4155-ba85-f98f491d4f33}": "A34 milik Farhan"
+  },
+  "download_object_id": "o9",
+  "property_names": {
+    "WPD_OBJECT_PARENT_ID": "<comtypes.gen._1F001332_1A57_4934_BE31_AFFC99F4EE0A_0_1_0._tagpropertykey object at 0x000002784BA36ED0>",
+    "WPD_OBJECT_ORIGINAL_NAME": "<comtypes.gen._1F001332_1A57_4934_BE31_AFFC99F4EE0A_0_1_0._tagpropertykey object at 0x000002784BA36C50>",
+    "WPD_OBJECT_CONTENT_TYPE": "<comtypes.gen._1F001332_1A57_4934_BE31_AFFC99F4EE0A_0_1_0._tagpropertykey object at 0x000002784BA36DD0>",
+    "WPD_OBJECT_SIZE": "<comtypes.gen._1F001332_1A57_4934_BE31_AFFC99F4EE0A_0_1_0._tagpropertykey object at 0x000002784BA36E50>",
+    "name_used": "WPD_OBJECT_ORIGINAL_NAME(pid12)",
+    "generic_file_guid": "{0085E0A6-8D34-45D7-BC5C-447E4DE1E5B1}"
+  },
+  "hresults": [
+    {
+      "step": "CoInitializeEx",
+      "hresult": {
+        "hresult": null,
+        "text": "[WinError -2147417850] Cannot change thread mode after it is set"
+      }
+    }
+  ],
+  "uploads": [
+    {
+      "name": "phonebridge_wpd_f7cd5c.txt",
+      "bytes": 55,
+      "hresults": [],
+      "started": 1797675065.5158849,
+      "elapsed_s": 0.031,
+      "bytes_written": 55,
+      "committed": true,
+      "commit_hresult": "0x00000000",
+      "created_object_id": null,
+      "optimal_transfer_size": 262144,
+      "elapsed_create_s": 0.0,
+      "shell_verify": {
+        "rc": 0,
+        "stdout": "[('phonebridge_wpd_f7cd5c.txt', 55)]",
+        "stderr": "",
+        "match": [
+          [
+            "phonebridge_wpd_f7cd5c.txt",
+            55
+          ]
+        ]
+      },
+      "appeared": true,
+      "phone_size": 55,
+      "shell_delete": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "gone_after_shell_delete": true
+    }
+  ],
+  "storage": {
+    "s10001": {
+      "name": "Internal storage",
+      "capacity": 113458020352,
+      "free": 20140400640
+    }
+  },
+  "cleanup": {
+    "name": "phonebridge_wpd_f7cd5c.txt",
+    "shell_delete": true,
+    "gone": true,
+    "sweep": {
+      "rc": 0,
+      "stdout": "[]",
+      "stderr": ""
+    },
+    "leftovers_after_sweep": "[]"
+  },
+  "result": "success"
+}

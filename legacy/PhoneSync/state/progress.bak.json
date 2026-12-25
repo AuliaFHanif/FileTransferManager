@@ -1,0 +1,23 @@
+{
+    "pid":  32988,
+    "started":  "2026-12-17T22:01:10",
+    "updated":  "2026-12-17T22:01:43",
+    "phase":  "done",
+    "device":  "A34 milik Farhan",
+    "dryrun":  false,
+    "folders":  201,
+    "wanted":  21181,
+    "needed":  0,
+    "neededBytes":  0,
+    "planned":  0,
+    "plannedBytes":  0,
+    "done":  0,
+    "doneBytes":  0,
+    "failed":  0,
+    "copied":  0,
+    "copiedBytes":  0,
+    "delayed":  0,
+    "deferred":  0,
+    "present":  21182,
+    "current":  "Ringtones"
+}

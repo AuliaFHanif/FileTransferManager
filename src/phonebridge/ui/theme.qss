@@ -1,0 +1,152 @@
+/* PhoneBridge dark theme — Phase 4a */
+
+* {
+    outline: none;
+}
+
+QWidget {
+    background-color: #1e2126;
+    color: #e6e6e6;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #1e2126;
+}
+
+#NavBar {
+    background-color: #181a1f;
+    border-right: 1px solid #2c2f36;
+}
+
+#NavBar QPushButton {
+    text-align: left;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    margin: 2px 8px;
+    background: transparent;
+    color: #c7c9cf;
+}
+
+#NavBar QPushButton:hover {
+    background-color: #272b33;
+}
+
+#NavBar QPushButton:checked {
+    background-color: #2f6fed;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+QFrame#Card {
+    background-color: #262a31;
+    border: 1px solid #32363f;
+    border-radius: 10px;
+}
+
+QLabel#Heading {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+QLabel#SubHeading {
+    color: #9aa0ab;
+    font-size: 12px;
+}
+
+QPushButton {
+    background-color: #2f6fed;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+}
+
+QPushButton:hover {
+    background-color: #3c7bff;
+}
+
+QPushButton:disabled {
+    background-color: #3a3f48;
+    color: #797f89;
+}
+
+QPushButton#Secondary {
+    background-color: #32363f;
+    color: #e6e6e6;
+}
+
+QPushButton#Secondary:hover {
+    background-color: #3c414b;
+}
+
+QPushButton#Chip {
+    background-color: #272b33;
+    color: #c7c9cf;
+    border-radius: 14px;
+    padding: 5px 14px;
+    border: 1px solid #32363f;
+}
+
+QPushButton#Chip:checked {
+    background-color: #2f6fed;
+    color: white;
+    border: 1px solid #2f6fed;
+}
+
+QTableView {
+    background-color: #20232a;
+    alternate-background-color: #23262d;
+    gridline-color: #2c2f36;
+    border: 1px solid #2c2f36;
+    border-radius: 6px;
+    selection-background-color: #2f6fed;
+    selection-color: #ffffff;
+}
+
+QHeaderView::section {
+    background-color: #181a1f;
+    color: #9aa0ab;
+    padding: 6px;
+    border: none;
+    border-bottom: 1px solid #2c2f36;
+}
+
+QProgressBar {
+    border: 1px solid #32363f;
+    border-radius: 6px;
+    text-align: center;
+    background-color: #20232a;
+}
+
+QProgressBar::chunk {
+    background-color: #2f6fed;
+    border-radius: 6px;
+}
+
+QStatusBar {
+    background-color: #181a1f;
+    border-top: 1px solid #2c2f36;
+}
+
+QLabel#DevicePillOk {
+    color: #4cd964;
+    font-weight: 600;
+    padding: 2px 8px;
+}
+
+QLabel#DevicePillOff {
+    color: #8a909a;
+    font-weight: 600;
+    padding: 2px 8px;
+}
+
+QLabel#Banner {
+    background-color: #4a3410;
+    color: #ffd27a;
+    border-radius: 6px;
+    padding: 6px 10px;
+}

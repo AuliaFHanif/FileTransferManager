@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local test / tooling leftovers and pre-project archive artifacts (kept on disk, not in git)
+.pytest_cache/
+spikes/tmp/
+archive/
+*.corrupt-*

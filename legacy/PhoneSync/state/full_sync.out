@@ -1,0 +1,1152 @@
+[2026-12-17 20:37:09] === Sync start | device='A34 milik Farhan' -> 'D:\Synology-Filtered\A34 milik Farhan' | DryRun=False ScanSubpath='' MaxCopy=0
+[2026-12-17 20:37:11]   .. copied 20 files (20.8 MB) elapsed 2s, last: Pictures\1607942830174.jpg
+[2026-12-17 20:37:13]   scanned Pictures\WeChat                                                        items=    1 toCopy=1
+[2026-12-17 20:37:13]   .. copied 40 files (42.9 MB) elapsed 4s, last: Pictures\1617852614738.jpg
+[2026-12-17 20:37:14]   .. copied 60 files (62.6 MB) elapsed 5s, last: Pictures\pixiv\illust_64166790_20201115_203841.jpg
+[2026-12-17 20:37:16]   scanned Pictures\pixiv                                                         items=   19 toCopy=19
+[2026-12-17 20:37:17]   .. copied 80 files (90.9 MB) elapsed 8s, last: Pictures\Download\gilbert_nightray__pandora_hearts__minimalism_by_greenmapple17-d91vjxp.png
+[2026-12-17 20:37:19]   .. copied 100 files (95.6 MB) elapsed 10s, last: Pictures\Download\shimakaze__kantai_collection__minimalist_wallpaper_by_greenmapple17-d8ovy15.png
+[2026-12-17 20:37:20]   .. copied 120 files (100.2 MB) elapsed 11s, last: Pictures\Download\863262.png
+[2026-12-17 20:37:21]   .. copied 140 files (104.9 MB) elapsed 12s, last: Pictures\Download\yami__to_love_ru__by_greenmapple17-dachod6.png
+[2026-12-17 20:37:22]   .. copied 160 files (109.3 MB) elapsed 13s, last: Pictures\Download\irisu_makina__grisaia_no_kajitsu__by_greenmapple17-d8ghzf9.png
+[2026-12-17 20:37:23]   .. copied 180 files (114.7 MB) elapsed 14s, last: Pictures\Download\utaha_kasumigaoka__saekano__minimalist_by_nuralifsidoel-dbc5bsl.png
+[2026-12-17 20:37:24]   .. copied 200 files (119.6 MB) elapsed 15s, last: Pictures\Download\kamijou_touma__to_aru_majutsu_no_index__by_greenmapple17-d91c20x.png
+[2026-12-17 20:37:25]   .. copied 220 files (122.3 MB) elapsed 16s, last: Pictures\Download\satone_shichimiya__chuunibyo__minimalist_wallpaper_by_greenmapple17-d8ofhll.png
+[2026-12-17 20:37:26]   .. copied 240 files (137.8 MB) elapsed 17s, last: Pictures\Download\2017-10-01 20.51.28.png
+[2026-12-17 20:37:27]   .. copied 260 files (142.6 MB) elapsed 18s, last: Pictures\Download\inner_moka__rosario___vampire__by_greenmapple17-dagin1c.png
+[2026-12-17 20:37:28]   .. copied 280 files (145.6 MB) elapsed 19s, last: Pictures\Download\salama__amagi_brilliant_park__minimalist_wallpaper_by_greenmapple17-d8mww39.png
+[2026-12-17 20:37:29]   .. copied 300 files (150.3 MB) elapsed 20s, last: Pictures\Download\re_l_minimalist_by_tekmac-dbk6qbw.png
+[2026-12-17 20:37:30]   .. copied 320 files (159.9 MB) elapsed 21s, last: Pictures\Download\katou_megumi___saekano_minimalist_anime_by_lucifer012-dadlg49.png
+[2026-12-17 20:37:31]   .. copied 340 files (163.6 MB) elapsed 22s, last: Pictures\Download\isekai_wa_smartphone_to_tomoni___yumina_by_mrkamikaze1357-dbp2vaw.png
+[2026-12-17 20:37:31]   .. copied 360 files (167.8 MB) elapsed 22s, last: Pictures\Download\shiroe_minimalist_by_abesario25-d8u5aiy.png
+[2026-12-17 20:37:32]   .. copied 380 files (171.0 MB) elapsed 23s, last: Pictures\Download\hina__barakamon__minimalist_wallpaper_by_greenmapple17-d89nk2b.png
+[2026-12-17 20:37:33]   .. copied 400 files (174.5 MB) elapsed 24s, last: Pictures\Download\mito_jujo__owari_no_seraph__minimalism_by_greenmapple17-d90rb4y.png
+[2026-12-17 20:37:34]   .. copied 420 files (180.0 MB) elapsed 25s, last: Pictures\Download\rem___re_zero_by_jeffersonls-da5byo5.png
+[2026-12-17 20:37:35]   .. copied 440 files (184.3 MB) elapsed 26s, last: Pictures\Download\kuriyama_mirai___kyoukai_no_kanata___minimalist_by_icyro_kun-d9ijb0o.png
+[2026-12-17 20:37:36]   .. copied 460 files (191.1 MB) elapsed 27s, last: Pictures\Download\okabe_rintarou_makise_kurisu__steins_gate__by_greenmapple17-d8wbnv7.png
+[2026-12-17 20:37:37]   .. copied 480 files (196.0 MB) elapsed 28s, last: Pictures\Download\yukihira_furano___noucome___minimalist_by_icyro_kun-d9gedln.png
+[2026-12-17 20:37:37]   .. copied 500 files (201.7 MB) elapsed 28s, last: Pictures\Download\noragami___yukine_v2__minimalist_wallpaper__by_atomy9-d9wx88v.png
+[2026-12-17 20:37:38]   .. copied 520 files (205.2 MB) elapsed 29s, last: Pictures\Download\senjougahara___monogatari_series_by_thekornk-danni0r.png
+[2026-12-17 20:37:40]   .. copied 540 files (210.1 MB) elapsed 31s, last: Pictures\Download\ouma_shu__guilty_crown__vector_wallpaper_by_greenmapple17-d8h8bve.png
+[2026-12-17 20:37:41]   .. copied 560 files (213.4 MB) elapsed 32s, last: Pictures\Download\akutagawa_ryuunosuke__bungou_stray_dogs__by_greenmapple17-da7hsfj.png
+[2026-12-17 20:37:42]   .. copied 580 files (219.0 MB) elapsed 33s, last: Pictures\Download\claudia_enfield_from_gakusen_toshi_asterisk_by_matsumayu-d9s1nvf.png
+[2026-12-17 20:37:44]   .. copied 600 files (225.6 MB) elapsed 35s, last: Pictures\Download\boku_no_hero_academia__kendou_itsuka_wallpaper_by_rendracula-db8qg91.png
+[2026-12-17 20:37:46]   .. copied 620 files (236.8 MB) elapsed 37s, last: Pictures\Download\asami_lilith__trinity_seven__by_greenmapple17-da22la9.png
+[2026-12-17 20:37:48]   .. copied 640 files (240.3 MB) elapsed 39s, last: Pictures\Download\moeka_kiryuu_minimalistic_wallpaper___steins_gate_by_co1onel-d80taig.png
+[2026-12-17 20:37:50]   .. copied 660 files (256.9 MB) elapsed 41s, last: Pictures\Download\mei_misaki_from_another___minimalist_by_matsumayu-d8yw6j7.png
+[2026-12-17 20:37:51]   .. copied 680 files (260.4 MB) elapsed 42s, last: Pictures\Download\arin_kannazuki__trinity_seven__by_greenmapple17-d9z6wi0.png
+[2026-12-17 20:37:53]   .. copied 700 files (264.2 MB) elapsed 44s, last: Pictures\Download\kamito_kazehaya___seirei_tsukai_no_blade_dance_by_cahyovon-d8r7zst.png
+[2026-12-17 20:37:54]   scanned Pictures\Download                                                      items=  642 toCopy=642
+[2026-12-17 20:37:54]   .. copied 720 files (274.8 MB) elapsed 45s, last: Pictures\1613436497701.jpg
+[2026-12-17 20:37:54]   scanned Pictures\MyTelkomsel                                                   items=    1 toCopy=1
+[2026-12-17 20:37:56]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring\01 Text Pages items=    0 toCopy=0
+[2026-12-17 20:37:56]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring\02 Images with dialogue items=    0 toCopy=0
+[2026-12-17 20:37:56]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring\03 Images without dialogue items=    0 toCopy=0
+[2026-12-17 20:37:56]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd\Lyana Frostburn and the healing hotspring items=    3 toCopy=0
+[2026-12-17 20:37:56]   scanned Pictures\DeviantArt\lyana_frostburn_and_the_healing_hot_spring__full__by_lerra22_dk3iqgd items=    1 toCopy=0
+[2026-12-17 20:37:56]   scanned Pictures\DeviantArt                                                    items=    2 toCopy=1
+[2026-12-17 20:37:56]   .. copied 740 files (298.6 MB) elapsed 47s, last: Pictures\1632023120751.jpg
+[2026-12-17 20:37:58]   .. copied 760 files (313.3 MB) elapsed 49s, last: Pictures\Instagram\IMG_20201012_194320_148.jpg
+[2026-12-17 20:37:59]   .. copied 780 files (315.8 MB) elapsed 50s, last: Pictures\Instagram\IMG_20201220_173810_461.jpg
+[2026-12-17 20:38:00]   .. copied 800 files (317.0 MB) elapsed 51s, last: Pictures\Instagram\IMG_20180101_222407_155.jpg
+[2026-12-17 20:38:01]   .. copied 820 files (318.8 MB) elapsed 52s, last: Pictures\Instagram\IMG_20190902_101928_786.jpg
+[2026-12-17 20:38:01]   scanned Pictures\Instagram                                                     items=   72 toCopy=72
+[2026-12-17 20:38:01]   scanned Pictures\BCA Mobile                                                    items=    1 toCopy=1
+[2026-12-17 20:38:02]   .. copied 840 files (331.4 MB) elapsed 53s, last: Pictures\Twitter\20250610_174714.jpg
+[2026-12-17 20:38:03]   .. copied 860 files (337.2 MB) elapsed 54s, last: Pictures\Twitter\IMG_20181120_133127.jpg
+[2026-12-17 20:38:04]   .. copied 880 files (342.3 MB) elapsed 55s, last: Pictures\Twitter\IMG_20181110_172759.jpg
+[2026-12-17 20:38:05]   .. copied 900 files (346.9 MB) elapsed 56s, last: Pictures\Twitter\IMG_20191003_183407.jpg
+[2026-12-17 20:38:06]   .. copied 920 files (352.4 MB) elapsed 57s, last: Pictures\Twitter\IMG_20180809_211028.jpg
+[2026-12-17 20:38:07]   .. copied 940 files (355.0 MB) elapsed 58s, last: Pictures\Twitter\IMG_20181114_161854.jpg
+[2026-12-17 20:38:07]   .. copied 960 files (358.4 MB) elapsed 58s, last: Pictures\Twitter\IMG_20191109_134605.jpg
+[2026-12-17 20:38:08]   .. copied 980 files (366.0 MB) elapsed 59s, last: Pictures\Twitter\IMG_20190830_210746.jpg
+[2026-12-17 20:38:09]   .. copied 1000 files (371.6 MB) elapsed 60s, last: Pictures\Twitter\IMG_20200225_063412.jpg
+[2026-12-17 20:38:10]   .. copied 1020 files (375.6 MB) elapsed 61s, last: Pictures\Twitter\IMG_20190801_064028.jpg
+[2026-12-17 20:38:11]   .. copied 1040 files (383.1 MB) elapsed 62s, last: Pictures\Twitter\IMG_20190131_160658.jpg
+[2026-12-17 20:38:12]   .. copied 1060 files (389.0 MB) elapsed 63s, last: Pictures\Twitter\IMG_20190313_200932.jpg
+[2026-12-17 20:38:13]   .. copied 1080 files (394.6 MB) elapsed 64s, last: Pictures\Twitter\20220812_020516.jpg
+[2026-12-17 20:38:14]   .. copied 1100 files (399.8 MB) elapsed 65s, last: Pictures\Twitter\IMG_20181026_075958.jpg
+[2026-12-17 20:38:14]   .. copied 1120 files (405.2 MB) elapsed 65s, last: Pictures\Twitter\IMG_20191213_070252.jpg
+[2026-12-17 20:38:15]   .. copied 1140 files (410.8 MB) elapsed 66s, last: Pictures\Twitter\IMG_20191217_205523.jpg
+[2026-12-17 20:38:16]   .. copied 1160 files (416.5 MB) elapsed 67s, last: Pictures\Twitter\20210406_114453.jpg
+[2026-12-17 20:38:17]   .. copied 1180 files (424.9 MB) elapsed 68s, last: Pictures\Twitter\IMG_20200215_064756.jpg
+[2026-12-17 20:38:18]   .. copied 1200 files (432.6 MB) elapsed 69s, last: Pictures\Twitter\IMG_20191217_205451.jpg
+[2026-12-17 20:38:19]   .. copied 1220 files (439.2 MB) elapsed 70s, last: Pictures\Twitter\IMG_20180902_190547.jpg
+[2026-12-17 20:38:20]   .. copied 1240 files (445.4 MB) elapsed 71s, last: Pictures\Twitter\IMG_20191006_061847.jpg
+[2026-12-17 20:38:20]   .. copied 1260 files (450.6 MB) elapsed 71s, last: Pictures\Twitter\IMG_20200310_124355.jpg
+[2026-12-17 20:38:21]   .. copied 1280 files (456.4 MB) elapsed 72s, last: Pictures\Twitter\IMG_20180814_172443.jpg
+[2026-12-17 20:38:22]   .. copied 1300 files (462.2 MB) elapsed 73s, last: Pictures\Twitter\IMG_20181223_183831.jpg
+[2026-12-17 20:38:23]   .. copied 1320 files (468.0 MB) elapsed 74s, last: Pictures\Twitter\IMG_20200612_171124.jpg
+[2026-12-17 20:38:24]   .. copied 1340 files (471.4 MB) elapsed 75s, last: Pictures\Twitter\IMG_20181111_135958.jpg
+[2026-12-17 20:38:25]   .. copied 1360 files (479.3 MB) elapsed 76s, last: Pictures\Twitter\IMG_20190101_065302.jpg
+[2026-12-17 20:38:26]   .. copied 1380 files (483.7 MB) elapsed 76s, last: Pictures\Twitter\IMG_20200202_144400.jpg
+[2026-12-17 20:38:26]   .. copied 1400 files (488.1 MB) elapsed 77s, last: Pictures\Twitter\IMG_20190905_152525.jpg
+[2026-12-17 20:38:27]   .. copied 1420 files (491.1 MB) elapsed 78s, last: Pictures\Twitter\IMG_20190629_171535.jpg
+[2026-12-17 20:38:28]   .. copied 1440 files (496.2 MB) elapsed 79s, last: Pictures\Twitter\IMG_20200617_140709.jpg
+[2026-12-17 20:38:29]   .. copied 1460 files (502.7 MB) elapsed 80s, last: Pictures\Twitter\20201207_161130.jpg
+[2026-12-17 20:38:30]   .. copied 1480 files (506.9 MB) elapsed 81s, last: Pictures\Twitter\IMG_20200103_121110.jpg
+[2026-12-17 20:38:31]   .. copied 1500 files (512.0 MB) elapsed 82s, last: Pictures\Twitter\IMG_20200501_194217.jpg
+[2026-12-17 20:38:31]   .. copied 1520 files (515.7 MB) elapsed 82s, last: Pictures\Twitter\IMG_20190914_185829.jpg
+[2026-12-17 20:38:32]   .. copied 1540 files (521.1 MB) elapsed 83s, last: Pictures\Twitter\IMG_20180918_161711.jpg
+[2026-12-17 20:38:33]   .. copied 1560 files (526.3 MB) elapsed 84s, last: Pictures\Twitter\IMG_20200319_092136.jpg
+[2026-12-17 20:38:34]   .. copied 1580 files (532.1 MB) elapsed 85s, last: Pictures\Twitter\IMG_20200213_104013.jpg
+[2026-12-17 20:38:35]   .. copied 1600 files (536.4 MB) elapsed 86s, last: Pictures\Twitter\IMG_20180914_175345.jpg
+[2026-12-17 20:38:36]   .. copied 1620 files (542.2 MB) elapsed 87s, last: Pictures\Twitter\20240628_145309.jpg
+[2026-12-17 20:38:37]   .. copied 1640 files (547.4 MB) elapsed 87s, last: Pictures\Twitter\IMG_20200505_000303.jpg
+[2026-12-17 20:38:37]   .. copied 1660 files (555.4 MB) elapsed 88s, last: Pictures\Twitter\IMG_20200107_195730.jpg
+[2026-12-17 20:38:38]   .. copied 1680 files (559.5 MB) elapsed 89s, last: Pictures\Twitter\IMG_20180908_172124.jpg
+[2026-12-17 20:38:39]   .. copied 1700 files (564.0 MB) elapsed 90s, last: Pictures\Twitter\IMG_20181104_212335.jpg
+[2026-12-17 20:38:40]   .. copied 1720 files (570.4 MB) elapsed 91s, last: Pictures\Twitter\IMG_20190829_181303.jpg
+[2026-12-17 20:38:41]   .. copied 1740 files (576.3 MB) elapsed 92s, last: Pictures\Twitter\IMG_20190716_160441.jpg
+[2026-12-17 20:38:42]   .. copied 1760 files (581.0 MB) elapsed 93s, last: Pictures\Twitter\IMG_20180905_194057.jpg
+[2026-12-17 20:38:43]   .. copied 1780 files (586.3 MB) elapsed 93s, last: Pictures\Twitter\IMG_20200511_000614.jpg
+[2026-12-17 20:38:43]   .. copied 1800 files (591.4 MB) elapsed 94s, last: Pictures\Twitter\IMG_20190915_210724.jpg
+[2026-12-17 20:38:44]   .. copied 1820 files (595.6 MB) elapsed 95s, last: Pictures\Twitter\20210618_234924.jpg
+[2026-12-17 20:38:45]   .. copied 1840 files (600.3 MB) elapsed 96s, last: Pictures\Twitter\IMG_20181027_213703.jpg
+[2026-12-17 20:38:46]   .. copied 1860 files (605.4 MB) elapsed 97s, last: Pictures\Twitter\20220114_005252.jpg
+[2026-12-17 20:38:47]   .. copied 1880 files (609.7 MB) elapsed 97s, last: Pictures\Twitter\20211130_225949.jpg
+[2026-12-17 20:38:47]   .. copied 1900 files (614.0 MB) elapsed 98s, last: Pictures\Twitter\20230202_233338.jpg
+[2026-12-17 20:38:48]   .. copied 1920 files (619.7 MB) elapsed 99s, last: Pictures\Twitter\20221223_181018.jpg
+[2026-12-17 20:38:49]   .. copied 1940 files (624.6 MB) elapsed 100s, last: Pictures\Twitter\IMG_20191123_124430.jpg
+[2026-12-17 20:38:50]   .. copied 1960 files (631.2 MB) elapsed 101s, last: Pictures\Twitter\IMG_20180908_172114.jpg
+[2026-12-17 20:38:51]   .. copied 1980 files (634.9 MB) elapsed 102s, last: Pictures\Twitter\IMG_20200511_180416.jpg
+[2026-12-17 20:38:51]   scanned Pictures\Twitter                                                       items= 1150 toCopy=1150
+[2026-12-17 20:38:53]   .. copied 2000 files (651.0 MB) elapsed 104s, last: Pictures\LINE\1651207234646.jpg
+[2026-12-17 20:38:54]   .. copied 2020 files (658.6 MB) elapsed 105s, last: Pictures\LINE\1507203782632.jpg
+[2026-12-17 20:38:55]   .. copied 2040 files (668.6 MB) elapsed 105s, last: Pictures\LINE\1539038672775.jpg
+[2026-12-17 20:38:56]   .. copied 2060 files (678.7 MB) elapsed 106s, last: Pictures\LINE\1526296347284.jpg
+[2026-12-17 20:38:57]   .. copied 2080 files (689.7 MB) elapsed 107s, last: Pictures\LINE\1595487980425.jpg
+[2026-12-17 20:38:57]   .. copied 2100 files (697.7 MB) elapsed 108s, last: Pictures\LINE\1660722148317.jpg
+[2026-12-17 20:38:58]   .. copied 2120 files (704.6 MB) elapsed 109s, last: Pictures\LINE\1495549347328.jpg
+[2026-12-17 20:38:59]   .. copied 2140 files (712.8 MB) elapsed 110s, last: Pictures\LINE\1531379047975.jpg
+[2026-12-17 20:39:00]   .. copied 2160 files (722.2 MB) elapsed 111s, last: Pictures\LINE\1652497956125.jpg
+[2026-12-17 20:39:01]   .. copied 2180 files (735.7 MB) elapsed 112s, last: Pictures\LINE\1552625348801.jpg
+[2026-12-17 20:39:03]   .. copied 2200 files (752.6 MB) elapsed 113s, last: Pictures\LINE\1495549422410.jpg
+[2026-12-17 20:39:04]   .. copied 2220 files (764.3 MB) elapsed 114s, last: Pictures\LINE\1633528279898.jpg
+[2026-12-17 20:39:05]   .. copied 2240 files (773.7 MB) elapsed 115s, last: Pictures\LINE\1654411671288.jpg
+[2026-12-17 20:39:05]   .. copied 2260 files (783.5 MB) elapsed 116s, last: Pictures\LINE\1637379199026.jpg
+[2026-12-17 20:39:06]   .. copied 2280 files (794.0 MB) elapsed 117s, last: Pictures\LINE\1563144592429.jpg
+[2026-12-17 20:39:07]   .. copied 2300 files (800.9 MB) elapsed 118s, last: Pictures\LINE\1495549922897.jpg
+[2026-12-17 20:39:08]   .. copied 2320 files (811.4 MB) elapsed 119s, last: Pictures\LINE\1490352044958.jpg
+[2026-12-17 20:39:09]   .. copied 2340 files (819.9 MB) elapsed 120s, last: Pictures\LINE\1495549324673.jpg
+[2026-12-17 20:39:10]   .. copied 2360 files (828.2 MB) elapsed 121s, last: Pictures\LINE\1653881532575.jpg
+[2026-12-17 20:39:11]   .. copied 2380 files (839.4 MB) elapsed 122s, last: Pictures\LINE\1552625350364.jpg
+[2026-12-17 20:39:12]   .. copied 2400 files (852.6 MB) elapsed 123s, last: Pictures\LINE\1552625337955.jpg
+[2026-12-17 20:39:13]   .. copied 2420 files (866.0 MB) elapsed 124s, last: Pictures\LINE\1595425131320.jpg
+[2026-12-17 20:39:15]   .. copied 2440 files (880.1 MB) elapsed 125s, last: Pictures\LINE\1666495944790.jpg
+[2026-12-17 20:39:15]   scanned Pictures\LINE                                                          items=  460 toCopy=460
+[2026-12-17 20:39:16]   .. copied 2460 files (890.2 MB) elapsed 126s, last: Pictures\Discord\20210501_194948.jpg
+[2026-12-17 20:39:16]   scanned Pictures\Discord                                                       items=   16 toCopy=16
+[2026-12-17 20:39:16]   scanned Pictures\Telegram                                                      items=    1 toCopy=1
+[2026-12-17 20:39:17]   .. copied 2480 files (902.2 MB) elapsed 128s, last: Pictures\1614214060398.jpg
+[2026-12-17 20:39:17]   scanned Pictures                                                               items=  134 toCopy=121
+[2026-12-17 20:39:17]   scanned Geetest                                                                items=    1 toCopy=1
+[2026-12-17 20:39:17]   scanned beam                                                                   items=    0 toCopy=0
+[2026-12-17 20:39:17]   scanned log                                                                    items=    0 toCopy=0
+[2026-12-17 20:39:17]   scanned Canva                                                                  items=    1 toCopy=1
+[2026-12-17 20:39:17]   scanned Backup\PhoneClone\logs                                                 items=    1 toCopy=1
+[2026-12-17 20:39:17]   scanned Backup\PhoneClone                                                      items=    1 toCopy=0
+[2026-12-17 20:39:17]   scanned Backup                                                                 items=    1 toCopy=0
+[2026-12-17 20:39:19]   .. copied 2500 files (973.1 MB) elapsed 130s, last: SdCardBackUp\Music\Busou Shoujo Machiavellianism OP Full 1.mp3
+[2026-12-17 20:39:20]   scanned SdCardBackUp\Music                                                     items=   14 toCopy=14
+[2026-12-17 20:39:22]   .. copied 2520 files (1,016.6 MB) elapsed 133s, last: SdCardBackUp\Camera\20141207_132220.jpg
+[2026-12-17 20:39:24]   .. copied 2540 files (1,058.1 MB) elapsed 135s, last: SdCardBackUp\Camera\20161227_175729_Richtone(HDR).jpg
+[2026-12-17 20:39:26]   .. copied 2560 files (1,101.3 MB) elapsed 137s, last: SdCardBackUp\Camera\20170314_161738.jpg
+[2026-12-17 20:39:28]   .. copied 2580 files (1,141.0 MB) elapsed 139s, last: SdCardBackUp\Camera\20161227_180044.jpg
+[2026-12-17 20:39:30]   .. copied 2600 files (1,174.9 MB) elapsed 141s, last: SdCardBackUp\Camera\20150911_174057.jpg
+[2026-12-17 20:39:32]   .. copied 2620 files (1,208.2 MB) elapsed 142s, last: SdCardBackUp\Camera\20170314_160506.jpg
+[2026-12-17 20:39:34]   .. copied 2640 files (1,251.7 MB) elapsed 145s, last: SdCardBackUp\Camera\20161129_085228.jpg
+[2026-12-17 20:39:36]   .. copied 2660 files (1,291.7 MB) elapsed 147s, last: SdCardBackUp\Camera\20150317_160440.jpg
+[2026-12-17 20:39:38]   .. copied 2680 files (1,330.8 MB) elapsed 148s, last: SdCardBackUp\Camera\IMG20180427131945.jpg
+[2026-12-17 20:39:40]   .. copied 2700 files (1,369.3 MB) elapsed 150s, last: SdCardBackUp\Camera\20170410_164600.jpg
+[2026-12-17 20:39:42]   .. copied 2720 files (1,415.4 MB) elapsed 153s, last: SdCardBackUp\Camera\IMG20180620174747.jpg
+[2026-12-17 20:39:44]   .. copied 2740 files (1,461.4 MB) elapsed 155s, last: SdCardBackUp\Camera\20150820_212252.jpg
+[2026-12-17 20:39:46]   .. copied 2760 files (1,498.5 MB) elapsed 157s, last: SdCardBackUp\Camera\IMG20171008170841.jpg
+[2026-12-17 20:39:48]   .. copied 2780 files (1,533.3 MB) elapsed 159s, last: SdCardBackUp\Camera\20160505_182455_LLS.jpg
+[2026-12-17 20:39:50]   .. copied 2800 files (1,580.9 MB) elapsed 161s, last: SdCardBackUp\Camera\20141205_104641.jpg
+[2026-12-17 20:39:52]   .. copied 2820 files (1,619.8 MB) elapsed 163s, last: SdCardBackUp\Camera\20170708_190026.jpg
+[2026-12-17 20:39:54]   .. copied 2840 files (1,660.4 MB) elapsed 165s, last: SdCardBackUp\Camera\20170523_100013.jpg
+[2026-12-17 20:39:56]   .. copied 2860 files (1,696.0 MB) elapsed 166s, last: SdCardBackUp\Camera\20150218_184114.jpg
+[2026-12-17 20:39:58]   .. copied 2880 files (1,752.4 MB) elapsed 169s, last: SdCardBackUp\Camera\IMG20180427132440.jpg
+[2026-12-17 20:39:59]   scanned SdCardBackUp\Camera                                                    items=  389 toCopy=389
+[2026-12-17 20:39:59]   scanned SdCardBackUp\Movies\Instagram                                          items=    3 toCopy=3
+[2026-12-17 20:39:59]   scanned SdCardBackUp\Movies                                                    items=    1 toCopy=0
+[2026-12-17 20:39:59]   .. copied 2900 files (1,776.1 MB) elapsed 170s, last: SdCardBackUp\DCIM\LINE\line_1548850063631.jpg
+[2026-12-17 20:40:01]   .. copied 2920 files (1,785.8 MB) elapsed 172s, last: SdCardBackUp\DCIM\LINE\line_1524664201066.jpg
+[2026-12-17 20:40:02]   scanned SdCardBackUp\DCIM\LINE                                                 items=   42 toCopy=42
+[2026-12-17 20:40:02]   .. copied 2940 files (1,796.1 MB) elapsed 173s, last: SdCardBackUp\DCIM\Camera 2\20141005_115026.jpg
+[2026-12-17 20:40:03]   .. copied 2960 files (1,805.0 MB) elapsed 174s, last: SdCardBackUp\DCIM\Camera 2\2014-10-05 11.51.01.jpg
+[2026-12-17 20:40:04]   scanned SdCardBackUp\DCIM\Camera 2                                             items=   31 toCopy=31
+[2026-12-17 20:40:08]   .. copied 2980 files (1,937.6 MB) elapsed 179s, last: SdCardBackUp\DCIM\Camera\IMG20190121135145.jpg
+[2026-12-17 20:40:13]   .. copied 3000 files (2,116.5 MB) elapsed 184s, last: SdCardBackUp\DCIM\Camera\IMG20190206050322.jpg
+[2026-12-17 20:40:19]   .. copied 3020 files (2,285.6 MB) elapsed 190s, last: SdCardBackUp\DCIM\Camera\IMG20190111105212.jpg
+[2026-12-17 20:40:25]   .. copied 3040 files (2,474.7 MB) elapsed 196s, last: SdCardBackUp\DCIM\Camera\IMG20190205161135.jpg
+[2026-12-17 20:40:31]   .. copied 3060 files (2,651.8 MB) elapsed 202s, last: SdCardBackUp\DCIM\Camera\IMG20181230182715.jpg
+[2026-12-17 20:40:36]   .. copied 3080 files (2,808.8 MB) elapsed 207s, last: SdCardBackUp\DCIM\Camera\IMG20190206045909.jpg
+[2026-12-17 20:40:40]   scanned SdCardBackUp\DCIM\Camera                                               items=  126 toCopy=126
+[2026-12-17 20:40:40]   scanned SdCardBackUp\DCIM\Collage                                              items=    1 toCopy=1
+[2026-12-17 20:40:40]   scanned SdCardBackUp\DCIM                                                      items=    4 toCopy=0
+[2026-12-17 20:40:41]   .. copied 3100 files (2,968.8 MB) elapsed 212s, last: SdCardBackUp\Download\Honto no Kimochi (My True Feelings) by Yu Takahashi - English Subtitles.mp3
+[2026-12-17 20:40:45]   .. copied 3120 files (3,084.6 MB) elapsed 216s, last: SdCardBackUp\Download\Eromanga-sensei Ending Full『TrySail - adrenaline!!!』.mp3
+[2026-12-17 20:40:50]   .. copied 3140 files (3,205.6 MB) elapsed 220s, last: SdCardBackUp\Download\[不可思議のカルテ] Fukashigi no Carte FULL VER. Lyrics.mp3
+[2026-12-17 20:40:54]   .. copied 3160 files (3,313.9 MB) elapsed 225s, last: SdCardBackUp\Download\Black Clover Opening 4「Guess Who Is Back」by Kumi Koda.mp3
+[2026-12-17 20:40:59]   .. copied 3180 files (3,420.6 MB) elapsed 230s, last: SdCardBackUp\Download\Danganronpa ending sub espanol full ( Zetsubousei Hero Chiryouyaku).mp3
+[2026-12-17 20:40:59]   scanned SdCardBackUp\Download                                                  items=   89 toCopy=89
+[2026-12-17 20:40:59]   scanned SdCardBackUp\WhatsApp\Media\WhatsApp Audio                             items=    1 toCopy=1
+[2026-12-17 20:40:59]   scanned SdCardBackUp\WhatsApp\Media                                            items=    1 toCopy=0
+[2026-12-17 20:40:59]   scanned SdCardBackUp\WhatsApp                                                  items=    1 toCopy=0
+[2026-12-17 20:40:59]   scanned SdCardBackUp                                                           items=    6 toCopy=0
+[2026-12-17 20:41:01]   .. copied 3200 files (3,454.2 MB) elapsed 232s, last: pixiv\illust_44507949_20200519_223105.jpg
+[2026-12-17 20:41:02]   .. copied 3220 files (3,465.3 MB) elapsed 233s, last: pixiv\illust_62512217_20200529_003617.jpg
+[2026-12-17 20:41:02]   scanned pixiv                                                                  items=   35 toCopy=35
+[2026-12-17 20:41:02]   scanned Uno                                                                    items=    1 toCopy=1
+[2026-12-17 20:41:04]   scanned PhotoGrid                                                              items=   15 toCopy=15
+[2026-12-17 20:41:04]   scanned blockcanary                                                            items=    0 toCopy=0
+[2026-12-17 20:41:04]   scanned Movies                                                                 items=    1 toCopy=0
+[2026-12-17 20:41:04]   scanned Camera                                                                 items=    1 toCopy=1
+[2026-12-17 20:41:04]   scanned Download\X                                                             items=    1 toCopy=0
+[2026-12-17 20:41:04]   scanned Download\Adobe Acrobat                                                 items=    0 toCopy=0
+[2026-12-17 20:41:04]   scanned Download\Telegram                                                      items=    1 toCopy=0
+[2026-12-17 20:41:04]   scanned Download                                                               items=  133 toCopy=0
+[2026-12-17 20:41:04]   .. copied 3240 files (3,489.8 MB) elapsed 235s, last: 05_JavaBatch\05_JavaBatch\02_epiU\03_JavaBatch_Training_Session3_Java21_Basics_EN.pptx
+[2026-12-17 20:41:05]   scanned 05_JavaBatch\05_JavaBatch\02_epiU                                      items=   20 toCopy=20
+[2026-12-17 20:41:05]   .. copied 3260 files (3,496.1 MB) elapsed 236s, last: 05_JavaBatch\05_JavaBatch\01_o・u{iU\JavaBatch_Training_Session19_Test_Design_JP.pptx
+[2026-12-17 20:41:06]   scanned 05_JavaBatch\05_JavaBatch\01_o・u{iU                                    items=   20 toCopy=20
+[2026-12-17 20:41:06]   scanned 05_JavaBatch\05_JavaBatch                                              items=    2 toCopy=0
+[2026-12-17 20:41:06]   scanned 05_JavaBatch                                                           items=    1 toCopy=0
+[2026-12-17 20:41:06]   scanned Audiobooks                                                             items=    0 toCopy=0
+[2026-12-17 20:41:06]   scanned Alarms                                                                 items=    0 toCopy=0
+[2026-12-17 20:41:06]   scanned Fonts                                                                  items=    1 toCopy=0
+[2026-12-17 20:41:06]   scanned Recordings\Sounds\Watch                                                items=    0 toCopy=0
+[2026-12-17 20:41:06]   scanned Recordings\Sounds                                                      items=    1 toCopy=0
+[2026-12-17 20:41:08]   .. copied 3280 files (3,575.9 MB) elapsed 239s, last: Recordings\Voice Recorder\Voice 015.m4a
+[2026-12-17 20:41:10]   scanned Recordings\Voice Recorder                                              items=    8 toCopy=6
+[2026-12-17 20:41:10]   scanned Recordings                                                             items=    3 toCopy=0
+[2026-12-17 20:41:10]   scanned tencent\Midas\Log\com.garena.game.codm                                 items=    9 toCopy=9
+[2026-12-17 20:41:10]   scanned tencent\Midas\Log                                                      items=    1 toCopy=0
+[2026-12-17 20:41:10]   scanned tencent\Midas                                                          items=    1 toCopy=0
+[2026-12-17 20:41:10]   scanned tencent\MicroMsg\browser                                               items=    0 toCopy=0
+[2026-12-17 20:41:10]   scanned tencent\MicroMsg                                                       items=    1 toCopy=0
+[2026-12-17 20:41:10]   scanned tencent                                                                items=    2 toCopy=0
+[2026-12-17 20:41:11]   scanned PowerDirector\music                                                    items=    5 toCopy=5
+[2026-12-17 20:41:11]   scanned PowerDirector                                                          items=    1 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Databases                          items=   13 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Stickers\com.marsvard.stickermakerforwhatsapp.stickercontentprovider\1646614605 items=   30 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Stickers\com.marsvard.stickermakerforwhatsapp.stickercontentprovider items=    1 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Stickers                   items=   41 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Backups\Wallpapers                 items=    0 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Backups                            items=   10 toCopy=0
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202329  items=    2 toCopy=2
+[2026-12-17 20:41:11]   .. copied 3300 files (3,629.8 MB) elapsed 242s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202327\PTT-20230703-WA0005.opus
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202327  items=    3 toCopy=3
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202328  items=    6 toCopy=6
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202204  items=    1 toCopy=1
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202348  items=    1 toCopy=1
+[2026-12-17 20:41:11]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202447  items=    1 toCopy=1
+[2026-12-17 20:41:12]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202524  items=    1 toCopy=1
+[2026-12-17 20:41:12]   .. copied 3320 files (3,630.2 MB) elapsed 243s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202048\PTT-20201125-WA0025.opus
+[2026-12-17 20:41:12]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202048  items=    9 toCopy=9
+[2026-12-17 20:41:12]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202104  items=    3 toCopy=3
+[2026-12-17 20:41:12]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202049  items=    1 toCopy=1
+[2026-12-17 20:41:12]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202211  items=    1 toCopy=1
+[2026-12-17 20:41:12]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202332  items=    1 toCopy=0
+[2026-12-17 20:41:13]   .. copied 3340 files (3,631.8 MB) elapsed 244s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202014\PTT-20200403-WA0002.opus
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202014  items=   27 toCopy=27
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202234  items=    1 toCopy=1
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202330  items=    3 toCopy=3
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202331  items=    1 toCopy=1
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202351  items=    0 toCopy=0
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202052  items=    1 toCopy=1
+[2026-12-17 20:41:13]   .. copied 3360 files (3,632.5 MB) elapsed 244s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202537\PTT-20250910-WA0001.opus
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202537  items=    1 toCopy=1
+[2026-12-17 20:41:13]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202116  items=    1 toCopy=1
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202039  items=    6 toCopy=6
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202513  items=    2 toCopy=2
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202634  items=    1 toCopy=1
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202037  items=    1 toCopy=1
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202114  items=    1 toCopy=1
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202213  items=    1 toCopy=1
+[2026-12-17 20:41:14]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202115  items=    1 toCopy=1
+[2026-12-17 20:41:14]   .. copied 3380 files (3,633.3 MB) elapsed 245s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202038\PTT-20200918-WA0102.opus
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202038  items=   19 toCopy=19
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202244  items=    1 toCopy=1
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202046  items=    1 toCopy=1
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202124  items=    1 toCopy=1
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202047  items=    2 toCopy=2
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202344  items=    1 toCopy=1
+[2026-12-17 20:41:15]   .. copied 3400 files (3,633.5 MB) elapsed 246s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202044\PTT-20201031-WA0004.opus
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202044  items=    7 toCopy=7
+[2026-12-17 20:41:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202121  items=    1 toCopy=1
+[2026-12-17 20:41:16]   .. copied 3420 files (3,634.0 MB) elapsed 247s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045\PTT-20201107-WA0037.opus
+[2026-12-17 20:41:16]   .. copied 3440 files (3,634.4 MB) elapsed 247s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045\PTT-20201107-WA0073.opus
+[2026-12-17 20:41:17]   .. copied 3460 files (3,634.7 MB) elapsed 248s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045\PTT-20201107-WA0069.opus
+[2026-12-17 20:41:18]   .. copied 3480 files (3,635.0 MB) elapsed 249s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045\PTT-20201107-WA0078.opus
+[2026-12-17 20:41:19]   .. copied 3500 files (3,635.4 MB) elapsed 249s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045\PTT-20201101-WA0027.opus
+[2026-12-17 20:41:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202045  items=  108 toCopy=108
+[2026-12-17 20:41:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202144  items=    2 toCopy=2
+[2026-12-17 20:41:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202540  items=    0 toCopy=0
+[2026-12-17 20:41:19]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202043  items=    2 toCopy=2
+[2026-12-17 20:41:19]   .. copied 3520 files (3,635.8 MB) elapsed 250s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202040\PTT-20200927-WA0089.opus
+[2026-12-17 20:41:20]   .. copied 3540 files (3,636.5 MB) elapsed 251s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202040\PTT-20200927-WA0040.opus
+[2026-12-17 20:41:21]   .. copied 3560 files (3,637.1 MB) elapsed 252s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202040\PTT-20200927-WA0050.opus
+[2026-12-17 20:41:22]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202040  items=   60 toCopy=60
+[2026-12-17 20:41:22]   .. copied 3580 files (3,637.7 MB) elapsed 253s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202041\PTT-20201004-WA0005.opus
+[2026-12-17 20:41:22]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes\202041  items=    8 toCopy=8
+[2026-12-17 20:41:22]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Voice Notes         items=   42 toCopy=0
+[2026-12-17 20:41:24]   .. copied 3600 files (3,674.9 MB) elapsed 255s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\VID-20230318-WA0002(1).mp4
+[2026-12-17 20:41:26]   .. copied 3620 files (3,728.6 MB) elapsed 257s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Private\null-20230902-WA0000.mp4
+[2026-12-17 20:41:28]   .. copied 3640 files (3,765.4 MB) elapsed 259s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Private\VID-20260629-WA0008.mp4
+[2026-12-17 20:41:29]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Private       items=   48 toCopy=47
+[2026-12-17 20:41:31]   .. copied 3660 files (3,823.1 MB) elapsed 262s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\VID-20230106-WA0000.mp4
+[2026-12-17 20:41:33]   .. copied 3680 files (3,864.9 MB) elapsed 264s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\VID-20230703-WA0026.mp4
+[2026-12-17 20:41:35]   .. copied 3700 files (3,907.1 MB) elapsed 266s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Sent\VID-20230712-WA0013.mp4
+[2026-12-17 20:41:37]   .. copied 3720 files (3,979.6 MB) elapsed 268s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Sent\VID-20230727-WA0043.mp4
+[2026-12-17 20:41:40]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\Sent          items=   35 toCopy=34
+[2026-12-17 20:41:41]   .. copied 3740 files (4,062.0 MB) elapsed 272s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\VID-20230713-WA0009(1).mp4
+[2026-12-17 20:41:43]   .. copied 3760 files (4,108.5 MB) elapsed 274s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video\VID-20230818-WA0022.mp4
+[2026-12-17 20:41:44]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video               items=  107 toCopy=105
+[2026-12-17 20:41:44]   .. copied 3780 files (4,133.3 MB) elapsed 275s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\AUD-20210923-WA0004(1).mp3
+[2026-12-17 20:41:45]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\Private       items=    1 toCopy=0
+[2026-12-17 20:41:45]   .. copied 3800 files (4,137.9 MB) elapsed 276s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\Sent\AUD-20210930-WA0004.m4a
+[2026-12-17 20:41:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\Sent          items=   27 toCopy=25
+[2026-12-17 20:41:46]   .. copied 3820 files (4,152.1 MB) elapsed 277s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio\AUD-20201010-WA0009.m4a
+[2026-12-17 20:41:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Audio               items=   25 toCopy=23
+[2026-12-17 20:41:46]   scanned Android\media\com.whatsapp\WhatsApp\Media\ AI Media                    items=    1 toCopy=0
+[2026-12-17 20:41:51]   .. copied 3840 files (4,163.1 MB) elapsed 282s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231225-WA0087.jpg
+[2026-12-17 20:41:52]   .. copied 3860 files (4,174.4 MB) elapsed 283s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231010-WA0001.jpg
+[2026-12-17 20:41:53]   .. copied 3880 files (4,182.9 MB) elapsed 284s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250527-WA0000.jpg
+[2026-12-17 20:41:54]   .. copied 3900 files (4,204.4 MB) elapsed 285s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260211-WA0003.jpg
+[2026-12-17 20:41:55]   .. copied 3920 files (4,208.0 MB) elapsed 286s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230701-WA0006.jpg
+[2026-12-17 20:41:56]   .. copied 3940 files (4,233.3 MB) elapsed 287s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211028-WA0003.jpeg
+[2026-12-17 20:41:57]   .. copied 3960 files (4,242.1 MB) elapsed 288s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230323-WA0000.jpg
+[2026-12-17 20:41:58]   .. copied 3980 files (4,250.9 MB) elapsed 289s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230715-WA0008.jpg
+[2026-12-17 20:41:59]   .. copied 4000 files (4,254.5 MB) elapsed 290s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261105-WA0000.jpg
+[2026-12-17 20:42:01]   .. copied 4020 files (4,273.4 MB) elapsed 291s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230409-WA0001.jpg
+[2026-12-17 20:42:02]   .. copied 4040 files (4,299.0 MB) elapsed 293s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0291.jpg
+[2026-12-17 20:42:03]   .. copied 4060 files (4,309.3 MB) elapsed 294s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230720-WA0017.jpg
+[2026-12-17 20:42:04]   .. copied 4080 files (4,319.1 MB) elapsed 295s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210702-WA0007.jpg
+[2026-12-17 20:42:06]   .. copied 4100 files (4,342.5 MB) elapsed 297s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250201-WA0001.jpg
+[2026-12-17 20:42:07]   .. copied 4120 files (4,361.9 MB) elapsed 298s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241001-WA0001.jpg
+[2026-12-17 20:42:08]   .. copied 4140 files (4,369.5 MB) elapsed 299s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260502-WA0059.jpg
+[2026-12-17 20:42:09]   .. copied 4160 files (4,372.9 MB) elapsed 300s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231225-WA0166.jpg
+[2026-12-17 20:42:10]   .. copied 4180 files (4,383.5 MB) elapsed 301s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241226-WA0074.jpg
+[2026-12-17 20:42:11]   .. copied 4200 files (4,405.4 MB) elapsed 302s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261128-WA0014.jpg
+[2026-12-17 20:42:13]   .. copied 4220 files (4,412.7 MB) elapsed 304s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250329-WA0014.jpg
+[2026-12-17 20:42:14]   .. copied 4240 files (4,415.7 MB) elapsed 305s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230608-WA0008.jpg
+[2026-12-17 20:42:14]   .. copied 4260 files (4,420.3 MB) elapsed 305s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220601-WA0000.jpg
+[2026-12-17 20:42:15]   .. copied 4280 files (4,426.2 MB) elapsed 306s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220707-WA0004.jpg
+[2026-12-17 20:42:16]   .. copied 4300 files (4,429.6 MB) elapsed 307s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240911-WA0001.jpg
+[2026-12-17 20:42:17]   .. copied 4320 files (4,433.8 MB) elapsed 308s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250606-WA0004.jpg
+[2026-12-17 20:42:18]   .. copied 4340 files (4,436.8 MB) elapsed 309s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250716-WA0001.jpg
+[2026-12-17 20:42:19]   .. copied 4360 files (4,440.4 MB) elapsed 309s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240317-WA0005.jpg
+[2026-12-17 20:42:19]   .. copied 4380 files (4,445.6 MB) elapsed 310s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220707-WA0002.jpg
+[2026-12-17 20:42:20]   .. copied 4400 files (4,450.2 MB) elapsed 311s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230630-WA0043.jpg
+[2026-12-17 20:42:21]   .. copied 4420 files (4,454.2 MB) elapsed 312s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250401-WA0008.jpg
+[2026-12-17 20:42:22]   .. copied 4440 files (4,460.6 MB) elapsed 313s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260209-WA0001.jpg
+[2026-12-17 20:42:23]   .. copied 4460 files (4,463.6 MB) elapsed 314s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20221125-WA0002.jpg
+[2026-12-17 20:42:24]   .. copied 4480 files (4,468.3 MB) elapsed 314s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20251102-WA0019.jpg
+[2026-12-17 20:42:24]   .. copied 4500 files (4,472.7 MB) elapsed 315s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220608-WA0090.jpg
+[2026-12-17 20:42:25]   .. copied 4520 files (4,476.3 MB) elapsed 316s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240627-WA0006.jpg
+[2026-12-17 20:42:26]   .. copied 4540 files (4,479.4 MB) elapsed 317s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260704-WA0015.jpg
+[2026-12-17 20:42:27]   .. copied 4560 files (4,483.4 MB) elapsed 318s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20241111-WA0001.jpg
+[2026-12-17 20:42:28]   .. copied 4580 files (4,488.4 MB) elapsed 319s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220505-WA0002.jpg
+[2026-12-17 20:42:29]   .. copied 4600 files (4,493.8 MB) elapsed 320s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20221221-WA0007.jpg
+[2026-12-17 20:42:30]   .. copied 4620 files (4,499.0 MB) elapsed 321s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220422-WA0000.jpg
+[2026-12-17 20:42:31]   .. copied 4640 files (4,506.7 MB) elapsed 322s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220505-WA0003.jpg
+[2026-12-17 20:42:32]   .. copied 4660 files (4,512.1 MB) elapsed 323s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20241110-WA0004.jpg
+[2026-12-17 20:42:33]   .. copied 4680 files (4,515.8 MB) elapsed 324s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240729-WA0014.jpg
+[2026-12-17 20:42:34]   .. copied 4700 files (4,520.2 MB) elapsed 325s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220608-WA0092.jpg
+[2026-12-17 20:42:35]   .. copied 4720 files (4,522.8 MB) elapsed 325s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220819-WA0012.jpg
+[2026-12-17 20:42:35]   .. copied 4740 files (4,528.3 MB) elapsed 326s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220608-WA0068.jpg
+[2026-12-17 20:42:36]   .. copied 4760 files (4,535.1 MB) elapsed 327s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20221115-WA0011.jpg
+[2026-12-17 20:42:37]   .. copied 4780 files (4,540.4 MB) elapsed 328s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220608-WA0022.jpg
+[2026-12-17 20:42:38]   .. copied 4800 files (4,544.5 MB) elapsed 329s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230715-WA0024.jpg
+[2026-12-17 20:42:39]   .. copied 4820 files (4,550.5 MB) elapsed 330s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20241111-WA0000.jpg
+[2026-12-17 20:42:40]   .. copied 4840 files (4,555.2 MB) elapsed 331s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220608-WA0024.jpg
+[2026-12-17 20:42:41]   .. copied 4860 files (4,559.2 MB) elapsed 332s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230727-WA0038.jpg
+[2026-12-17 20:42:42]   .. copied 4880 files (4,563.6 MB) elapsed 333s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220917-WA0014.jpg
+[2026-12-17 20:42:43]   .. copied 4900 files (4,569.5 MB) elapsed 333s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220505-WA0005.jpg
+[2026-12-17 20:42:43]   .. copied 4920 files (4,575.1 MB) elapsed 334s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220707-WA0019.jpg
+[2026-12-17 20:42:44]   .. copied 4940 files (4,578.0 MB) elapsed 335s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250718-WA0001.jpg
+[2026-12-17 20:42:45]   .. copied 4960 files (4,581.9 MB) elapsed 336s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260307-WA0001.jpg
+[2026-12-17 20:42:46]   .. copied 4980 files (4,587.0 MB) elapsed 337s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230123-WA0018.jpg
+[2026-12-17 20:42:47]   .. copied 5000 files (4,590.4 MB) elapsed 338s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230817-WA0004.jpg
+[2026-12-17 20:42:48]   .. copied 5020 files (4,594.4 MB) elapsed 339s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20210307-WA0012.jpg
+[2026-12-17 20:42:49]   .. copied 5040 files (4,598.6 MB) elapsed 340s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20200330-WA0029.jpg
+[2026-12-17 20:42:50]   .. copied 5060 files (4,603.4 MB) elapsed 341s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250913-WA0255.jpg
+[2026-12-17 20:42:51]   .. copied 5080 files (4,608.1 MB) elapsed 342s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230706-WA0023.jpg
+[2026-12-17 20:42:52]   .. copied 5100 files (4,610.8 MB) elapsed 342s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260801-WA0035.jpg
+[2026-12-17 20:42:52]   .. copied 5120 files (4,614.0 MB) elapsed 343s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220608-WA0084.jpg
+[2026-12-17 20:42:53]   .. copied 5140 files (4,620.8 MB) elapsed 344s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260702-WA0003.jpg
+[2026-12-17 20:42:54]   .. copied 5160 files (4,624.0 MB) elapsed 345s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20261017-WA0001.jpg
+[2026-12-17 20:42:55]   .. copied 5180 files (4,628.5 MB) elapsed 346s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250606-WA0008.jpg
+[2026-12-17 20:42:56]   .. copied 5200 files (4,633.2 MB) elapsed 347s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260916-WA0011.jpg
+[2026-12-17 20:42:56]   .. copied 5220 files (4,639.1 MB) elapsed 347s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260508-WA0045.jpg
+[2026-12-17 20:42:57]   .. copied 5240 files (4,643.2 MB) elapsed 348s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20261030-WA0006.jpg
+[2026-12-17 20:42:58]   .. copied 5260 files (4,648.4 MB) elapsed 349s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260313-WA0004.jpg
+[2026-12-17 20:42:59]   .. copied 5280 files (4,654.0 MB) elapsed 350s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240525-WA0024.jpg
+[2026-12-17 20:43:00]   .. copied 5300 files (4,658.9 MB) elapsed 351s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20211002-WA0018.jpg
+[2026-12-17 20:43:02]   .. copied 5320 files (4,663.1 MB) elapsed 353s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230611-WA0005.jpg
+[2026-12-17 20:43:03]   .. copied 5340 files (4,668.1 MB) elapsed 354s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20210630-WA0001.jpg
+[2026-12-17 20:43:04]   .. copied 5360 files (4,672.1 MB) elapsed 355s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220209-WA0001.jpg
+[2026-12-17 20:43:05]   .. copied 5380 files (4,677.5 MB) elapsed 356s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240310-WA0003.jpg
+[2026-12-17 20:43:06]   .. copied 5400 files (4,680.6 MB) elapsed 356s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220611-WA0003.jpg
+[2026-12-17 20:43:06]   .. copied 5420 files (4,685.6 MB) elapsed 357s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250719-WA0025.jpg
+[2026-12-17 20:43:07]   .. copied 5440 files (4,690.0 MB) elapsed 358s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20231130-WA0006.jpg
+[2026-12-17 20:43:08]   .. copied 5460 files (4,694.0 MB) elapsed 359s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250326-WA0010.jpg
+[2026-12-17 20:43:09]   .. copied 5480 files (4,700.2 MB) elapsed 360s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260702-WA0023.jpg
+[2026-12-17 20:43:10]   .. copied 5500 files (4,703.8 MB) elapsed 361s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20220505-WA0027.jpg
+[2026-12-17 20:43:11]   .. copied 5520 files (4,707.3 MB) elapsed 361s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20260828-WA0000.jpg
+[2026-12-17 20:43:11]   .. copied 5540 files (4,710.8 MB) elapsed 362s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250913-WA0254.jpg
+[2026-12-17 20:43:12]   .. copied 5560 files (4,715.2 MB) elapsed 363s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20240525-WA0057.jpg
+[2026-12-17 20:43:13]   .. copied 5580 files (4,720.3 MB) elapsed 364s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230401-WA0011.jpg
+[2026-12-17 20:43:14]   .. copied 5600 files (4,725.2 MB) elapsed 365s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20230529-WA0009.jpg
+[2026-12-17 20:43:15]   .. copied 5620 files (4,728.0 MB) elapsed 366s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent\IMG-20250428-WA0005.jpg
+[2026-12-17 20:43:15]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Sent         items= 1428 toCopy=1427
+[2026-12-17 20:43:16]   .. copied 5640 files (4,733.4 MB) elapsed 366s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210106-WA0004.jpg
+[2026-12-17 20:43:17]   .. copied 5660 files (4,741.5 MB) elapsed 367s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231224-WA0071.jpg
+[2026-12-17 20:43:17]   .. copied 5680 files (4,751.2 MB) elapsed 368s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251018-WA0005.jpg
+[2026-12-17 20:43:19]   .. copied 5700 files (4,761.9 MB) elapsed 369s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220819-WA0010.jpg
+[2026-12-17 20:43:20]   .. copied 5720 files (4,776.0 MB) elapsed 371s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250430-WA0016.jpg
+[2026-12-17 20:43:21]   .. copied 5740 files (4,786.0 MB) elapsed 372s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231223-WA0087.jpg
+[2026-12-17 20:43:22]   .. copied 5760 files (4,808.5 MB) elapsed 373s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0012.jpg
+[2026-12-17 20:43:23]   .. copied 5780 files (4,819.6 MB) elapsed 374s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261030-WA0005.jpg
+[2026-12-17 20:43:24]   .. copied 5800 files (4,826.9 MB) elapsed 375s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261022-WA0015.jpg
+[2026-12-17 20:43:25]   .. copied 5820 files (4,834.1 MB) elapsed 376s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250930-WA0004.jpg
+[2026-12-17 20:43:26]   .. copied 5840 files (4,845.5 MB) elapsed 377s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260822-WA0091.jpg
+[2026-12-17 20:43:27]   .. copied 5860 files (4,853.8 MB) elapsed 378s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230711-WA0020.jpg
+[2026-12-17 20:43:28]   .. copied 5880 files (4,872.5 MB) elapsed 379s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240507-WA0002.jpg
+[2026-12-17 20:43:29]   .. copied 5900 files (4,882.6 MB) elapsed 380s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0299.jpg
+[2026-12-17 20:43:30]   .. copied 5920 files (4,887.1 MB) elapsed 381s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20191218-WA0000.jpg
+[2026-12-17 20:43:31]   .. copied 5940 files (4,893.7 MB) elapsed 382s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261102-WA0004.jpg
+[2026-12-17 20:43:32]   .. copied 5960 files (4,901.2 MB) elapsed 383s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230829-WA0029.jpg
+[2026-12-17 20:43:33]   .. copied 5980 files (4,909.6 MB) elapsed 383s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260321-WA0192.jpg
+[2026-12-17 20:43:33]   .. copied 6000 files (4,920.2 MB) elapsed 384s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230729-WA0005.jpg
+[2026-12-17 20:43:34]   .. copied 6020 files (4,928.6 MB) elapsed 385s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230414-WA0006.jpg
+[2026-12-17 20:43:35]   .. copied 6040 files (4,938.3 MB) elapsed 386s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261016-WA0002.jpg
+[2026-12-17 20:43:37]   .. copied 6060 files (4,970.6 MB) elapsed 388s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261111-WA0007.jpg
+[2026-12-17 20:43:38]   .. copied 6080 files (4,976.7 MB) elapsed 389s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241219-WA0000.jpg
+[2026-12-17 20:43:40]   .. copied 6100 files (5,010.3 MB) elapsed 391s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20200624-WA0001.jpg
+[2026-12-17 20:43:41]   .. copied 6120 files (5,016.8 MB) elapsed 392s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231109-WA0014.jpg
+[2026-12-17 20:43:42]   .. copied 6140 files (5,022.3 MB) elapsed 393s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230725-WA0085.jpg
+[2026-12-17 20:43:43]   .. copied 6160 files (5,030.7 MB) elapsed 394s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230213-WA0003.jpg
+[2026-12-17 20:43:44]   .. copied 6180 files (5,037.0 MB) elapsed 394s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231227-WA0001.jpg
+[2026-12-17 20:43:45]   .. copied 6200 files (5,046.3 MB) elapsed 395s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230417-WA0000.jpg
+[2026-12-17 20:43:46]   .. copied 6220 files (5,058.2 MB) elapsed 397s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260811-WA0004.jpg
+[2026-12-17 20:43:47]   .. copied 6240 files (5,062.4 MB) elapsed 397s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250917-WA0000.jpg
+[2026-12-17 20:43:47]   .. copied 6260 files (5,066.6 MB) elapsed 398s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250320-WA0001.jpg
+[2026-12-17 20:43:49]   .. copied 6280 files (5,077.3 MB) elapsed 399s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261127-WA0022.jpg
+[2026-12-17 20:43:50]   .. copied 6300 files (5,083.2 MB) elapsed 400s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240719-WA0000.jpg
+[2026-12-17 20:43:51]   .. copied 6320 files (5,100.9 MB) elapsed 402s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250603-WA0005.jpg
+[2026-12-17 20:43:52]   .. copied 6340 files (5,108.3 MB) elapsed 403s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261114-WA0098.jpg
+[2026-12-17 20:43:53]   .. copied 6360 files (5,127.1 MB) elapsed 404s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260311-WA0001.jpg
+[2026-12-17 20:43:55]   .. copied 6380 files (5,146.4 MB) elapsed 405s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250827-WA0000.jpg
+[2026-12-17 20:43:55]   .. copied 6400 files (5,152.2 MB) elapsed 406s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220617-WA0001.jpeg
+[2026-12-17 20:43:57]   .. copied 6420 files (5,163.2 MB) elapsed 407s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211011-WA0028.jpg
+[2026-12-17 20:43:58]   .. copied 6440 files (5,187.2 MB) elapsed 409s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210830-WA0008.jpg
+[2026-12-17 20:43:59]   .. copied 6460 files (5,195.8 MB) elapsed 410s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251011-WA0237.jpg
+[2026-12-17 20:44:00]   .. copied 6480 files (5,206.4 MB) elapsed 411s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230505-WA0004.jpg
+[2026-12-17 20:44:02]   .. copied 6500 files (5,237.8 MB) elapsed 413s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230829-WA0026.jpg
+[2026-12-17 20:44:03]   .. copied 6520 files (5,259.2 MB) elapsed 414s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220225-WA0023.jpg
+[2026-12-17 20:44:04]   .. copied 6540 files (5,266.5 MB) elapsed 415s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230430-WA0006.jpg
+[2026-12-17 20:44:05]   .. copied 6560 files (5,275.1 MB) elapsed 416s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260305-WA0008.jpg
+[2026-12-17 20:44:06]   .. copied 6580 files (5,293.2 MB) elapsed 417s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231225-WA0055.jpg
+[2026-12-17 20:44:08]   .. copied 6600 files (5,315.3 MB) elapsed 419s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221030-WA0010.jpg
+[2026-12-17 20:44:10]   .. copied 6620 files (5,348.5 MB) elapsed 421s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230224-WA0003.jpg
+[2026-12-17 20:44:11]   .. copied 6640 files (5,354.9 MB) elapsed 422s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230808-WA0010.jpg
+[2026-12-17 20:44:12]   .. copied 6660 files (5,367.3 MB) elapsed 423s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220531-WA0011.jpeg
+[2026-12-17 20:44:13]   .. copied 6680 files (5,385.9 MB) elapsed 424s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0021.jpg
+[2026-12-17 20:44:15]   .. copied 6700 files (5,408.5 MB) elapsed 426s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231004-WA0003.jpg
+[2026-12-17 20:44:16]   .. copied 6720 files (5,413.8 MB) elapsed 427s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250406-WA0000.jpg
+[2026-12-17 20:44:17]   .. copied 6740 files (5,429.0 MB) elapsed 428s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240629-WA0001.jpg
+[2026-12-17 20:44:18]   .. copied 6760 files (5,435.1 MB) elapsed 429s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251228-WA0015.jpg
+[2026-12-17 20:44:19]   .. copied 6780 files (5,457.1 MB) elapsed 430s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231225-WA0061.jpg
+[2026-12-17 20:44:21]   .. copied 6800 files (5,476.1 MB) elapsed 432s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260801-WA0020.jpg
+[2026-12-17 20:44:22]   .. copied 6820 files (5,484.7 MB) elapsed 433s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231220-WA0014.jpg
+[2026-12-17 20:44:23]   .. copied 6840 files (5,506.9 MB) elapsed 434s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230725-WA0082.jpg
+[2026-12-17 20:44:24]   .. copied 6860 files (5,513.4 MB) elapsed 435s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240509-WA0002.jpg
+[2026-12-17 20:44:25]   .. copied 6880 files (5,524.0 MB) elapsed 436s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240409-WA0010.jpg
+[2026-12-17 20:44:26]   .. copied 6900 files (5,532.1 MB) elapsed 437s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230716-WA0040.jpg
+[2026-12-17 20:44:28]   .. copied 6920 files (5,554.7 MB) elapsed 438s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231223-WA0170.jpg
+[2026-12-17 20:44:29]   .. copied 6940 files (5,565.2 MB) elapsed 439s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240325-WA0001.jpg
+[2026-12-17 20:44:30]   .. copied 6960 files (5,575.7 MB) elapsed 440s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240228-WA0003.jpg
+[2026-12-17 20:44:31]   .. copied 6980 files (5,587.1 MB) elapsed 442s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260429-WA0000.jpg
+[2026-12-17 20:44:32]   .. copied 7000 files (5,595.4 MB) elapsed 443s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0027.jpg
+[2026-12-17 20:44:33]   .. copied 7020 files (5,616.6 MB) elapsed 444s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221108-WA0012.jpg
+[2026-12-17 20:44:34]   .. copied 7040 files (5,627.9 MB) elapsed 445s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251102-WA0009.jpeg
+[2026-12-17 20:44:35]   .. copied 7060 files (5,638.1 MB) elapsed 446s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260608-WA0000.jpg
+[2026-12-17 20:44:36]   .. copied 7080 files (5,644.1 MB) elapsed 447s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220815-WA0000.jpg
+[2026-12-17 20:44:37]   .. copied 7100 files (5,649.7 MB) elapsed 448s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260702-WA0022.jpeg
+[2026-12-17 20:44:38]   .. copied 7120 files (5,657.2 MB) elapsed 449s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251108-WA0009.jpg
+[2026-12-17 20:44:39]   .. copied 7140 files (5,678.0 MB) elapsed 450s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240729-WA0000.jpg
+[2026-12-17 20:44:40]   .. copied 7160 files (5,688.0 MB) elapsed 451s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230725-WA0048.jpg
+[2026-12-17 20:44:42]   .. copied 7180 files (5,710.5 MB) elapsed 453s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260321-WA0080.jpg
+[2026-12-17 20:44:43]   .. copied 7200 files (5,731.1 MB) elapsed 454s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250615-WA0004.jpg
+[2026-12-17 20:44:44]   .. copied 7220 files (5,739.5 MB) elapsed 455s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250624-WA0000.jpg
+[2026-12-17 20:44:45]   .. copied 7240 files (5,746.5 MB) elapsed 456s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231024-WA0001.jpg
+[2026-12-17 20:44:46]   .. copied 7260 files (5,753.8 MB) elapsed 457s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211209-WA0000.jpg
+[2026-12-17 20:44:47]   .. copied 7280 files (5,760.0 MB) elapsed 458s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220416-WA0003.jpg
+[2026-12-17 20:44:48]   .. copied 7300 files (5,770.7 MB) elapsed 459s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231225-WA0195.jpg
+[2026-12-17 20:44:49]   .. copied 7320 files (5,774.3 MB) elapsed 460s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230728-WA0004.jpg
+[2026-12-17 20:44:50]   .. copied 7340 files (5,783.3 MB) elapsed 461s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261114-WA0225.jpg
+[2026-12-17 20:44:51]   .. copied 7360 files (5,797.4 MB) elapsed 462s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230716-WA0041.jpg
+[2026-12-17 20:44:52]   .. copied 7380 files (5,807.3 MB) elapsed 463s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230403-WA0017.jpg
+[2026-12-17 20:44:53]   .. copied 7400 files (5,814.6 MB) elapsed 464s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260622-WA0013.jpg
+[2026-12-17 20:44:54]   .. copied 7420 files (5,835.0 MB) elapsed 465s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260113-WA0021.jpg
+[2026-12-17 20:44:55]   .. copied 7440 files (5,841.1 MB) elapsed 466s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220225-WA0009.jpg
+[2026-12-17 20:44:57]   .. copied 7460 files (5,864.1 MB) elapsed 468s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0184.jpg
+[2026-12-17 20:44:58]   .. copied 7480 files (5,894.7 MB) elapsed 469s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240506-WA0000.jpg
+[2026-12-17 20:44:59]   .. copied 7500 files (5,901.9 MB) elapsed 470s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221026-WA0005.jpg
+[2026-12-17 20:45:00]   .. copied 7520 files (5,913.5 MB) elapsed 471s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260322-WA0004.jpg
+[2026-12-17 20:45:02]   .. copied 7540 files (5,934.4 MB) elapsed 473s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230930-WA0000.jpg
+[2026-12-17 20:45:03]   .. copied 7560 files (5,946.9 MB) elapsed 474s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220603-WA0002.jpeg
+[2026-12-17 20:45:04]   .. copied 7580 files (5,959.4 MB) elapsed 475s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260703-WA0019.jpg
+[2026-12-17 20:45:05]   .. copied 7600 files (5,981.6 MB) elapsed 476s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20201218-WA0006.jpeg
+[2026-12-17 20:45:06]   .. copied 7620 files (5,985.8 MB) elapsed 477s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230614-WA0012.jpeg
+[2026-12-17 20:45:07]   .. copied 7640 files (5,994.2 MB) elapsed 478s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251011-WA0071.jpg
+[2026-12-17 20:45:08]   .. copied 7660 files (6,003.5 MB) elapsed 479s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250330-WA0009.jpg
+[2026-12-17 20:45:09]   .. copied 7680 files (6,012.8 MB) elapsed 480s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220127-WA0003.jpeg
+[2026-12-17 20:45:11]   .. copied 7700 files (6,041.4 MB) elapsed 482s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0152.jpg
+[2026-12-17 20:45:12]   .. copied 7720 files (6,049.8 MB) elapsed 482s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230701-WA0001.jpg
+[2026-12-17 20:45:13]   .. copied 7740 files (6,060.4 MB) elapsed 484s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220419-WA0005.jpeg
+[2026-12-17 20:45:14]   .. copied 7760 files (6,073.1 MB) elapsed 485s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220604-WA0002.jpg
+[2026-12-17 20:45:15]   .. copied 7780 files (6,094.0 MB) elapsed 486s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250702-WA0004.jpg
+[2026-12-17 20:45:16]   .. copied 7800 files (6,098.6 MB) elapsed 487s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230706-WA0002.jpg
+[2026-12-17 20:45:17]   .. copied 7820 files (6,110.8 MB) elapsed 488s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220122-WA0000.jpg
+[2026-12-17 20:45:18]   .. copied 7840 files (6,129.4 MB) elapsed 489s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230123-WA0012.jpg
+[2026-12-17 20:45:19]   .. copied 7860 files (6,142.0 MB) elapsed 490s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241226-WA0042.jpg
+[2026-12-17 20:45:20]   .. copied 7880 files (6,151.5 MB) elapsed 491s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261204-WA0013.jpg
+[2026-12-17 20:45:21]   .. copied 7900 files (6,157.8 MB) elapsed 492s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230725-WA0087.jpg
+[2026-12-17 20:45:23]   .. copied 7920 files (6,170.8 MB) elapsed 494s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250329-WA0011.jpg
+[2026-12-17 20:45:24]   .. copied 7940 files (6,191.5 MB) elapsed 495s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250220-WA0002.jpg
+[2026-12-17 20:45:25]   .. copied 7960 files (6,199.3 MB) elapsed 496s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0022.jpg
+[2026-12-17 20:45:26]   .. copied 7980 files (6,205.7 MB) elapsed 497s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250331-WA0007.jpg
+[2026-12-17 20:45:28]   .. copied 8000 files (6,251.4 MB) elapsed 499s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230520-WA0002.jpg
+[2026-12-17 20:45:29]   .. copied 8020 files (6,277.9 MB) elapsed 500s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241227-WA0074.jpeg
+[2026-12-17 20:45:30]   .. copied 8040 files (6,284.1 MB) elapsed 501s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260323-WA0032.jpg
+[2026-12-17 20:45:31]   .. copied 8060 files (6,295.3 MB) elapsed 502s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210106-WA0005.jpg
+[2026-12-17 20:45:32]   .. copied 8080 files (6,304.3 MB) elapsed 503s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220329-WA0002.jpg
+[2026-12-17 20:45:33]   .. copied 8100 files (6,312.8 MB) elapsed 504s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230209-WA0008.jpg
+[2026-12-17 20:45:35]   .. copied 8120 files (6,334.7 MB) elapsed 506s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221116-WA0005.jpg
+[2026-12-17 20:45:36]   .. copied 8140 files (6,354.2 MB) elapsed 507s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240421-WA0063.jpg
+[2026-12-17 20:45:37]   .. copied 8160 files (6,369.1 MB) elapsed 508s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230517-WA0013.jpg
+[2026-12-17 20:45:38]   .. copied 8180 files (6,375.3 MB) elapsed 509s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230725-WA0037.jpg
+[2026-12-17 20:45:39]   .. copied 8200 files (6,381.5 MB) elapsed 510s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250928-WA0001.jpg
+[2026-12-17 20:45:40]   .. copied 8220 files (6,395.6 MB) elapsed 511s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260503-WA0056.jpg
+[2026-12-17 20:45:41]   .. copied 8240 files (6,403.2 MB) elapsed 512s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210308-WA0000.jpg
+[2026-12-17 20:45:42]   .. copied 8260 files (6,411.0 MB) elapsed 513s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230411-WA0004.jpg
+[2026-12-17 20:45:43]   .. copied 8280 files (6,422.1 MB) elapsed 514s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250430-WA0022.jpg
+[2026-12-17 20:45:45]   .. copied 8300 files (6,442.2 MB) elapsed 516s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260801-WA0016.jpg
+[2026-12-17 20:45:46]   .. copied 8320 files (6,462.1 MB) elapsed 517s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260925-WA0004.jpg
+[2026-12-17 20:45:47]   .. copied 8340 files (6,471.4 MB) elapsed 518s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240106-WA0005.jpg
+[2026-12-17 20:45:48]   .. copied 8360 files (6,481.7 MB) elapsed 519s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230518-WA0005.jpg
+[2026-12-17 20:45:49]   .. copied 8380 files (6,491.9 MB) elapsed 520s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230612-WA0001.jpg
+[2026-12-17 20:45:50]   .. copied 8400 files (6,500.7 MB) elapsed 521s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260729-WA0000.jpg
+[2026-12-17 20:45:51]   .. copied 8420 files (6,516.0 MB) elapsed 522s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231224-WA0078.jpg
+[2026-12-17 20:45:53]   .. copied 8440 files (6,545.4 MB) elapsed 524s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0004.jpg
+[2026-12-17 20:45:54]   .. copied 8460 files (6,556.1 MB) elapsed 525s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221124-WA0004.jpg
+[2026-12-17 20:45:55]   .. copied 8480 files (6,566.4 MB) elapsed 526s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260731-WA0011.jpg
+[2026-12-17 20:45:56]   .. copied 8500 files (6,574.2 MB) elapsed 527s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230906-WA0001.jpg
+[2026-12-17 20:45:58]   .. copied 8520 files (6,600.0 MB) elapsed 529s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260129-WA0050.jpg
+[2026-12-17 20:45:59]   .. copied 8540 files (6,610.0 MB) elapsed 530s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211030-WA0000.jpg
+[2026-12-17 20:46:00]   .. copied 8560 files (6,619.2 MB) elapsed 531s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240106-WA0098.jpg
+[2026-12-17 20:46:01]   .. copied 8580 files (6,628.9 MB) elapsed 532s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230529-WA0013.jpg
+[2026-12-17 20:46:02]   .. copied 8600 files (6,648.9 MB) elapsed 533s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221101-WA0003.jpg
+[2026-12-17 20:46:04]   .. copied 8620 files (6,670.4 MB) elapsed 534s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0277.jpg
+[2026-12-17 20:46:05]   .. copied 8640 files (6,689.5 MB) elapsed 536s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0016.jpg
+[2026-12-17 20:46:06]   .. copied 8660 files (6,696.7 MB) elapsed 537s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0007.jpg
+[2026-12-17 20:46:07]   .. copied 8680 files (6,703.9 MB) elapsed 537s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240831-WA0000.jpg
+[2026-12-17 20:46:08]   .. copied 8700 files (6,712.8 MB) elapsed 538s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260502-WA0028.jpg
+[2026-12-17 20:46:09]   .. copied 8720 files (6,722.7 MB) elapsed 539s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230508-WA0003.jpeg
+[2026-12-17 20:46:10]   .. copied 8740 files (6,728.3 MB) elapsed 540s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221209-WA0002.jpg
+[2026-12-17 20:46:11]   .. copied 8760 files (6,739.7 MB) elapsed 542s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230124-WA0001.jpeg
+[2026-12-17 20:46:12]   .. copied 8780 files (6,752.8 MB) elapsed 543s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230214-WA0000.jpg
+[2026-12-17 20:46:13]   .. copied 8800 files (6,759.2 MB) elapsed 544s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251208-WA0001.jpg
+[2026-12-17 20:46:14]   .. copied 8820 files (6,772.5 MB) elapsed 545s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231223-WA0005.jpg
+[2026-12-17 20:46:15]   .. copied 8840 files (6,783.3 MB) elapsed 546s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230712-WA0053.jpg
+[2026-12-17 20:46:16]   .. copied 8860 files (6,803.6 MB) elapsed 547s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211025-WA0000.jpg
+[2026-12-17 20:46:18]   .. copied 8880 files (6,823.1 MB) elapsed 549s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230425-WA0000.jpg
+[2026-12-17 20:46:19]   .. copied 8900 files (6,832.8 MB) elapsed 550s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220529-WA0001.jpg
+[2026-12-17 20:46:20]   .. copied 8920 files (6,837.9 MB) elapsed 551s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230801-WA0000.jpg
+[2026-12-17 20:46:21]   .. copied 8940 files (6,844.8 MB) elapsed 552s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260616-WA0011.jpg
+[2026-12-17 20:46:22]   .. copied 8960 files (6,852.6 MB) elapsed 553s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0015.jpg
+[2026-12-17 20:46:23]   .. copied 8980 files (6,860.8 MB) elapsed 554s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231002-WA0001.jpg
+[2026-12-17 20:46:24]   .. copied 9000 files (6,872.2 MB) elapsed 555s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261104-WA0000.jpg
+[2026-12-17 20:46:25]   .. copied 9020 files (6,892.5 MB) elapsed 556s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220317-WA0000.jpg
+[2026-12-17 20:46:26]   .. copied 9040 files (6,912.3 MB) elapsed 557s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240826-WA0000.jpg
+[2026-12-17 20:46:28]   .. copied 9060 files (6,935.4 MB) elapsed 559s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221025-WA0021.jpeg
+[2026-12-17 20:46:29]   .. copied 9080 files (6,943.6 MB) elapsed 560s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240705-WA0005.jpg
+[2026-12-17 20:46:30]   .. copied 9100 files (6,951.7 MB) elapsed 561s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250521-WA0001.jpg
+[2026-12-17 20:46:31]   .. copied 9120 files (6,973.1 MB) elapsed 562s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261114-WA0004.jpg
+[2026-12-17 20:46:33]   .. copied 9140 files (7,003.7 MB) elapsed 564s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260502-WA0082.jpg
+[2026-12-17 20:46:34]   .. copied 9160 files (7,011.1 MB) elapsed 565s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260321-WA0104.jpg
+[2026-12-17 20:46:35]   .. copied 9180 files (7,020.0 MB) elapsed 566s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260905-WA0002.jpg
+[2026-12-17 20:46:37]   .. copied 9200 files (7,041.3 MB) elapsed 568s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261022-WA0019.jpg
+[2026-12-17 20:46:38]   .. copied 9220 files (7,051.1 MB) elapsed 569s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260308-WA0021.jpg
+[2026-12-17 20:46:39]   .. copied 9240 files (7,061.6 MB) elapsed 570s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231223-WA0083.jpg
+[2026-12-17 20:46:40]   .. copied 9260 files (7,069.9 MB) elapsed 571s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0046.jpg
+[2026-12-17 20:46:41]   .. copied 9280 files (7,098.9 MB) elapsed 572s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211121-WA0006.jpg
+[2026-12-17 20:46:43]   .. copied 9300 files (7,118.1 MB) elapsed 574s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260508-WA0035.jpg
+[2026-12-17 20:46:44]   .. copied 9320 files (7,140.2 MB) elapsed 575s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230303-WA0001.jpg
+[2026-12-17 20:46:45]   .. copied 9340 files (7,151.3 MB) elapsed 576s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260911-WA0001.jpg
+[2026-12-17 20:46:46]   .. copied 9360 files (7,160.9 MB) elapsed 577s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230626-WA0010.jpg
+[2026-12-17 20:46:47]   .. copied 9380 files (7,168.5 MB) elapsed 578s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230523-WA0001.jpg
+[2026-12-17 20:46:48]   .. copied 9400 files (7,174.4 MB) elapsed 579s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230616-WA0011.jpg
+[2026-12-17 20:46:49]   .. copied 9420 files (7,194.8 MB) elapsed 580s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0040.jpg
+[2026-12-17 20:46:50]   .. copied 9440 files (7,204.5 MB) elapsed 581s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230611-WA0014.jpg
+[2026-12-17 20:46:51]   .. copied 9460 files (7,215.1 MB) elapsed 582s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220514-WA0000.jpg
+[2026-12-17 20:46:52]   .. copied 9480 files (7,220.4 MB) elapsed 583s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211123-WA0013.jpg
+[2026-12-17 20:46:53]   .. copied 9500 files (7,234.4 MB) elapsed 584s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260814-WA0001.jpg
+[2026-12-17 20:46:54]   .. copied 9520 files (7,241.2 MB) elapsed 585s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241206-WA0001.jpg
+[2026-12-17 20:46:55]   .. copied 9540 files (7,250.8 MB) elapsed 586s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230514-WA0000.jpg
+[2026-12-17 20:46:56]   .. copied 9560 files (7,261.8 MB) elapsed 587s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211011-WA0024.jpg
+[2026-12-17 20:46:57]   .. copied 9580 files (7,277.7 MB) elapsed 588s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230605-WA0009.jpg
+[2026-12-17 20:46:59]   .. copied 9600 files (7,312.3 MB) elapsed 590s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221109-WA0010.jpeg
+[2026-12-17 20:47:00]   .. copied 9620 files (7,320.4 MB) elapsed 591s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231104-WA0008.jpg
+[2026-12-17 20:47:02]   .. copied 9640 files (7,351.1 MB) elapsed 593s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261002-WA0007.jpg
+[2026-12-17 20:47:03]   .. copied 9660 files (7,363.3 MB) elapsed 594s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240106-WA0000.jpg
+[2026-12-17 20:47:04]   .. copied 9680 files (7,372.2 MB) elapsed 595s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20200926-WA0001.jpg
+[2026-12-17 20:47:05]   .. copied 9700 files (7,379.6 MB) elapsed 596s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250718-WA0021.jpg
+[2026-12-17 20:47:06]   .. copied 9720 files (7,400.6 MB) elapsed 597s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260516-WA0004.jpg
+[2026-12-17 20:47:08]   .. copied 9740 files (7,419.1 MB) elapsed 599s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250401-WA0082.jpg
+[2026-12-17 20:47:08]   .. copied 9760 files (7,424.6 MB) elapsed 599s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260319-WA0030.jpg
+[2026-12-17 20:47:09]   .. copied 9780 files (7,434.0 MB) elapsed 600s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230927-WA0002.jpg
+[2026-12-17 20:47:11]   .. copied 9800 files (7,444.4 MB) elapsed 601s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240313-WA0000.jpg
+[2026-12-17 20:47:12]   .. copied 9820 files (7,449.5 MB) elapsed 603s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0045.jpg
+[2026-12-17 20:47:13]   .. copied 9840 files (7,452.3 MB) elapsed 603s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260503-WA0041.jpg
+[2026-12-17 20:47:13]   .. copied 9860 files (7,455.7 MB) elapsed 604s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261114-WA0031.jpg
+[2026-12-17 20:47:14]   .. copied 9880 files (7,458.4 MB) elapsed 605s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260308-WA0019.jpg
+[2026-12-17 20:47:15]   .. copied 9900 files (7,461.0 MB) elapsed 606s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251227-WA0002.jpg
+[2026-12-17 20:47:16]   .. copied 9920 files (7,464.0 MB) elapsed 607s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260113-WA0011.jpg
+[2026-12-17 20:47:16]   .. copied 9940 files (7,466.8 MB) elapsed 607s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260215-WA0008.jpg
+[2026-12-17 20:47:17]   .. copied 9960 files (7,469.5 MB) elapsed 608s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260707-WA0000.jpg
+[2026-12-17 20:47:18]   .. copied 9980 files (7,472.5 MB) elapsed 609s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0013.jpg
+[2026-12-17 20:47:19]   .. copied 10000 files (7,475.7 MB) elapsed 610s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261127-WA0020.jpg
+[2026-12-17 20:47:20]   .. copied 10020 files (7,478.9 MB) elapsed 611s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0225.jpg
+[2026-12-17 20:47:20]   .. copied 10040 files (7,482.2 MB) elapsed 611s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260501-WA0024.jpg
+[2026-12-17 20:47:21]   .. copied 10060 files (7,484.9 MB) elapsed 612s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0031.jpg
+[2026-12-17 20:47:22]   .. copied 10080 files (7,487.9 MB) elapsed 613s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260115-WA0023.jpg
+[2026-12-17 20:47:23]   .. copied 10100 files (7,490.8 MB) elapsed 614s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0212.jpg
+[2026-12-17 20:47:24]   .. copied 10120 files (7,494.0 MB) elapsed 615s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261014-WA0001.jpg
+[2026-12-17 20:47:24]   .. copied 10140 files (7,496.5 MB) elapsed 615s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260308-WA0005.jpg
+[2026-12-17 20:47:25]   .. copied 10160 files (7,499.2 MB) elapsed 616s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260308-WA0007.jpg
+[2026-12-17 20:47:26]   .. copied 10180 files (7,502.4 MB) elapsed 617s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0010.jpg
+[2026-12-17 20:47:27]   .. copied 10200 files (7,505.3 MB) elapsed 618s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261128-WA0010.jpg
+[2026-12-17 20:47:28]   .. copied 10220 files (7,507.9 MB) elapsed 618s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261128-WA0009.jpg
+[2026-12-17 20:47:28]   .. copied 10240 files (7,511.3 MB) elapsed 619s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260319-WA0019.jpg
+[2026-12-17 20:47:29]   .. copied 10260 files (7,514.3 MB) elapsed 620s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261114-WA0034.jpg
+[2026-12-17 20:47:30]   .. copied 10280 files (7,517.4 MB) elapsed 621s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260503-WA0006.jpg
+[2026-12-17 20:47:31]   .. copied 10300 files (7,520.3 MB) elapsed 622s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260501-WA0006.jpg
+[2026-12-17 20:47:32]   .. copied 10320 files (7,523.1 MB) elapsed 623s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260822-WA0011.jpg
+[2026-12-17 20:47:32]   .. copied 10340 files (7,525.7 MB) elapsed 623s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260129-WA0009.jpg
+[2026-12-17 20:47:33]   .. copied 10360 files (7,528.4 MB) elapsed 624s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260321-WA0149.jpg
+[2026-12-17 20:47:34]   .. copied 10380 files (7,531.4 MB) elapsed 625s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251011-WA0008.jpg
+[2026-12-17 20:47:35]   .. copied 10400 files (7,534.4 MB) elapsed 626s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260319-WA0004.jpg
+[2026-12-17 20:47:36]   .. copied 10420 files (7,537.2 MB) elapsed 627s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260822-WA0010.jpg
+[2026-12-17 20:47:36]   .. copied 10440 files (7,539.8 MB) elapsed 627s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20260115-WA0029.jpg
+[2026-12-17 20:47:37]   .. copied 10460 files (7,543.0 MB) elapsed 628s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20251227-WA0005.jpg
+[2026-12-17 20:47:38]   .. copied 10480 files (7,545.8 MB) elapsed 629s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private\IMG-20261114-WA0060.jpg
+[2026-12-17 20:47:39]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\Private      items=  682 toCopy=681
+[2026-12-17 20:47:39]   .. copied 10500 files (7,549.6 MB) elapsed 630s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221215-WA0006.jpg
+[2026-12-17 20:47:40]   .. copied 10520 files (7,562.3 MB) elapsed 631s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250201-WA0014.jpg
+[2026-12-17 20:47:41]   .. copied 10540 files (7,577.3 MB) elapsed 632s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260508-WA0017.jpg
+[2026-12-17 20:47:42]   .. copied 10560 files (7,585.6 MB) elapsed 633s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211011-WA0001.jpg
+[2026-12-17 20:47:43]   .. copied 10580 files (7,605.2 MB) elapsed 634s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230528-WA0002.jpg
+[2026-12-17 20:47:44]   .. copied 10600 files (7,610.5 MB) elapsed 635s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221101-WA0000.jpg
+[2026-12-17 20:47:45]   .. copied 10620 files (7,617.8 MB) elapsed 636s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230626-WA0013.jpg
+[2026-12-17 20:47:46]   .. copied 10640 files (7,626.2 MB) elapsed 637s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250123-WA0000.jpg
+[2026-12-17 20:47:47]   .. copied 10660 files (7,634.3 MB) elapsed 638s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20200929-WA0005.jpg
+[2026-12-17 20:47:48]   .. copied 10680 files (7,642.8 MB) elapsed 639s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220419-WA0007.jpg
+[2026-12-17 20:47:49]   .. copied 10700 files (7,651.0 MB) elapsed 640s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250913-WA0138.jpg
+[2026-12-17 20:47:50]   .. copied 10720 files (7,657.8 MB) elapsed 641s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220406-WA0000.jpg
+[2026-12-17 20:47:51]   .. copied 10740 files (7,666.0 MB) elapsed 642s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260321-WA0076.jpg
+[2026-12-17 20:47:52]   .. copied 10760 files (7,673.7 MB) elapsed 643s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220821-WA0012.jpg
+[2026-12-17 20:47:53]   .. copied 10780 files (7,681.0 MB) elapsed 644s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251121-WA0001.jpg
+[2026-12-17 20:47:55]   .. copied 10800 files (7,703.1 MB) elapsed 646s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231223-WA0073.jpg
+[2026-12-17 20:47:56]   .. copied 10820 files (7,714.2 MB) elapsed 647s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20201208-WA0001.jpg
+[2026-12-17 20:47:57]   .. copied 10840 files (7,742.8 MB) elapsed 648s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230729-WA0004.jpg
+[2026-12-17 20:47:59]   .. copied 10860 files (7,772.1 MB) elapsed 650s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221015-WA0002.jpg
+[2026-12-17 20:48:00]   .. copied 10880 files (7,779.8 MB) elapsed 651s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250718-WA0017.jpg
+[2026-12-17 20:48:01]   .. copied 10900 files (7,797.8 MB) elapsed 652s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230727-WA0026.jpg
+[2026-12-17 20:48:02]   .. copied 10920 files (7,806.7 MB) elapsed 653s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20201215-WA0001.jpg
+[2026-12-17 20:48:03]   .. copied 10940 files (7,824.6 MB) elapsed 654s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261201-WA0008.jpg
+[2026-12-17 20:48:04]   .. copied 10960 files (7,830.9 MB) elapsed 655s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260129-WA0048.jpg
+[2026-12-17 20:48:05]   .. copied 10980 files (7,834.8 MB) elapsed 656s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261015-WA0000.jpg
+[2026-12-17 20:48:07]   .. copied 11000 files (7,856.4 MB) elapsed 657s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230807-WA0000.jpg
+[2026-12-17 20:48:08]   .. copied 11020 files (7,866.3 MB) elapsed 659s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211015-WA0019.jpg
+[2026-12-17 20:48:09]   .. copied 11040 files (7,885.6 MB) elapsed 660s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241226-WA0049.jpg
+[2026-12-17 20:48:10]   .. copied 11060 files (7,896.5 MB) elapsed 661s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240907-WA0000.jpg
+[2026-12-17 20:48:11]   .. copied 11080 files (7,903.5 MB) elapsed 662s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250728-WA0003.jpg
+[2026-12-17 20:48:12]   .. copied 11100 files (7,926.6 MB) elapsed 663s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250721-WA0005.jpeg
+[2026-12-17 20:48:13]   .. copied 11120 files (7,936.3 MB) elapsed 664s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210916-WA0005.jpg
+[2026-12-17 20:48:15]   .. copied 11140 files (7,947.7 MB) elapsed 665s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230830-WA0003.jpg
+[2026-12-17 20:48:16]   .. copied 11160 files (7,977.4 MB) elapsed 667s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230720-WA0019.jpg
+[2026-12-17 20:48:17]   .. copied 11180 files (7,988.0 MB) elapsed 668s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231224-WA0059.jpg
+[2026-12-17 20:48:19]   .. copied 11200 files (8,010.3 MB) elapsed 669s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241223-WA0003.jpg
+[2026-12-17 20:48:20]   .. copied 11220 files (8,019.9 MB) elapsed 671s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230719-WA0018.jpg
+[2026-12-17 20:48:21]   .. copied 11240 files (8,027.0 MB) elapsed 672s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251011-WA0093.jpg
+[2026-12-17 20:48:22]   .. copied 11260 files (8,038.6 MB) elapsed 673s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260217-WA0000.jpg
+[2026-12-17 20:48:23]   .. copied 11280 files (8,068.1 MB) elapsed 674s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231224-WA0030.jpg
+[2026-12-17 20:48:24]   .. copied 11300 files (8,073.5 MB) elapsed 675s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210910-WA0003.jpg
+[2026-12-17 20:48:25]   .. copied 11320 files (8,085.9 MB) elapsed 676s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230530-WA0004.jpg
+[2026-12-17 20:48:27]   .. copied 11340 files (8,104.0 MB) elapsed 678s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230829-WA0011.jpeg
+[2026-12-17 20:48:28]   .. copied 11360 files (8,122.0 MB) elapsed 679s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260503-WA0070.jpg
+[2026-12-17 20:48:29]   .. copied 11380 files (8,129.1 MB) elapsed 680s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230301-WA0001.jpg
+[2026-12-17 20:48:30]   .. copied 11400 files (8,150.7 MB) elapsed 681s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230702-WA0008.jpg
+[2026-12-17 20:48:31]   .. copied 11420 files (8,160.0 MB) elapsed 682s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230729-WA0007.jpg
+[2026-12-17 20:48:32]   .. copied 11440 files (8,171.2 MB) elapsed 683s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250201-WA0024.jpg
+[2026-12-17 20:48:33]   .. copied 11460 files (8,179.4 MB) elapsed 684s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240429-WA0001.jpg
+[2026-12-17 20:48:34]   .. copied 11480 files (8,188.9 MB) elapsed 685s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250930-WA0002.jpg
+[2026-12-17 20:48:35]   .. copied 11500 files (8,204.3 MB) elapsed 686s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231026-WA0001.jpg
+[2026-12-17 20:48:37]   .. copied 11520 files (8,217.3 MB) elapsed 687s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230209-WA0001.jpg
+[2026-12-17 20:48:37]   .. copied 11540 files (8,224.6 MB) elapsed 688s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250809-WA0009.jpg
+[2026-12-17 20:48:38]   .. copied 11560 files (8,230.8 MB) elapsed 689s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240328-WA0000.jpg
+[2026-12-17 20:48:40]   .. copied 11580 files (8,240.6 MB) elapsed 690s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230616-WA0008.jpg
+[2026-12-17 20:48:41]   .. copied 11600 files (8,259.8 MB) elapsed 692s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230608-WA0001.jpg
+[2026-12-17 20:48:42]   .. copied 11620 files (8,269.2 MB) elapsed 693s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220904-WA0001.jpg
+[2026-12-17 20:48:43]   .. copied 11640 files (8,286.9 MB) elapsed 694s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20241126-WA0045.jpg
+[2026-12-17 20:48:44]   .. copied 11660 files (8,294.4 MB) elapsed 695s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230709-WA0003.jpg
+[2026-12-17 20:48:45]   .. copied 11680 files (8,312.7 MB) elapsed 696s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240801-WA0000.jpg
+[2026-12-17 20:48:46]   .. copied 11700 files (8,322.5 MB) elapsed 697s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230716-WA0010.jpg
+[2026-12-17 20:48:48]   .. copied 11720 files (8,354.6 MB) elapsed 699s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240218-WA0001.jpg
+[2026-12-17 20:48:49]   .. copied 11740 files (8,363.5 MB) elapsed 700s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250725-WA0021.jpg
+[2026-12-17 20:48:50]   .. copied 11760 files (8,375.0 MB) elapsed 701s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250123-WA0002.jpg
+[2026-12-17 20:48:52]   .. copied 11780 files (8,396.5 MB) elapsed 703s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251017-WA0001.jpg
+[2026-12-17 20:48:53]   .. copied 11800 files (8,405.4 MB) elapsed 704s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221101-WA0011.jpg
+[2026-12-17 20:48:54]   .. copied 11820 files (8,412.4 MB) elapsed 705s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260117-WA0005.jpg
+[2026-12-17 20:48:55]   .. copied 11840 files (8,420.4 MB) elapsed 706s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260503-WA0084.jpg
+[2026-12-17 20:48:56]   .. copied 11860 files (8,437.5 MB) elapsed 707s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20261207-WA0005.jpg
+[2026-12-17 20:48:57]   .. copied 11880 files (8,457.2 MB) elapsed 708s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250430-WA0017.jpeg
+[2026-12-17 20:48:58]   .. copied 11900 files (8,466.3 MB) elapsed 709s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230919-WA0000.jpg
+[2026-12-17 20:48:59]   .. copied 11920 files (8,474.5 MB) elapsed 710s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240421-WA0076.jpg
+[2026-12-17 20:49:00]   .. copied 11940 files (8,483.7 MB) elapsed 711s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20251225-WA0039.jpg
+[2026-12-17 20:49:01]   .. copied 11960 files (8,492.5 MB) elapsed 712s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230607-WA0015.jpg
+[2026-12-17 20:49:02]   .. copied 11980 files (8,499.1 MB) elapsed 713s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260204-WA0000.jpg
+[2026-12-17 20:49:04]   .. copied 12000 files (8,542.0 MB) elapsed 715s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260622-WA0026.jpg
+[2026-12-17 20:49:06]   .. copied 12020 files (8,565.8 MB) elapsed 717s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220124-WA0003.jpg
+[2026-12-17 20:49:07]   .. copied 12040 files (8,574.4 MB) elapsed 718s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240106-WA0059.jpg
+[2026-12-17 20:49:08]   .. copied 12060 files (8,584.3 MB) elapsed 719s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230602-WA0019.jpg
+[2026-12-17 20:49:09]   .. copied 12080 files (8,591.5 MB) elapsed 719s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230607-WA0021.jpg
+[2026-12-17 20:49:10]   .. copied 12100 files (8,601.4 MB) elapsed 721s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20201130-WA0000.jpg
+[2026-12-17 20:49:11]   .. copied 12120 files (8,620.9 MB) elapsed 722s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230508-WA0001.jpeg
+[2026-12-17 20:49:12]   .. copied 12140 files (8,625.4 MB) elapsed 723s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220529-WA0005.jpg
+[2026-12-17 20:49:13]   .. copied 12160 files (8,634.5 MB) elapsed 724s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20211021-WA0002.jpg
+[2026-12-17 20:49:14]   .. copied 12180 files (8,643.0 MB) elapsed 725s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260330-WA0002.jpg
+[2026-12-17 20:49:15]   .. copied 12200 files (8,665.7 MB) elapsed 726s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210923-WA0001.jpeg
+[2026-12-17 20:49:16]   .. copied 12220 files (8,677.2 MB) elapsed 727s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240106-WA0024.jpg
+[2026-12-17 20:49:18]   .. copied 12240 files (8,698.5 MB) elapsed 729s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20221213-WA0005.jpg
+[2026-12-17 20:49:19]   .. copied 12260 files (8,706.2 MB) elapsed 730s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230730-WA0007.jpeg
+[2026-12-17 20:49:20]   .. copied 12280 files (8,715.0 MB) elapsed 731s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250617-WA0001.jpg
+[2026-12-17 20:49:21]   .. copied 12300 files (8,727.5 MB) elapsed 732s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20231224-WA0080.jpg
+[2026-12-17 20:49:22]   .. copied 12320 files (8,747.5 MB) elapsed 733s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20230724-WA0032.jpg
+[2026-12-17 20:49:24]   .. copied 12340 files (8,767.5 MB) elapsed 734s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20220225-WA0025.jpg
+[2026-12-17 20:49:24]   .. copied 12360 files (8,775.8 MB) elapsed 735s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20210922-WA0000.jpg
+[2026-12-17 20:49:26]   .. copied 12380 files (8,809.5 MB) elapsed 737s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20260501-WA0029.jpg
+[2026-12-17 20:49:28]   .. copied 12400 files (8,839.7 MB) elapsed 739s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20250428-WA0004.jpeg
+[2026-12-17 20:49:29]   .. copied 12420 files (8,859.4 MB) elapsed 740s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images\IMG-20240106-WA0065.jpg
+[2026-12-17 20:49:29]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Images              items= 6495 toCopy=6493
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Backup Excluded Stickers items=   14 toCopy=13
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Sticker Packs       items=    1 toCopy=0
+[2026-12-17 20:49:30]   .. copied 12440 files (8,861.3 MB) elapsed 741s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs\VID-20250224-WA0000.mp4
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs\Private items=    1 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs\Sent  items=    1 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Animated Gifs       items=   13 toCopy=11
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Bug Report Attachments items=    1 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp AI Media\WhatsApp AI Editor Cache items=    1 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp AI Media            items=    2 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WallPaper                    items=    0 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video Notes\202630  items=    1 toCopy=1
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video Notes\202637  items=    0 toCopy=0
+[2026-12-17 20:49:30]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Video Notes         items=    3 toCopy=0
+[2026-12-17 20:49:32]   .. copied 12460 files (8,879.6 MB) elapsed 743s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Contoh 書き練習.pdf
+[2026-12-17 20:49:33]   .. copied 12480 files (8,894.3 MB) elapsed 744s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\3360 dispensasi - tokyo meeting exchange online.pdf
+[2026-12-17 20:49:36]   .. copied 12500 files (8,980.5 MB) elapsed 747s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\LESSON PLAN DOKKAI 4 - 2022(1).docx
+[2026-12-17 20:49:37]   .. copied 12520 files (8,992.3 MB) elapsed 748s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Toefl ITP.pdf
+[2026-12-17 20:49:38]   .. copied 12540 files (9,005.2 MB) elapsed 749s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\PROPOSAL MMD 127(1).docx
+[2026-12-17 20:49:40]   .. copied 12560 files (9,024.5 MB) elapsed 751s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Pemberitahuan JLPT 2025-Juli (6 Juli 2025) N1-N2-N5 ABM.pdf
+[2026-12-17 20:49:41]   .. copied 12580 files (9,051.7 MB) elapsed 752s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Bijak Berbelanja(1).pdf
+[2026-12-17 20:49:42]   .. copied 12600 files (9,070.9 MB) elapsed 753s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\SURAT PERNYATAAN pendaftaran TA.docx
+[2026-12-17 20:49:44]   .. copied 12620 files (9,104.7 MB) elapsed 755s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Rafif & Farhan-SUB-FXYJZV-CGK-FLIGHT_ORIGINATING(1).pdf
+[2026-12-17 20:49:45]   .. copied 12640 files (9,119.6 MB) elapsed 756s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sebaran Mata Kuliah Per Semester Prodi Sastra Jepang-24-nov 22 (edit praktikum).pdf
+[2026-12-17 20:49:47]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Private   items=    1 toCopy=0
+[2026-12-17 20:49:47]   .. copied 12660 files (9,159.8 MB) elapsed 758s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\TransAll-20230403043951.pdf
+[2026-12-17 20:49:49]   .. copied 12680 files (9,180.8 MB) elapsed 760s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Berita Acara Bimbingan Skripsi.docx
+[2026-12-17 20:49:52]   .. copied 12700 files (9,264.1 MB) elapsed 763s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\1 Surat Pemberitahuan-Undangan Peserta JLPT Desem_241117_171443.pdf
+[2026-12-17 20:49:53]   .. copied 12720 files (9,274.0 MB) elapsed 764s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Pengeluaran Dana MMD(1).pdf
+[2026-12-17 20:49:57]   .. copied 12740 files (9,399.8 MB) elapsed 768s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Ulasan Rafif tentang Anime is booming. So why are animators living in poverty(1).docx
+[2026-12-17 20:49:59]   .. copied 12760 files (9,441.6 MB) elapsed 770s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Kajian Kebudayaan Jepang.docx
+[2026-12-17 20:50:01]   .. copied 12780 files (9,488.6 MB) elapsed 772s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\PPT PKBJ Kelas A ? Kelompok 7 ? Kritik terhadap Homogenitas, Orientalisme, dan Esensialisme Budaya Jepang-3.pptx
+[2026-12-17 20:50:03]   .. copied 12800 files (9,526.3 MB) elapsed 774s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\diskusi ORTU zoom SMADD  - 18 APRIL 2020(1).pdf
+[2026-12-17 20:50:04]   .. copied 12820 files (9,553.1 MB) elapsed 775s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\GrammarList.N2(1).doc
+[2026-12-17 20:50:06]   .. copied 12840 files (9,579.9 MB) elapsed 777s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Cover Letter & CV Danissa.pdf
+[2026-12-17 20:50:07]   .. copied 12860 files (9,591.1 MB) elapsed 778s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\UTS Chokai 4 - Made Insan Gayatri(1).docx
+[2026-12-17 20:50:07]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Tailieuhoctiengnhat.com_Shin_Kanzen_Masuta_N2-Bunpou items=    0 toCopy=0
+[2026-12-17 20:50:11]   .. copied 12880 files (9,691.5 MB) elapsed 782s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\1646556174430_KELOMPOK 1 - TUGAS BUDAYA DAN MEDIA(1).docx
+[2026-12-17 20:50:12]   .. copied 12900 files (9,712.9 MB) elapsed 783s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Elemen BMC Kel 6-1.docx
+[2026-12-17 20:50:14]   .. copied 12920 files (9,739.0 MB) elapsed 785s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Foto.pdf
+[2026-12-17 20:50:16]   .. copied 12940 files (9,773.0 MB) elapsed 787s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Brown and Black Modern Thesis Defense Presentation(1).pdf
+[2026-12-17 20:50:19]   .. copied 12960 files (9,864.4 MB) elapsed 790s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Christian Ardy Handoko_Tsubaki_Lomba Cerpen.docx
+[2026-12-17 20:50:20]   .. copied 12980 files (9,874.1 MB) elapsed 791s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\MATERI OHIME.docx
+[2026-12-17 20:50:22]   .. copied 13000 files (9,901.1 MB) elapsed 793s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\PROPOSAL MMD 2023 KELOMPOK 120-1.pdf
+[2026-12-17 20:50:25]   .. copied 13020 files (9,995.7 MB) elapsed 796s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\原稿(1).docx
+[2026-12-17 20:50:27]   .. copied 13040 files (10,014.7 MB) elapsed 798s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\PPT PKBJ Kelas A ? Kelompok 7 ? Kritik terhadap Homogenitas, Orientalisme, dan Esensialisme Budaya Jepang-4.pptx
+[2026-12-17 20:50:29]   .. copied 13060 files (10,063.5 MB) elapsed 800s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\PROPOSAL MMD 1000 DESA KELOMPOK 120.pdf
+[2026-12-17 20:50:30]   .. copied 13080 files (10,067.0 MB) elapsed 801s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent\Aulia Farhan Hanif, Dokkai Sakubun 仕事をさがす(1).docx
+[2026-12-17 20:50:32]   .. copied 13100 files (10,083.4 MB) elapsed 803s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent\Kekkonshiki Indo.docx
+[2026-12-17 20:50:33]   .. copied 13120 files (10,104.8 MB) elapsed 804s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent\オンラインで日本語の勉強JP(1).docx
+[2026-12-17 20:50:34]   .. copied 13140 files (10,116.6 MB) elapsed 805s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent\Kanji Book BAB 35-36(1).docx
+[2026-12-17 20:50:36]   .. copied 13160 files (10,129.2 MB) elapsed 806s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent\Kaiwa.docx
+[2026-12-17 20:50:37]   .. copied 13180 files (10,135.7 MB) elapsed 807s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent\Black And White Modern Professional CV Resume  (1).pdf
+[2026-12-17 20:50:37]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Sent      items=  155 toCopy=135
+[2026-12-17 20:50:38]   .. copied 13200 files (10,156.1 MB) elapsed 809s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Kelompok 4 - Etika Bisnis A - Irma, Adel(1).pdf
+[2026-12-17 20:50:41]   .. copied 13220 files (10,230.6 MB) elapsed 812s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\KALENDER KEGIATAN AKADEMIK UB TA 2023-2024(1).pdf
+[2026-12-17 20:50:43]   .. copied 13240 files (10,265.8 MB) elapsed 814s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\UAS PENERJEMAHAN II  2023.Sasjep(1).pdf
+[2026-12-17 20:50:45]   .. copied 13260 files (10,310.4 MB) elapsed 816s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents\Modul 2 - Pengambilan Keputusan.pdf
+[2026-12-17 20:50:45]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Documents           items=  690 toCopy=684
+[2026-12-17 20:50:45]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Profile Photos      items=    0 toCopy=0
+[2026-12-17 20:50:48]   .. copied 13280 files (10,312.7 MB) elapsed 819s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230413-WA0002.webp
+[2026-12-17 20:50:49]   .. copied 13300 files (10,314.4 MB) elapsed 820s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0125.webp
+[2026-12-17 20:50:50]   .. copied 13320 files (10,315.4 MB) elapsed 821s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211002-WA0002.webp
+[2026-12-17 20:50:51]   .. copied 13340 files (10,317.5 MB) elapsed 822s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200924-WA0021.webp
+[2026-12-17 20:50:51]   .. copied 13360 files (10,318.5 MB) elapsed 822s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201009-WA0005.webp
+[2026-12-17 20:50:52]   .. copied 13380 files (10,319.9 MB) elapsed 823s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221201-WA0001.webp
+[2026-12-17 20:50:53]   .. copied 13400 files (10,321.1 MB) elapsed 824s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0143.webp
+[2026-12-17 20:50:54]   .. copied 13420 files (10,322.2 MB) elapsed 825s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210903-WA0025.webp
+[2026-12-17 20:50:54]   .. copied 13440 files (10,323.4 MB) elapsed 825s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210925-WA0000.webp
+[2026-12-17 20:50:55]   .. copied 13460 files (10,324.2 MB) elapsed 826s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200916-WA0029.webp
+[2026-12-17 20:50:56]   .. copied 13480 files (10,325.6 MB) elapsed 827s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220905-WA0007.webp
+[2026-12-17 20:50:57]   .. copied 13500 files (10,327.3 MB) elapsed 828s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201125-WA0005.webp
+[2026-12-17 20:50:58]   .. copied 13520 files (10,328.2 MB) elapsed 829s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0071.webp
+[2026-12-17 20:50:59]   .. copied 13540 files (10,329.0 MB) elapsed 830s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200910-WA0002.webp
+[2026-12-17 20:51:00]   .. copied 13560 files (10,331.1 MB) elapsed 831s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0103.webp
+[2026-12-17 20:51:00]   .. copied 13580 files (10,332.0 MB) elapsed 831s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0088.webp
+[2026-12-17 20:51:01]   .. copied 13600 files (10,333.4 MB) elapsed 832s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201127-WA0007.webp
+[2026-12-17 20:51:02]   .. copied 13620 files (10,334.4 MB) elapsed 833s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201003-WA0000.webp
+[2026-12-17 20:51:03]   .. copied 13640 files (10,336.0 MB) elapsed 834s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230629-WA0005.webp
+[2026-12-17 20:51:04]   .. copied 13660 files (10,337.1 MB) elapsed 835s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210903-WA0011.webp
+[2026-12-17 20:51:05]   .. copied 13680 files (10,338.3 MB) elapsed 835s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211202-WA0002.webp
+[2026-12-17 20:51:05]   .. copied 13700 files (10,340.0 MB) elapsed 836s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220425-WA0000.webp
+[2026-12-17 20:51:06]   .. copied 13720 files (10,341.9 MB) elapsed 837s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0067.webp
+[2026-12-17 20:51:07]   .. copied 13740 files (10,342.7 MB) elapsed 838s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200924-WA0042.webp
+[2026-12-17 20:51:08]   .. copied 13760 files (10,343.7 MB) elapsed 839s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230729-WA0017.webp
+[2026-12-17 20:51:08]   .. copied 13780 files (10,344.4 MB) elapsed 839s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201125-WA0001.webp
+[2026-12-17 20:51:09]   .. copied 13800 files (10,346.3 MB) elapsed 840s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220109-WA0000.webp
+[2026-12-17 20:51:10]   .. copied 13820 files (10,348.5 MB) elapsed 841s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200922-WA0041.webp
+[2026-12-17 20:51:11]   .. copied 13840 files (10,349.1 MB) elapsed 842s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200909-WA0000.webp
+[2026-12-17 20:51:12]   .. copied 13860 files (10,351.0 MB) elapsed 843s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210518-WA0004.webp
+[2026-12-17 20:51:13]   .. copied 13880 files (10,352.4 MB) elapsed 844s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220721-WA0001.webp
+[2026-12-17 20:51:13]   .. copied 13900 files (10,353.6 MB) elapsed 844s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221130-WA0003.webp
+[2026-12-17 20:51:14]   .. copied 13920 files (10,355.8 MB) elapsed 845s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0114.webp
+[2026-12-17 20:51:15]   .. copied 13940 files (10,356.5 MB) elapsed 846s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200918-WA0092.webp
+[2026-12-17 20:51:15]   .. copied 13960 files (10,357.7 MB) elapsed 846s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200915-WA0001.webp
+[2026-12-17 20:51:16]   .. copied 13980 files (10,358.5 MB) elapsed 847s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201010-WA0007.webp
+[2026-12-17 20:51:17]   .. copied 14000 files (10,359.0 MB) elapsed 848s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201029-WA0000.webp
+[2026-12-17 20:51:18]   .. copied 14020 files (10,361.3 MB) elapsed 849s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230713-WA0000.webp
+[2026-12-17 20:51:18]   .. copied 14040 files (10,362.9 MB) elapsed 849s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201001-WA0019.webp
+[2026-12-17 20:51:19]   .. copied 14060 files (10,364.4 MB) elapsed 850s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201121-WA0020.webp
+[2026-12-17 20:51:20]   .. copied 14080 files (10,365.5 MB) elapsed 851s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201031-WA0014.webp
+[2026-12-17 20:51:21]   .. copied 14100 files (10,368.0 MB) elapsed 852s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200919-WA0055.webp
+[2026-12-17 20:51:21]   .. copied 14120 files (10,368.9 MB) elapsed 852s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210924-WA0015.webp
+[2026-12-17 20:51:22]   .. copied 14140 files (10,369.9 MB) elapsed 853s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230302-WA0000.webp
+[2026-12-17 20:51:23]   .. copied 14160 files (10,371.1 MB) elapsed 854s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230306-WA0001.webp
+[2026-12-17 20:51:23]   .. copied 14180 files (10,372.0 MB) elapsed 854s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200911-WA0051.webp
+[2026-12-17 20:51:24]   .. copied 14200 files (10,372.8 MB) elapsed 855s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201104-WA0004.webp
+[2026-12-17 20:51:25]   .. copied 14220 files (10,374.1 MB) elapsed 856s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210909-WA0020.webp
+[2026-12-17 20:51:26]   .. copied 14240 files (10,375.5 MB) elapsed 857s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0010.webp
+[2026-12-17 20:51:26]   .. copied 14260 files (10,376.7 MB) elapsed 857s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220610-WA0000.webp
+[2026-12-17 20:51:27]   .. copied 14280 files (10,378.0 MB) elapsed 858s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201030-WA0033.webp
+[2026-12-17 20:51:28]   .. copied 14300 files (10,380.0 MB) elapsed 859s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200923-WA0028.webp
+[2026-12-17 20:51:29]   .. copied 14320 files (10,381.7 MB) elapsed 859s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0142.webp
+[2026-12-17 20:51:29]   .. copied 14340 files (10,382.9 MB) elapsed 860s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221005-WA0000.webp
+[2026-12-17 20:51:30]   .. copied 14360 files (10,383.9 MB) elapsed 861s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230728-WA0012.webp
+[2026-12-17 20:51:31]   .. copied 14380 files (10,386.8 MB) elapsed 862s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210929-WA0001.webp
+[2026-12-17 20:51:32]   .. copied 14400 files (10,389.1 MB) elapsed 863s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210212-WA0006.webp
+[2026-12-17 20:51:32]   .. copied 14420 files (10,390.7 MB) elapsed 863s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211209-WA0002.webp
+[2026-12-17 20:51:33]   .. copied 14440 files (10,393.3 MB) elapsed 864s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200916-WA0019.webp
+[2026-12-17 20:51:34]   .. copied 14460 files (10,394.5 MB) elapsed 865s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201022-WA0003.webp
+[2026-12-17 20:51:34]   .. copied 14480 files (10,395.8 MB) elapsed 865s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211117-WA0001.webp
+[2026-12-17 20:51:35]   .. copied 14500 files (10,396.8 MB) elapsed 866s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200913-WA0068.webp
+[2026-12-17 20:51:36]   .. copied 14520 files (10,398.7 MB) elapsed 867s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261130-WA0004.webp
+[2026-12-17 20:51:37]   .. copied 14540 files (10,399.3 MB) elapsed 868s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20231005-WA0003.webp
+[2026-12-17 20:51:37]   .. copied 14560 files (10,401.8 MB) elapsed 868s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210212-WA0013.webp
+[2026-12-17 20:51:38]   .. copied 14580 files (10,403.3 MB) elapsed 869s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200918-WA0127.webp
+[2026-12-17 20:51:39]   .. copied 14600 files (10,404.0 MB) elapsed 870s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200922-WA0006.webp
+[2026-12-17 20:51:40]   .. copied 14620 files (10,404.8 MB) elapsed 871s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20251010-WA0001.webp
+[2026-12-17 20:51:40]   .. copied 14640 files (10,405.4 MB) elapsed 871s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201113-WA0007.webp
+[2026-12-17 20:51:41]   .. copied 14660 files (10,406.6 MB) elapsed 872s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201002-WA0012.webp
+[2026-12-17 20:51:42]   .. copied 14680 files (10,407.7 MB) elapsed 873s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210125-WA0001.webp
+[2026-12-17 20:51:43]   .. copied 14700 files (10,408.6 MB) elapsed 873s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20231111-WA0002.webp
+[2026-12-17 20:51:43]   .. copied 14720 files (10,409.7 MB) elapsed 874s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210220-WA0000.webp
+[2026-12-17 20:51:44]   .. copied 14740 files (10,412.9 MB) elapsed 875s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200924-WA0022.webp
+[2026-12-17 20:51:45]   .. copied 14760 files (10,414.3 MB) elapsed 876s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221222-WA0013.webp
+[2026-12-17 20:51:45]   .. copied 14780 files (10,415.5 MB) elapsed 876s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20250218-WA0000.webp
+[2026-12-17 20:51:46]   .. copied 14800 files (10,416.9 MB) elapsed 877s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220207-WA0002.webp
+[2026-12-17 20:51:47]   .. copied 14820 files (10,417.9 MB) elapsed 878s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200919-WA0066.webp
+[2026-12-17 20:51:48]   .. copied 14840 files (10,418.7 MB) elapsed 879s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20240602-WA0004.webp
+[2026-12-17 20:51:48]   .. copied 14860 files (10,419.5 MB) elapsed 879s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220926-WA0002.webp
+[2026-12-17 20:51:49]   .. copied 14880 files (10,420.1 MB) elapsed 880s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200913-WA0041.webp
+[2026-12-17 20:51:50]   .. copied 14900 files (10,421.3 MB) elapsed 881s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201119-WA0001.webp
+[2026-12-17 20:51:51]   .. copied 14920 files (10,422.4 MB) elapsed 881s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211015-WA0005.webp
+[2026-12-17 20:51:51]   .. copied 14940 files (10,424.1 MB) elapsed 882s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20231010-WA0002.webp
+[2026-12-17 20:51:52]   .. copied 14960 files (10,425.8 MB) elapsed 883s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0034.webp
+[2026-12-17 20:51:53]   .. copied 14980 files (10,427.3 MB) elapsed 884s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220221-WA0001.webp
+[2026-12-17 20:51:53]   .. copied 15000 files (10,428.5 MB) elapsed 884s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200918-WA0008.webp
+[2026-12-17 20:51:54]   .. copied 15020 files (10,429.6 MB) elapsed 885s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210903-WA0047.webp
+[2026-12-17 20:51:55]   .. copied 15040 files (10,431.2 MB) elapsed 886s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230708-WA0001.webp
+[2026-12-17 20:51:56]   .. copied 15060 files (10,432.9 MB) elapsed 887s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220607-WA0000.webp
+[2026-12-17 20:51:56]   .. copied 15080 files (10,435.0 MB) elapsed 887s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261125-WA0003.webp
+[2026-12-17 20:51:57]   .. copied 15100 files (10,436.4 MB) elapsed 888s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210315-WA0001.webp
+[2026-12-17 20:51:58]   .. copied 15120 files (10,437.1 MB) elapsed 889s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200925-WA0005.webp
+[2026-12-17 20:51:58]   .. copied 15140 files (10,438.2 MB) elapsed 889s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0118.webp
+[2026-12-17 20:51:59]   .. copied 15160 files (10,439.0 MB) elapsed 890s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201019-WA0020.webp
+[2026-12-17 20:52:00]   .. copied 15180 files (10,440.0 MB) elapsed 891s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220715-WA0001.webp
+[2026-12-17 20:52:01]   .. copied 15200 files (10,441.6 MB) elapsed 892s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20260321-WA0105.webp
+[2026-12-17 20:52:01]   .. copied 15220 files (10,443.3 MB) elapsed 892s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20250329-WA0013.webp
+[2026-12-17 20:52:02]   .. copied 15240 files (10,444.8 MB) elapsed 893s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201026-WA0002.webp
+[2026-12-17 20:52:03]   .. copied 15260 files (10,447.1 MB) elapsed 894s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210824-WA0003.webp
+[2026-12-17 20:52:04]   .. copied 15280 files (10,448.8 MB) elapsed 895s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200916-WA0021.webp
+[2026-12-17 20:52:04]   .. copied 15300 files (10,449.5 MB) elapsed 895s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201017-WA0013.webp
+[2026-12-17 20:52:05]   .. copied 15320 files (10,451.8 MB) elapsed 896s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220317-WA0004.webp
+[2026-12-17 20:52:06]   .. copied 15340 files (10,453.1 MB) elapsed 897s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220919-WA0006.webp
+[2026-12-17 20:52:07]   .. copied 15360 files (10,454.2 MB) elapsed 898s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201014-WA0005.webp
+[2026-12-17 20:52:08]   .. copied 15380 files (10,456.6 MB) elapsed 899s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221025-WA0015.webp
+[2026-12-17 20:52:08]   .. copied 15400 files (10,457.7 MB) elapsed 899s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200911-WA0028.webp
+[2026-12-17 20:52:09]   .. copied 15420 files (10,458.6 MB) elapsed 900s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261201-WA0005.webp
+[2026-12-17 20:52:10]   .. copied 15440 files (10,459.7 MB) elapsed 901s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261127-WA0014.webp
+[2026-12-17 20:52:11]   .. copied 15460 files (10,460.8 MB) elapsed 902s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201028-WA0020.webp
+[2026-12-17 20:52:11]   .. copied 15480 files (10,461.7 MB) elapsed 902s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220303-WA0003.webp
+[2026-12-17 20:52:12]   .. copied 15500 files (10,463.5 MB) elapsed 903s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201006-WA0006.webp
+[2026-12-17 20:52:13]   .. copied 15520 files (10,464.3 MB) elapsed 904s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211015-WA0027.webp
+[2026-12-17 20:52:14]   .. copied 15540 files (10,465.0 MB) elapsed 904s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200912-WA0002.webp
+[2026-12-17 20:52:14]   .. copied 15560 files (10,467.5 MB) elapsed 905s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230623-WA0001.webp
+[2026-12-17 20:52:15]   .. copied 15580 files (10,468.5 MB) elapsed 906s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201101-WA0016.webp
+[2026-12-17 20:52:16]   .. copied 15600 files (10,470.1 MB) elapsed 907s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200922-WA0010.webp
+[2026-12-17 20:52:17]   .. copied 15620 files (10,471.8 MB) elapsed 908s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220823-WA0000.webp
+[2026-12-17 20:52:17]   .. copied 15640 files (10,473.2 MB) elapsed 908s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0001.webp
+[2026-12-17 20:52:18]   .. copied 15660 files (10,474.2 MB) elapsed 909s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200911-WA0017.webp
+[2026-12-17 20:52:19]   .. copied 15680 files (10,475.6 MB) elapsed 910s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201009-WA0014.webp
+[2026-12-17 20:52:20]   .. copied 15700 files (10,476.9 MB) elapsed 910s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200917-WA0001.webp
+[2026-12-17 20:52:20]   .. copied 15720 files (10,478.1 MB) elapsed 911s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200918-WA0133.webp
+[2026-12-17 20:52:21]   .. copied 15740 files (10,479.7 MB) elapsed 912s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211103-WA0005.webp
+[2026-12-17 20:52:22]   .. copied 15760 files (10,481.2 MB) elapsed 913s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201025-WA0016.webp
+[2026-12-17 20:52:23]   .. copied 15780 files (10,482.3 MB) elapsed 914s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210308-WA0001.webp
+[2026-12-17 20:52:23]   .. copied 15800 files (10,483.8 MB) elapsed 914s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210610-WA0011.webp
+[2026-12-17 20:52:24]   .. copied 15820 files (10,485.5 MB) elapsed 915s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20260819-WA0000.webp
+[2026-12-17 20:52:25]   .. copied 15840 files (10,486.7 MB) elapsed 916s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220302-WA0001.webp
+[2026-12-17 20:52:25]   .. copied 15860 files (10,488.2 MB) elapsed 916s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210125-WA0009.webp
+[2026-12-17 20:52:26]   .. copied 15880 files (10,489.4 MB) elapsed 917s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0098.webp
+[2026-12-17 20:52:27]   .. copied 15900 files (10,492.3 MB) elapsed 918s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200920-WA0065.webp
+[2026-12-17 20:52:28]   .. copied 15920 files (10,493.2 MB) elapsed 919s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200922-WA0007.webp
+[2026-12-17 20:52:28]   .. copied 15940 files (10,494.9 MB) elapsed 919s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201011-WA0000.webp
+[2026-12-17 20:52:29]   .. copied 15960 files (10,495.5 MB) elapsed 920s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220302-WA0000.webp
+[2026-12-17 20:52:30]   .. copied 15980 files (10,496.5 MB) elapsed 921s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261118-WA0002.webp
+[2026-12-17 20:52:31]   .. copied 16000 files (10,498.0 MB) elapsed 922s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200911-WA0039.webp
+[2026-12-17 20:52:31]   .. copied 16020 files (10,498.9 MB) elapsed 922s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0104.webp
+[2026-12-17 20:52:32]   .. copied 16040 files (10,500.2 MB) elapsed 923s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261214-WA0000.webp
+[2026-12-17 20:52:33]   .. copied 16060 files (10,502.9 MB) elapsed 924s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20261128-WA0002.webp
+[2026-12-17 20:52:34]   .. copied 16080 files (10,503.6 MB) elapsed 925s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201114-WA0003.webp
+[2026-12-17 20:52:34]   .. copied 16100 files (10,505.4 MB) elapsed 925s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200929-WA0014.webp
+[2026-12-17 20:52:35]   .. copied 16120 files (10,507.3 MB) elapsed 926s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210903-WA0019.webp
+[2026-12-17 20:52:36]   .. copied 16140 files (10,508.9 MB) elapsed 927s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210224-WA0000.webp
+[2026-12-17 20:52:37]   .. copied 16160 files (10,511.0 MB) elapsed 928s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211228-WA0021.webp
+[2026-12-17 20:52:37]   .. copied 16180 files (10,512.2 MB) elapsed 928s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230221-WA0000.webp
+[2026-12-17 20:52:38]   .. copied 16200 files (10,513.6 MB) elapsed 929s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201121-WA0018.webp
+[2026-12-17 20:52:39]   .. copied 16220 files (10,515.1 MB) elapsed 930s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210822-WA0000.webp
+[2026-12-17 20:52:40]   .. copied 16240 files (10,518.6 MB) elapsed 931s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200915-WA0007.webp
+[2026-12-17 20:52:41]   .. copied 16260 files (10,519.4 MB) elapsed 931s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211210-WA0000.webp
+[2026-12-17 20:52:41]   .. copied 16280 files (10,520.9 MB) elapsed 932s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201030-WA0013.webp
+[2026-12-17 20:52:42]   .. copied 16300 files (10,523.0 MB) elapsed 933s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20260319-WA0055.webp
+[2026-12-17 20:52:43]   .. copied 16320 files (10,525.1 MB) elapsed 934s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200909-WA0013.webp
+[2026-12-17 20:52:44]   .. copied 16340 files (10,526.2 MB) elapsed 934s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210816-WA0001.webp
+[2026-12-17 20:52:44]   .. copied 16360 files (10,527.3 MB) elapsed 935s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221129-WA0000.webp
+[2026-12-17 20:52:45]   .. copied 16380 files (10,528.4 MB) elapsed 936s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201029-WA0004.webp
+[2026-12-17 20:52:46]   .. copied 16400 files (10,529.3 MB) elapsed 937s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201010-WA0022.webp
+[2026-12-17 20:52:46]   .. copied 16420 files (10,531.0 MB) elapsed 937s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20260619-WA0018.webp
+[2026-12-17 20:52:47]   .. copied 16440 files (10,532.2 MB) elapsed 938s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230127-WA0000.webp
+[2026-12-17 20:52:48]   .. copied 16460 files (10,534.1 MB) elapsed 939s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200922-WA0029.webp
+[2026-12-17 20:52:48]   .. copied 16480 files (10,535.1 MB) elapsed 939s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230123-WA0009.webp
+[2026-12-17 20:52:49]   .. copied 16500 files (10,535.8 MB) elapsed 940s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20251218-WA0001.webp
+[2026-12-17 20:52:50]   .. copied 16520 files (10,536.8 MB) elapsed 941s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201017-WA0019.webp
+[2026-12-17 20:52:51]   .. copied 16540 files (10,538.6 MB) elapsed 942s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230616-WA0004.webp
+[2026-12-17 20:52:52]   .. copied 16560 files (10,541.4 MB) elapsed 943s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220926-WA0000.webp
+[2026-12-17 20:52:52]   .. copied 16580 files (10,542.7 MB) elapsed 943s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201204-WA0000.webp
+[2026-12-17 20:52:53]   .. copied 16600 files (10,544.1 MB) elapsed 944s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210125-WA0004.webp
+[2026-12-17 20:52:54]   .. copied 16620 files (10,546.1 MB) elapsed 945s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20240409-WA0002.webp
+[2026-12-17 20:52:55]   .. copied 16640 files (10,548.1 MB) elapsed 945s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220427-WA0006.webp
+[2026-12-17 20:52:55]   .. copied 16660 files (10,550.6 MB) elapsed 946s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230820-WA0001.webp
+[2026-12-17 20:52:56]   .. copied 16680 files (10,552.0 MB) elapsed 947s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230512-WA0000.webp
+[2026-12-17 20:52:57]   .. copied 16700 files (10,553.7 MB) elapsed 948s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201204-WA0021.webp
+[2026-12-17 20:52:58]   .. copied 16720 files (10,554.7 MB) elapsed 948s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220123-WA0006.webp
+[2026-12-17 20:52:58]   .. copied 16740 files (10,556.0 MB) elapsed 949s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200922-WA0056.webp
+[2026-12-17 20:52:59]   .. copied 16760 files (10,557.8 MB) elapsed 950s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230221-WA0002.webp
+[2026-12-17 20:53:00]   .. copied 16780 files (10,558.8 MB) elapsed 951s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20231227-WA0000.webp
+[2026-12-17 20:53:01]   .. copied 16800 files (10,559.5 MB) elapsed 952s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200918-WA0085.webp
+[2026-12-17 20:53:02]   .. copied 16820 files (10,561.6 MB) elapsed 953s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220308-WA0005.webp
+[2026-12-17 20:53:03]   .. copied 16840 files (10,563.8 MB) elapsed 954s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201027-WA0015.webp
+[2026-12-17 20:53:04]   .. copied 16860 files (10,565.5 MB) elapsed 955s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221012-WA0012.webp
+[2026-12-17 20:53:05]   .. copied 16880 files (10,566.7 MB) elapsed 956s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210903-WA0038.webp
+[2026-12-17 20:53:06]   .. copied 16900 files (10,568.2 MB) elapsed 956s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200921-WA0091.webp
+[2026-12-17 20:53:06]   .. copied 16920 files (10,569.5 MB) elapsed 957s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201002-WA0009.webp
+[2026-12-17 20:53:07]   .. copied 16940 files (10,570.2 MB) elapsed 958s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230920-WA0008.webp
+[2026-12-17 20:53:08]   .. copied 16960 files (10,572.5 MB) elapsed 959s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221115-WA0012.webp
+[2026-12-17 20:53:09]   .. copied 16980 files (10,574.3 MB) elapsed 959s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201031-WA0033.webp
+[2026-12-17 20:53:09]   .. copied 17000 files (10,575.7 MB) elapsed 960s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230717-WA0023.webp
+[2026-12-17 20:53:10]   .. copied 17020 files (10,577.3 MB) elapsed 961s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221207-WA0005.webp
+[2026-12-17 20:53:11]   .. copied 17040 files (10,578.8 MB) elapsed 962s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210116-WA0001.webp
+[2026-12-17 20:53:12]   .. copied 17060 files (10,580.3 MB) elapsed 963s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211116-WA0000.webp
+[2026-12-17 20:53:12]   .. copied 17080 files (10,581.9 MB) elapsed 963s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20231031-WA0002.webp
+[2026-12-17 20:53:13]   .. copied 17100 files (10,583.0 MB) elapsed 964s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211025-WA0004.webp
+[2026-12-17 20:53:14]   .. copied 17120 files (10,584.4 MB) elapsed 965s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20211002-WA0013.webp
+[2026-12-17 20:53:15]   .. copied 17140 files (10,585.6 MB) elapsed 966s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20201119-WA0003.webp
+[2026-12-17 20:53:15]   .. copied 17160 files (10,586.3 MB) elapsed 966s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200911-WA0035.webp
+[2026-12-17 20:53:16]   .. copied 17180 files (10,587.8 MB) elapsed 967s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220128-WA0001.webp
+[2026-12-17 20:53:17]   .. copied 17200 files (10,589.5 MB) elapsed 968s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20221012-WA0017.webp
+[2026-12-17 20:53:18]   .. copied 17220 files (10,590.0 MB) elapsed 969s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220607-WA0003.webp
+[2026-12-17 20:53:19]   .. copied 17240 files (10,591.8 MB) elapsed 970s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200919-WA0031.webp
+[2026-12-17 20:53:19]   .. copied 17260 files (10,593.6 MB) elapsed 970s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20230526-WA0005.webp
+[2026-12-17 20:53:20]   .. copied 17280 files (10,595.3 MB) elapsed 971s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200927-WA0077.webp
+[2026-12-17 20:53:21]   .. copied 17300 files (10,596.4 MB) elapsed 972s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200915-WA0013.webp
+[2026-12-17 20:53:22]   .. copied 17320 files (10,597.5 MB) elapsed 973s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20200917-WA0042.webp
+[2026-12-17 20:53:22]   .. copied 17340 files (10,598.6 MB) elapsed 973s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20220703-WA0000.webp
+[2026-12-17 20:53:23]   .. copied 17360 files (10,600.5 MB) elapsed 974s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210523-WA0000.webp
+[2026-12-17 20:53:24]   .. copied 17380 files (10,601.0 MB) elapsed 975s, last: Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers\STK-20210212-WA0009.webp
+[2026-12-17 20:53:24]   scanned Android\media\com.whatsapp\WhatsApp\Media\WhatsApp Stickers            items= 4123 toCopy=4122
+[2026-12-17 20:53:24]   scanned Android\media\com.whatsapp\WhatsApp\Media                              items=   20 toCopy=0
+[2026-12-17 20:53:24]   scanned Android\media\com.whatsapp\WhatsApp                                    items=    7 toCopy=0
+[2026-12-17 20:53:24]   scanned Android\media\com.whatsapp                                             items=    1 toCopy=0
+[2026-12-17 20:53:24]   scanned Android\media\com.samsung.android.kmxservice                           items=    0 toCopy=0
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Calm                 items=    1 toCopy=1
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Treasure             items=    1 toCopy=1
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Tennis               items=    1 toCopy=1
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Whistle              items=    1 toCopy=1
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Shrink_ray           items=    1 toCopy=1
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Tones                items=    1 toCopy=1
+[2026-12-17 20:53:24]   scanned Android\media\com.google.android.gm\Notifications\Music_box            items=    1 toCopy=1
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm\Notifications\Sweet                items=    1 toCopy=1
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm\Notifications\Nudge                items=    1 toCopy=1
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm\Notifications\Welcome              items=    1 toCopy=1
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm\Notifications\Piggyback            items=    1 toCopy=1
+[2026-12-17 20:53:25]   .. copied 17400 files (10,602.0 MB) elapsed 976s, last: Android\media\com.google.android.gm\Notifications\Snap\Snappy.ogg
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm\Notifications\Snap                 items=    1 toCopy=1
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm\Notifications                      items=   12 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\com.google.android.gm                                    items=    1 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\com.sec.android.gallery3d                                items=    0 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\com.boc.bocsoft.bocmbovsa.buss                           items=    0 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\com.oceanwing.soundcore                                  items=    0 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\org.telegram.messenger\Telegram\Telegram Video           items=    0 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\org.telegram.messenger\Telegram\Telegram Images          items=    0 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\org.telegram.messenger\Telegram                          items=    2 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\org.telegram.messenger                                   items=    1 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media\com.instagram.android                                    items=    0 toCopy=0
+[2026-12-17 20:53:25]   scanned Android\media                                                          items=    8 toCopy=0
+[2026-12-17 20:53:25]   scanned Android                                                                items=    4 toCopy=0
+[2026-12-17 20:53:25]   scanned Voice Recorder                                                         items=    9 toCopy=9
+[2026-12-17 20:53:25]   scanned Saved Searches                                                         items=    0 toCopy=0
+[2026-12-17 20:53:26]   .. copied 17420 files (10,619.0 MB) elapsed 977s, last: Music\Voice Recorder\Voice 003.m4a
+[2026-12-17 20:53:26]   scanned Music\Voice Recorder                                                   items=   11 toCopy=11
+[2026-12-17 20:53:27]   scanned Music\Samsung                                                          items=    1 toCopy=1
+[2026-12-17 20:53:27]   scanned Music                                                                  items=    4 toCopy=1
+[2026-12-17 20:53:27]   scanned Documents                                                              items=    7 toCopy=0
+[2026-12-17 20:53:27]   scanned Podcasts                                                               items=    0 toCopy=0
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?\02_e┌iso?eA\02_epiU items=    4 toCopy=4
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?\02_e┌iso?eA\01_o・u{iU items=    4 toCopy=4
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?\02_e┌iso?eA items=    2 toCopy=0
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?\01_e￣abAmA≫\02_epiU items=    4 toCopy=4
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?\01_e￣abAmA≫\01_o・u{iU items=    4 toCopy=4
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?\01_e￣abAmA≫ items=    2 toCopy=0
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m\03_Javaeμu?     items=    2 toCopy=0
+[2026-12-17 20:53:27]   scanned 0323fa7f7c8c94c1208d21c7873b6c75_4459500545688984854_m                 items=    1 toCopy=0
+[2026-12-17 20:53:28]   scanned Samsung\Music                                                          items=    1 toCopy=1
+[2026-12-17 20:53:28]   scanned Samsung                                                                items=    1 toCopy=0
+[2026-12-17 20:53:28]   .. copied 17440 files (10,646.0 MB) elapsed 979s, last: DCIM\Screenshots\Screenshot_20221026-200223_BCA mobile.jpg
+[2026-12-17 20:53:30]   .. copied 17460 files (10,657.7 MB) elapsed 980s, last: DCIM\Screenshots\Screenshot_20201107-170856_Genshin Impact.jpg
+[2026-12-17 20:53:31]   .. copied 17480 files (10,668.0 MB) elapsed 982s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-57-57-00.png
+[2026-12-17 20:53:32]   .. copied 17500 files (10,677.8 MB) elapsed 983s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-52-42-45.png
+[2026-12-17 20:53:33]   .. copied 17520 files (10,687.9 MB) elapsed 984s, last: DCIM\Screenshots\Screenshot_20210630-153827_Gallery.jpg
+[2026-12-17 20:53:34]   .. copied 17540 files (10,697.4 MB) elapsed 985s, last: DCIM\Screenshots\Screenshot_20240227_213917_WhatsApp.jpg
+[2026-12-17 20:53:35]   .. copied 17560 files (10,707.2 MB) elapsed 986s, last: DCIM\Screenshots\Screenshot_2020-02-04-15-00-20-27.png
+[2026-12-17 20:53:36]   .. copied 17580 files (10,717.8 MB) elapsed 987s, last: DCIM\Screenshots\Screenshot_20230622_195601_Clash of Clans.jpg
+[2026-12-17 20:53:37]   .. copied 17600 files (10,728.2 MB) elapsed 988s, last: DCIM\Screenshots\Screenshot_2019-07-24-06-36-55-95.png
+[2026-12-17 20:53:38]   .. copied 17620 files (10,737.8 MB) elapsed 989s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-09-57-51.png
+[2026-12-17 20:53:39]   .. copied 17640 files (10,748.0 MB) elapsed 990s, last: DCIM\Screenshots\Screenshot_20231230_060207_Chrome.jpg
+[2026-12-17 20:53:40]   .. copied 17660 files (10,758.5 MB) elapsed 991s, last: DCIM\Screenshots\Screenshot_20201207-201028_Genshin Impact.jpg
+[2026-12-17 20:53:41]   .. copied 17680 files (10,770.6 MB) elapsed 992s, last: DCIM\Screenshots\Screenshot_20220121-181021_Messages.jpg
+[2026-12-17 20:53:42]   .. copied 17700 files (10,779.5 MB) elapsed 993s, last: DCIM\Screenshots\Screenshot_2019-08-29-11-02-08-35.png
+[2026-12-17 20:53:44]   .. copied 17720 files (10,790.9 MB) elapsed 994s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-15-11-26.png
+[2026-12-17 20:53:45]   .. copied 17740 files (10,801.1 MB) elapsed 996s, last: DCIM\Screenshots\Screenshot_20230210_013804_Chrome.jpg
+[2026-12-17 20:53:46]   .. copied 17760 files (10,810.8 MB) elapsed 997s, last: DCIM\Screenshots\Screenshot_20210420-112344_LINE.jpg
+[2026-12-17 20:53:47]   .. copied 17780 files (10,820.5 MB) elapsed 998s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-10-31-83.png
+[2026-12-17 20:53:48]   .. copied 17800 files (10,831.3 MB) elapsed 999s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-45-57-39.png
+[2026-12-17 20:53:49]   .. copied 17820 files (10,842.4 MB) elapsed 1,000s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-45-13-81.png
+[2026-12-17 20:53:50]   .. copied 17840 files (10,853.2 MB) elapsed 1,001s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-08-37-96.png
+[2026-12-17 20:53:51]   .. copied 17860 files (10,864.9 MB) elapsed 1,002s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-15-34-91.png
+[2026-12-17 20:53:52]   .. copied 17880 files (10,876.0 MB) elapsed 1,003s, last: DCIM\Screenshots\Screenshot_20220822-165305_Telegram.jpg
+[2026-12-17 20:53:54]   .. copied 17900 files (10,887.7 MB) elapsed 1,004s, last: DCIM\Screenshots\Screenshot_2020-08-23-19-44-25-79.png
+[2026-12-17 20:53:55]   .. copied 17920 files (10,898.2 MB) elapsed 1,006s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-36-50-13.png
+[2026-12-17 20:53:56]   .. copied 17940 files (10,910.7 MB) elapsed 1,007s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-48-25-72.png
+[2026-12-17 20:53:57]   .. copied 17960 files (10,921.6 MB) elapsed 1,008s, last: DCIM\Screenshots\Screenshot_2020-06-16-09-17-19-72.png
+[2026-12-17 20:53:58]   .. copied 17980 files (10,934.0 MB) elapsed 1,009s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-54-08-12.png
+[2026-12-17 20:53:59]   .. copied 18000 files (10,942.1 MB) elapsed 1,010s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-01-48-13.png
+[2026-12-17 20:54:00]   .. copied 18020 files (10,954.5 MB) elapsed 1,011s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-50-31-17.png
+[2026-12-17 20:54:01]   .. copied 18040 files (10,964.6 MB) elapsed 1,012s, last: DCIM\Screenshots\Screenshot_20221202-131028_Zoom.jpg
+[2026-12-17 20:54:02]   .. copied 18060 files (10,976.2 MB) elapsed 1,013s, last: DCIM\Screenshots\Screenshot_20201016-155128_Google.jpg
+[2026-12-17 20:54:04]   .. copied 18080 files (10,986.4 MB) elapsed 1,014s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-56-01-75.png
+[2026-12-17 20:54:05]   .. copied 18100 files (10,996.4 MB) elapsed 1,016s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-50-07-25.png
+[2026-12-17 20:54:06]   .. copied 18120 files (11,007.6 MB) elapsed 1,017s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-43-04-90.png
+[2026-12-17 20:54:07]   .. copied 18140 files (11,017.7 MB) elapsed 1,018s, last: DCIM\Screenshots\Screenshot_20211212-110554_Chrome.jpg
+[2026-12-17 20:54:08]   .. copied 18160 files (11,027.5 MB) elapsed 1,019s, last: DCIM\Screenshots\Screenshot_2019-11-16-04-49-50-16.png
+[2026-12-17 20:54:09]   .. copied 18180 files (11,037.0 MB) elapsed 1,020s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-37-07-04.png
+[2026-12-17 20:54:10]   .. copied 18200 files (11,045.4 MB) elapsed 1,021s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-55-41-63.png
+[2026-12-17 20:54:11]   .. copied 18220 files (11,053.9 MB) elapsed 1,022s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-46-04-95.png
+[2026-12-17 20:54:12]   .. copied 18240 files (11,065.5 MB) elapsed 1,023s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-45-51-34.png
+[2026-12-17 20:54:13]   .. copied 18260 files (11,075.2 MB) elapsed 1,024s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-37-23-50.png
+[2026-12-17 20:54:14]   .. copied 18280 files (11,085.7 MB) elapsed 1,025s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-42-55-27.png
+[2026-12-17 20:54:15]   .. copied 18300 files (11,097.5 MB) elapsed 1,026s, last: DCIM\Screenshots\Screenshot_20240524_103613_Gmail.jpg
+[2026-12-17 20:54:16]   .. copied 18320 files (11,107.9 MB) elapsed 1,027s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-11-11-57.png
+[2026-12-17 20:54:17]   .. copied 18340 files (11,117.9 MB) elapsed 1,028s, last: DCIM\Screenshots\Screenshot_2019-10-16-06-55-27-25.png
+[2026-12-17 20:54:18]   .. copied 18360 files (11,129.3 MB) elapsed 1,029s, last: DCIM\Screenshots\Screenshot_2019-09-08-13-09-36-53.png
+[2026-12-17 20:54:19]   .. copied 18380 files (11,139.9 MB) elapsed 1,030s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-39-21-61.png
+[2026-12-17 20:54:20]   .. copied 18400 files (11,148.2 MB) elapsed 1,031s, last: DCIM\Screenshots\Screenshot_20201216-214055_Twitter.jpg
+[2026-12-17 20:54:21]   .. copied 18420 files (11,157.3 MB) elapsed 1,032s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-48-48-78.png
+[2026-12-17 20:54:22]   .. copied 18440 files (11,168.0 MB) elapsed 1,033s, last: DCIM\Screenshots\Screenshot_2020-01-10-09-06-01-75.png
+[2026-12-17 20:54:23]   .. copied 18460 files (11,180.3 MB) elapsed 1,034s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-48-28-36.png
+[2026-12-17 20:54:24]   .. copied 18480 files (11,189.8 MB) elapsed 1,035s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-59-14-71.png
+[2026-12-17 20:54:25]   .. copied 18500 files (11,200.0 MB) elapsed 1,036s, last: DCIM\Screenshots\IMG_20200530_140456.jpg
+[2026-12-17 20:54:26]   .. copied 18520 files (11,210.9 MB) elapsed 1,036s, last: DCIM\Screenshots\Screenshot_20200916-102438_Chrome.jpg
+[2026-12-17 20:54:27]   .. copied 18540 files (11,222.4 MB) elapsed 1,038s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-39-03-16.png
+[2026-12-17 20:54:28]   .. copied 18560 files (11,233.1 MB) elapsed 1,039s, last: DCIM\Screenshots\Screenshot_2019-07-20-18-01-19-77.png
+[2026-12-17 20:54:29]   .. copied 18580 files (11,242.5 MB) elapsed 1,039s, last: DCIM\Screenshots\Screenshot_20220528-194443_YouTube.jpg
+[2026-12-17 20:54:30]   .. copied 18600 files (11,252.0 MB) elapsed 1,040s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-52-44-54.png
+[2026-12-17 20:54:31]   .. copied 18620 files (11,262.3 MB) elapsed 1,041s, last: DCIM\Screenshots\Screenshot_2020-05-31-13-58-37-09.png
+[2026-12-17 20:54:31]   .. copied 18640 files (11,271.5 MB) elapsed 1,042s, last: DCIM\Screenshots\Screenshot_2019-09-08-12-44-33-01.png
+[2026-12-17 20:54:32]   .. copied 18660 files (11,282.2 MB) elapsed 1,043s, last: DCIM\Screenshots\Screenshot_20260109_175351_Discord.jpg
+[2026-12-17 20:54:33]   .. copied 18680 files (11,292.1 MB) elapsed 1,044s, last: DCIM\Screenshots\Screenshot_20240605_150339_Chrome.jpg
+[2026-12-17 20:54:34]   .. copied 18700 files (11,301.4 MB) elapsed 1,045s, last: DCIM\Screenshots\Screenshot_20251002_192707_Zoom.jpg
+[2026-12-17 20:54:35]   scanned DCIM\Screenshots                                                       items= 1265 toCopy=1265
+[2026-12-17 20:54:35]   scanned DCIM\Screen recordings                                                 items=    0 toCopy=0
+[2026-12-17 20:54:35]   scanned DCIM\LINE                                                              items=   11 toCopy=11
+[2026-12-17 20:54:36]   .. copied 18720 files (11,324.6 MB) elapsed 1,047s, last: DCIM\PhotoScan\1633409560448-5905b746-a84f-4eb9-b1c5-b4eea88350db.jpg
+[2026-12-17 20:54:39]   .. copied 18740 files (11,412.8 MB) elapsed 1,050s, last: DCIM\PhotoScan\1623164696601-bd9f3efd-dd45-4ca6-b370-4c8a458f91ce.jpg
+[2026-12-17 20:54:42]   .. copied 18760 files (11,507.1 MB) elapsed 1,053s, last: DCIM\PhotoScan\1650531980020-77cf0099-8aac-4c2e-aa30-0aaa15f80fc9.jpg
+[2026-12-17 20:54:42]   scanned DCIM\PhotoScan                                                         items=   44 toCopy=44
+[2026-12-17 20:54:42]   scanned DCIM\Photo Editor                                                      items=    1 toCopy=1
+[2026-12-17 20:54:47]   .. copied 18780 files (11,611.7 MB) elapsed 1,058s, last: DCIM\Camera\20260402_104909.jpg
+[2026-12-17 20:54:50]   .. copied 18800 files (11,699.6 MB) elapsed 1,061s, last: DCIM\Camera\20250214_143549.jpg
+[2026-12-17 20:54:53]   .. copied 18820 files (11,780.4 MB) elapsed 1,064s, last: DCIM\Camera\20250719_112402.jpg
+[2026-12-17 20:54:57]   .. copied 18840 files (11,881.5 MB) elapsed 1,068s, last: DCIM\Camera\20250117_085030.jpg
+[2026-12-17 20:54:59]   .. copied 18860 files (11,950.5 MB) elapsed 1,070s, last: DCIM\Camera\20240620_162019.jpg
+[2026-12-17 20:55:03]   .. copied 18880 files (12,059.5 MB) elapsed 1,074s, last: DCIM\Camera\IMG20200808153926.jpg
+[2026-12-17 20:55:06]   .. copied 18900 files (12,118.6 MB) elapsed 1,077s, last: DCIM\Camera\20231121_204938.jpg
+[2026-12-17 20:55:09]   .. copied 18920 files (12,216.4 MB) elapsed 1,080s, last: DCIM\Camera\20230116_125236.jpg
+[2026-12-17 20:55:12]   .. copied 18940 files (12,300.4 MB) elapsed 1,083s, last: DCIM\Camera\20200925_071411.jpg
+[2026-12-17 20:55:16]   .. copied 18960 files (12,397.6 MB) elapsed 1,087s, last: DCIM\Camera\20240113_215220.jpg
+[2026-12-17 20:55:19]   .. copied 18980 files (12,499.7 MB) elapsed 1,090s, last: DCIM\Camera\20240829_202518.jpg
+[2026-12-17 20:55:22]   .. copied 19000 files (12,567.2 MB) elapsed 1,093s, last: DCIM\Camera\20240627_160525.jpg
+[2026-12-17 20:55:25]   .. copied 19020 files (12,656.6 MB) elapsed 1,096s, last: DCIM\Camera\20240328_151352.jpg
+[2026-12-17 20:55:28]   .. copied 19040 files (12,736.4 MB) elapsed 1,099s, last: DCIM\Camera\20231005_210705.jpg
+[2026-12-17 20:55:32]   .. copied 19060 files (12,828.9 MB) elapsed 1,102s, last: DCIM\Camera\20260312_192958.jpg
+[2026-12-17 20:55:35]   .. copied 19080 files (12,909.3 MB) elapsed 1,105s, last: DCIM\Camera\20230818_102225.jpg
+[2026-12-17 20:55:37]   .. copied 19100 files (12,978.6 MB) elapsed 1,108s, last: DCIM\Camera\20240406_121213.jpg
+[2026-12-17 20:55:41]   .. copied 19120 files (13,078.6 MB) elapsed 1,112s, last: DCIM\Camera\20210717_110916.jpg
+[2026-12-17 20:55:44]   .. copied 19140 files (13,151.1 MB) elapsed 1,115s, last: DCIM\Camera\20230818_101818.jpg
+[2026-12-17 20:55:47]   .. copied 19160 files (13,248.0 MB) elapsed 1,118s, last: DCIM\Camera\20201222_220352.jpg

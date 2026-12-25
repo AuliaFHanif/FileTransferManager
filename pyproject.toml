@@ -1,0 +1,36 @@
+[project]
+name = "phonebridge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aulia Farhan Hanif", email = "fhanif180902@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "comtypes>=1.5.0",
+    "pillow>=13.0.0",
+    "pillow-heif>=1.9.0",
+    "pyside6>=6.12.1",
+    "pywin32>=312",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-qt",
+    "pyinstaller",
+]
+
+[project.scripts]
+phonebridge = "phonebridge:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+markers = [
+    "phone: requires connected real phone",
+    "model: requires the local VLM (llama-server.exe + qwen3vl-4b model) and a GPU with free VRAM",
+]

@@ -1,0 +1,5 @@
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+C:\Users\fhani\AppData\Local\hermes\installs\242d7840083b1200\environments\9ea9090520e44e34899e494d35564b43\venv\Lib\site-packages\huggingface_hub\cli\download.py:158: UserWarning: Ignoring `--include` since filenames have been explicitly set.
+  warnings.warn("Ignoring `--include` since filenames have been explicitly set.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+DONE rc=127

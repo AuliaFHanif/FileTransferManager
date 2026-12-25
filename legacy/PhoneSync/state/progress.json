@@ -1,0 +1,28 @@
+{
+    "pid":  34544,
+    "started":  "2026-12-18T00:50:31",
+    "updated":  "2026-12-18T00:51:02",
+    "elapsed":  33,
+    "phase":  "done",
+    "device":  "A34 milik Farhan",
+    "dryrun":  false,
+    "folders":  589,
+    "wanted":  21232,
+    "needed":  2,
+    "neededBytes":  13356295,
+    "planned":  2,
+    "plannedBytes":  13356295,
+    "done":  2,
+    "doneBytes":  13356295,
+    "failed":  0,
+    "copied":  2,
+    "copiedBytes":  13356295,
+    "deferred":  0,
+    "present":  21130,
+    "dups":  102,
+    "current":  "Android\\media\\com.whatsapp\\WhatsApp\\Media\\WhatsApp Documents\\120_PELAPORAN PENGGUNAAN ANGGARAN KEUANGAN_DESA DILEM(1).pdf",
+    "spark":  [
+
+              ],
+    "event":  "--- copying 2 files (0.01 GB) ..."
+}

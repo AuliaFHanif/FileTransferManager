@@ -1,0 +1,18 @@
+P3 phone→PC: name='Lembar Pengesahan 2-1.pdf' size=50905 seconds=0.781
+P3 timing: {'wpd_upload_s': 0.156, 'first_relist_s': None, 'verified_s': 0.391, 'relist_count': 0, 'last_observed_size': -1, 'outcome': 'verified'}
+P3 PC→phone: name=phonebridge_p3_aa5696.txt size=19 seconds=0.485
+P3 delete: name=phonebridge_p3_aa5696.txt remaining=0 seconds=24.828
+P3 cleanup: verified deleted
+P3 cleanup delete attempt: not_found: Download\phonebridge_p3_aa5696.txt
+P3 final cleanup: exact_name=phonebridge_p3_aa5696.txt remaining=[]
+.WPD roundtrip: size=0 upload_s=0.484 download_s=14.578 sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 timing={'wpd_upload_s': 0.172, 'first_relist_s': None, 'verified_s': 0.39, 'relist_count': 0, 'last_observed_size': -1, 'outcome': 'verified'}
+WPD existing-target conflict: target_exists one object retained
+WPD roundtrip: size=55 upload_s=0.453 download_s=14.765 sha256=c82d909a48986d0b95cb2be3488dddb4c98bf648ad36ec68e5f905c616e30caf timing={'wpd_upload_s': 0.141, 'first_relist_s': None, 'verified_s': 0.375, 'relist_count': 0, 'last_observed_size': -1, 'outcome': 'verified'}
+WPD roundtrip: size=1048576 upload_s=0.532 download_s=14.297 sha256=33f6f7027d288870b0a4b5a1dbb51fc305a2db8556cddfa27bda6473f550b97c timing={'wpd_upload_s': 0.203, 'first_relist_s': None, 'verified_s': 0.438, 'relist_count': 0, 'last_observed_size': -1, 'outcome': 'verified'}
+WPD roundtrip: size=10485760 upload_s=0.750 download_s=14.719 sha256=fef9b326bf1080dea10f2a28ac46b07158a61c6a7668cbb6ea0c1d2e3ff1872a timing={'wpd_upload_s': 0.437, 'first_relist_s': None, 'verified_s': 0.656, 'relist_count': 0, 'last_observed_size': -1, 'outcome': 'verified'}
+WPD cleanup: name=phonebridge_wpd_9de247cb_0.bin remaining=[]
+WPD cleanup: name=phonebridge_wpd_d12e10e5_1.bin remaining=[]
+WPD cleanup: name=phonebridge_wpd_14491e31_2.bin remaining=[]
+WPD cleanup: name=phonebridge_wpd_d27bed67_3.bin remaining=[]
+.
+2 passed, 2 deselected in 165.43s (0:02:45)

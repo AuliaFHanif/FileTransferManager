@@ -1,0 +1,2754 @@
+{
+  "meta": {
+    "stage": "T0",
+    "model_name": "qwen3vl-4b",
+    "model_dir": "C:\\models\\vision\\qwen3vl-4b",
+    "server": "C:\\Users\\fhani\\llama-cuda\\llama-server.exe",
+    "px": 768,
+    "prompt_version": 1,
+    "max_tokens": 220,
+    "temperature": 0,
+    "timeout_s": 120.0,
+    "port": 8092,
+    "samples": 60,
+    "started_utc": "2026-12-24T17:45:26+00:00",
+    "server_args": [
+      "C:/Users/fhani/llama-cuda/llama-server.exe",
+      "-m",
+      "C:/models/vision/qwen3vl-4b\\model.gguf",
+      "--mmproj",
+      "C:/models/vision/qwen3vl-4b\\mmproj.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8092",
+      "-ngl",
+      "99",
+      "-c",
+      "4096",
+      "--no-webui"
+    ],
+    "server_log": "C:\\Users\\fhani\\AppData\\Local\\hermes\\cache\\scratch\\t0\\logs\\qwen3vl-4b_768.log",
+    "think_kwargs": {
+      "enable_thinking": false
+    },
+    "preview_build_s": 3.99,
+    "vram_before_load_mib": 1806.0,
+    "finished_utc": "2026-12-24T17:46:45+00:00"
+  },
+  "status": "completed",
+  "rows": [
+    {
+      "index": 0,
+      "sample_file": "00_KTP Farhan 1.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Documents/Sent/KTP Farhan 1.jpg",
+      "label_group": "documents_papers",
+      "note": "ID card (KTP), Indonesian",
+      "preview_px": [
+        768,
+        492
+      ],
+      "preview_bytes": 99633,
+      "http_status": 200,
+      "wall_ms": 1228,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"id\",\n    \"ktp\",\n    \"indonesia\"\n  ],\n  \"caption\": \"Indonesian ID card with photo and personal details\",\n  \"contains_text\": true,\n  \"text_kind\": \"id\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 72,
+          "prompt_tokens": 590,
+          "total_tokens": 662,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "id",
+        "ktp",
+        "indonesia"
+      ],
+      "caption": "Indonesian ID card with photo and personal details",
+      "contains_text": true,
+      "text_kind": "id",
+      "confidence": 0.98
+    },
+    {
+      "index": 1,
+      "sample_file": "01_もし1000万円当ったら.jpg",
+      "rel": "DCIM/PhotoScan/もし1000万円当ったら.jpg",
+      "label_group": "documents_papers",
+      "note": "Japanese document photo",
+      "preview_px": [
+        768,
+        543
+      ],
+      "preview_bytes": 77182,
+      "http_status": 200,
+      "wall_ms": 1170,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"handwriting\",\n    \"journal\",\n    \"reflection\"\n  ],\n  \"caption\": \"Handwritten Japanese text on lined paper.\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 638,
+          "total_tokens": 707,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "journal",
+        "reflection"
+      ],
+      "caption": "Handwritten Japanese text on lined paper.",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 2,
+      "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+      "rel": "DCIM/PhotoScan/1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+      "label_group": "documents_papers",
+      "note": "PhotoScan scan/photo of paper",
+      "preview_px": [
+        512,
+        768
+      ],
+      "preview_bytes": 122075,
+      "http_status": 200,
+      "wall_ms": 1165,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"handwriting\",\n    \"notes\",\n    \"study\"\n  ],\n  \"caption\": \"Handwritten notes on feminism and history\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 614,
+          "total_tokens": 683,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "notes",
+        "study"
+      ],
+      "caption": "Handwritten notes on feminism and history",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 3,
+      "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+      "rel": "DCIM/PhotoScan/1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+      "label_group": "documents_papers",
+      "note": "PhotoScan scan/photo of paper",
+      "preview_px": [
+        512,
+        768
+      ],
+      "preview_bytes": 46093,
+      "http_status": 200,
+      "wall_ms": 1155,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"handwriting\",\n    \"Japanese\",\n    \"notebook\"\n  ],\n  \"caption\": \"Japanese handwritten note on lined paper\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 614,
+          "total_tokens": 683,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "japanese",
+        "notebook"
+      ],
+      "caption": "Japanese handwritten note on lined paper",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 4,
+      "sample_file": "04_IMG_7766.HEIC",
+      "rel": "Download/IMG_7766.HEIC",
+      "label_group": "heic",
+      "note": "HEIC",
+      "preview_px": [
+        768,
+        576
+      ],
+      "preview_bytes": 187400,
+      "http_status": 200,
+      "wall_ms": 1103,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"group\", \"beach\", \"trees\"],\n  \"caption\": \"Group photo on sandy beach under large trees.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 63,
+          "prompt_tokens": 662,
+          "total_tokens": 725,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "group",
+        "beach",
+        "trees"
+      ],
+      "caption": "Group photo on sandy beach under large trees.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 5,
+      "sample_file": "05_IMG_7768.HEIC",
+      "rel": "Download/IMG_7768.HEIC",
+      "label_group": "heic",
+      "note": "HEIC",
+      "preview_px": [
+        768,
+        576
+      ],
+      "preview_bytes": 188454,
+      "http_status": 200,
+      "wall_ms": 1103,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"group\", \"beach\", \"trees\"],\n  \"caption\": \"Group photo on sandy beach under large trees.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 63,
+          "prompt_tokens": 662,
+          "total_tokens": 725,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "group",
+        "beach",
+        "trees"
+      ],
+      "caption": "Group photo on sandy beach under large trees.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 6,
+      "sample_file": "06_20201022_194315.jpg",
+      "rel": "DCIM/Camera/20201022_194315.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 42079,
+      "http_status": 200,
+      "wall_ms": 1107,
+      "raw": "{\n  \"category\": \"pets\",\n  \"tags\": [\"kittens\", \"cute\", \"nest\"],\n  \"caption\": \"Two tiny kittens snuggled together in a cozy box.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 566,
+          "total_tokens": 634,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "pets",
+      "category_raw": "pets",
+      "tags": [
+        "kittens",
+        "cute",
+        "nest"
+      ],
+      "caption": "Two tiny kittens snuggled together in a cozy box.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 7,
+      "sample_file": "07_20220119_060531.jpg",
+      "rel": "DCIM/Camera/20220119_060531.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        768,
+        576
+      ],
+      "preview_bytes": 31967,
+      "http_status": 200,
+      "wall_ms": 1158,
+      "raw": "{\n  \"category\": \"nature\",\n  \"tags\": [\"mountains\", \"sky\", \"clouds\"],\n  \"caption\": \"Dramatic sky above dark mountain range at twilight.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 66,
+          "prompt_tokens": 662,
+          "total_tokens": 728,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "nature",
+      "category_raw": "nature",
+      "tags": [
+        "mountains",
+        "sky",
+        "clouds"
+      ],
+      "caption": "Dramatic sky above dark mountain range at twilight.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 8,
+      "sample_file": "08_20230513_204553.jpg",
+      "rel": "DCIM/Camera/20230513_204553.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 94648,
+      "http_status": 200,
+      "wall_ms": 1160,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"game\",\n    \"character\",\n    \"menu\"\n  ],\n  \"caption\": \"Game character selection screen with multiple anime-style avatars.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 72,
+          "prompt_tokens": 566,
+          "total_tokens": 638,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "game",
+        "character",
+        "menu"
+      ],
+      "caption": "Game character selection screen with multiple anime-style avatars.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 9,
+      "sample_file": "09_20240419_091842.jpg",
+      "rel": "DCIM/Camera/20240419_091842.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 75427,
+      "http_status": 200,
+      "wall_ms": 1145,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"product\",\n    \"package\",\n    \"warranty\"\n  ],\n  \"caption\": \"Anker wireless earbud product packaging with warranty card.\",\n  \"contains_text\": true,\n  \"text_kind\": \"document\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 71,
+          "prompt_tokens": 566,
+          "total_tokens": 637,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "product",
+        "package",
+        "warranty"
+      ],
+      "caption": "Anker wireless earbud product packaging with warranty card.",
+      "contains_text": true,
+      "text_kind": "document",
+      "confidence": 0.98
+    },
+    {
+      "index": 10,
+      "sample_file": "10_20240923_135437.jpg",
+      "rel": "DCIM/Camera/20240923_135437.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 60643,
+      "http_status": 200,
+      "wall_ms": 1084,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"presentation\", \"language\", \"education\"],\n  \"caption\": \"Screenshot of a language lesson on Japanese grammar patterns.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "presentation",
+        "language",
+        "education"
+      ],
+      "caption": "Screenshot of a language lesson on Japanese grammar patterns.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 11,
+      "sample_file": "11_20250716_102243.jpg",
+      "rel": "DCIM/Camera/20250716_102243.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 65260,
+      "http_status": 200,
+      "wall_ms": 1166,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"tv\", \"speakers\", \"digital\", \"art\"],\n  \"caption\": \"Stack of glowing TVs and speakers in a digital art setup.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 71,
+          "prompt_tokens": 566,
+          "total_tokens": 637,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "tv",
+        "speakers",
+        "digital",
+        "art"
+      ],
+      "caption": "Stack of glowing TVs and speakers in a digital art setup.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.95
+    },
+    {
+      "index": 12,
+      "sample_file": "12_20251110_204040.jpg",
+      "rel": "DCIM/Camera/20251110_204040.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 57902,
+      "http_status": 200,
+      "wall_ms": 1119,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"japanese\",\n    \"study\",\n    \"pdf\"\n  ],\n  \"caption\": \"Screenshot of Japanese language study material\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 566,
+          "total_tokens": 635,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "japanese",
+        "study",
+        "pdf"
+      ],
+      "caption": "Screenshot of Japanese language study material",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 13,
+      "sample_file": "13_IMG20191224115752.jpg",
+      "rel": "DCIM/Camera/IMG20191224115752.jpg",
+      "label_group": "camera_photo",
+      "note": "",
+      "preview_px": [
+        576,
+        768
+      ],
+      "preview_bytes": 98067,
+      "http_status": 200,
+      "wall_ms": 1185,
+      "raw": "{\n  \"category\": \"travel\",\n  \"tags\": [\"mosque\", \"prayer\", \"architecture\"],\n  \"caption\": \"Inside a mosque with worshippers praying under a large chandelier.\",\n  \"contains_text\": true,\n  \"text_kind\": \"sign\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 662,
+          "total_tokens": 730,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "travel",
+      "category_raw": "travel",
+      "tags": [
+        "mosque",
+        "prayer",
+        "architecture"
+      ],
+      "caption": "Inside a mosque with worshippers praying under a large chandelier.",
+      "contains_text": true,
+      "text_kind": "sign",
+      "confidence": 0.95
+    },
+    {
+      "index": 14,
+      "sample_file": "14_Screenshot_2019-09-08-12-38-04-04.png",
+      "rel": "DCIM/Screenshots/Screenshot_2019-09-08-12-38-04-04.png",
+      "label_group": "screenshots",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 65767,
+      "http_status": 200,
+      "wall_ms": 1220,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"manga\",\n    \"anime\",\n    \"chapter\"\n  ],\n  \"caption\": \"Manga app screen showing 'Boy Having Useless Skill MAPPING'.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 77,
+          "prompt_tokens": 566,
+          "total_tokens": 643,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "manga",
+        "anime",
+        "chapter"
+      ],
+      "caption": "Manga app screen showing 'Boy Having Useless Skill MAPPING'.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 15,
+      "sample_file": "15_Screenshot_2019-09-08-12-52-40-40.png",
+      "rel": "DCIM/Screenshots/Screenshot_2019-09-08-12-52-40-40.png",
+      "label_group": "screenshots",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 50062,
+      "http_status": 200,
+      "wall_ms": 1204,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"manga\",\n    \"chapter\",\n    \"digital\"\n  ],\n  \"caption\": \"Manga app screen showing 'Martial Legacy' with chapter list.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 76,
+          "prompt_tokens": 566,
+          "total_tokens": 642,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "manga",
+        "chapter",
+        "digital"
+      ],
+      "caption": "Manga app screen showing 'Martial Legacy' with chapter list.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 16,
+      "sample_file": "16_Screenshot_2019-09-08-13-10-52-87.png",
+      "rel": "DCIM/Screenshots/Screenshot_2019-09-08-13-10-52-87.png",
+      "label_group": "screenshots",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 60296,
+      "http_status": 200,
+      "wall_ms": 1225,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"manga\",\n    \"anime\",\n    \"chapter\"\n  ],\n  \"caption\": \"Manga app screen showing 'The Sorcerer King of Destruction'.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 76,
+          "prompt_tokens": 566,
+          "total_tokens": 642,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "manga",
+        "anime",
+        "chapter"
+      ],
+      "caption": "Manga app screen showing 'The Sorcerer King of Destruction'.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 17,
+      "sample_file": "17_Screenshot_2020-07-07-05-14-24-72.png",
+      "rel": "DCIM/Screenshots/Screenshot_2020-07-07-05-14-24-72.png",
+      "label_group": "screenshots",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 64849,
+      "http_status": 200,
+      "wall_ms": 1053,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"twitter\", \"tweet\", \"reply\"],\n  \"caption\": \"Twitter thread about Mexican stereotypes and censorship\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 63,
+          "prompt_tokens": 566,
+          "total_tokens": 629,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "twitter",
+        "tweet",
+        "reply"
+      ],
+      "caption": "Twitter thread about Mexican stereotypes and censorship",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 18,
+      "sample_file": "18_Screenshot_20220424-203037_WhatsApp.jpg",
+      "rel": "DCIM/Screenshots/Screenshot_20220424-203037_WhatsApp.jpg",
+      "label_group": "screenshots",
+      "note": "",
+      "preview_px": [
+        346,
+        768
+      ],
+      "preview_bytes": 72064,
+      "http_status": 200,
+      "wall_ms": 1083,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"chat\",\n    \"document\",\n    \"assignment\"\n  ],\n  \"caption\": \"WhatsApp chat about poster presentation assignments.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 68,
+          "prompt_tokens": 494,
+          "total_tokens": 562,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "chat",
+        "document",
+        "assignment"
+      ],
+      "caption": "WhatsApp chat about poster presentation assignments.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 19,
+      "sample_file": "19_Screenshot_20241124_223631_SEAGM.jpg",
+      "rel": "DCIM/Screenshots/Screenshot_20241124_223631_SEAGM.jpg",
+      "label_group": "screenshots",
+      "note": "",
+      "preview_px": [
+        354,
+        768
+      ],
+      "preview_bytes": 21872,
+      "http_status": 200,
+      "wall_ms": 1142,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"payment\",\n    \"digital\",\n    \"transaction\"\n  ],\n  \"caption\": \"Mobile payment confirmation screen with GoPay and BitCash details.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 73,
+          "prompt_tokens": 494,
+          "total_tokens": 567,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "payment",
+        "digital",
+        "transaction"
+      ],
+      "caption": "Mobile payment confirmation screen with GoPay and BitCash details.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 20,
+      "sample_file": "20_IMG-20210702-WA0004.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20210702-WA0004.jpg",
+      "label_group": "android_media",
+      "note": "",
+      "preview_px": [
+        576,
+        768
+      ],
+      "preview_bytes": 66608,
+      "http_status": 200,
+      "wall_ms": 1103,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"boy\", \"uniform\", \"smiling\"],\n  \"caption\": \"Smiling boy in scout uniform outdoors.\",\n  \"contains_text\": true,\n  \"text_kind\": \"sign\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 662,
+          "total_tokens": 724,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "boy",
+        "uniform",
+        "smiling"
+      ],
+      "caption": "Smiling boy in scout uniform outdoors.",
+      "contains_text": true,
+      "text_kind": "sign",
+      "confidence": 0.95
+    },
+    {
+      "index": 21,
+      "sample_file": "21_IMG-20221022-WA0004.jpeg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20221022-WA0004.jpeg",
+      "label_group": "android_media",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 35637,
+      "http_status": 200,
+      "wall_ms": 1092,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\"handwriting\", \"text\", \"repetition\"],\n  \"caption\": \"Handwritten text with repeated characters on paper\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "text",
+        "repetition"
+      ],
+      "caption": "Handwritten text with repeated characters on paper",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 22,
+      "sample_file": "22_IMG-20230604-WA0012.jpeg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20230604-WA0012.jpeg",
+      "label_group": "android_media",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 47178,
+      "http_status": 200,
+      "wall_ms": 1028,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"man\", \"restaurant\", \"phone\"],\n  \"caption\": \"Man sitting at table with phone and cup.\",\n  \"contains_text\": true,\n  \"text_kind\": \"receipt\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 566,
+          "total_tokens": 628,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "man",
+        "restaurant",
+        "phone"
+      ],
+      "caption": "Man sitting at table with phone and cup.",
+      "contains_text": true,
+      "text_kind": "receipt",
+      "confidence": 0.95
+    },
+    {
+      "index": 23,
+      "sample_file": "23_IMG-20230731-WA0010.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20230731-WA0010.jpg",
+      "label_group": "android_media",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 90975,
+      "http_status": 200,
+      "wall_ms": 1078,
+      "raw": "{\n  \"category\": \"vehicles\",\n  \"tags\": [\"car\", \"traffic\", \"stop\"],\n  \"caption\": \"Silver car stopped at red light in tree-lined street.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "vehicles",
+      "category_raw": "vehicles",
+      "tags": [
+        "car",
+        "traffic",
+        "stop"
+      ],
+      "caption": "Silver car stopped at red light in tree-lined street.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.95
+    },
+    {
+      "index": 24,
+      "sample_file": "24_IMG-20240106-WA0035.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20240106-WA0035.jpg",
+      "label_group": "android_media",
+      "note": "",
+      "preview_px": [
+        512,
+        768
+      ],
+      "preview_bytes": 110083,
+      "http_status": 200,
+      "wall_ms": 1101,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"group\", \"smile\", \"photo\"],\n  \"caption\": \"Group of friends smiling in black and white photo booth.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 66,
+          "prompt_tokens": 614,
+          "total_tokens": 680,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "group",
+        "smile",
+        "photo"
+      ],
+      "caption": "Group of friends smiling in black and white photo booth.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.95
+    },
+    {
+      "index": 25,
+      "sample_file": "25_IMG-20241115-WA0005.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20241115-WA0005.jpg",
+      "label_group": "android_media",
+      "note": "",
+      "preview_px": [
+        354,
+        768
+      ],
+      "preview_bytes": 43978,
+      "http_status": 200,
+      "wall_ms": 1083,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"transaction\", \"mobile\", \"payment\"],\n  \"caption\": \"Mobile app showing transaction history with GoPay and Spotify.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 66,
+          "prompt_tokens": 494,
+          "total_tokens": 560,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "transaction",
+        "mobile",
+        "payment"
+      ],
+      "caption": "Mobile app showing transaction history with GoPay and Spotify.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 26,
+      "sample_file": "26_asuka_kudo__mondaiji_tachi__minimalist_wallpaper_by_greenmapple17-d92ojrk.png",
+      "rel": "Pictures/Download/asuka_kudo__mondaiji_tachi__minimalist_wallpaper_by_greenmapple17-d92ojrk.png",
+      "label_group": "pictures_download",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 19907,
+      "http_status": 200,
+      "wall_ms": 1014,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"sword\", \"girl\"],\n  \"caption\": \"Anime girl holding sword in red dress.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 61,
+          "prompt_tokens": 566,
+          "total_tokens": 627,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "sword",
+        "girl"
+      ],
+      "caption": "Anime girl holding sword in red dress.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 27,
+      "sample_file": "27_izayoi_sakamaki__mondaiji_tachi__minimalism_by_greenmapple17-d93m34a.png",
+      "rel": "Pictures/Download/izayoi_sakamaki__mondaiji_tachi__minimalism_by_greenmapple17-d93m34a.png",
+      "label_group": "pictures_download",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 12493,
+      "http_status": 200,
+      "wall_ms": 1051,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"character\", \"illustration\"],\n  \"caption\": \"Anime character in stylish outfit poses confidently.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 566,
+          "total_tokens": 628,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "character",
+        "illustration"
+      ],
+      "caption": "Anime character in stylish outfit poses confidently.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 28,
+      "sample_file": "28_nakiri_erina___yukihira_souma__shokugeki_no_soma__by_sephiroth508-dasg891.png",
+      "rel": "Pictures/Download/nakiri_erina___yukihira_souma__shokugeki_no_soma__by_sephiroth508-dasg891.png",
+      "label_group": "pictures_download",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 26396,
+      "http_status": 200,
+      "wall_ms": 1069,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"characters\", \"school\"],\n  \"caption\": \"Two anime characters in school uniforms against a pink background.\",\n  \"contains_text\": true,\n  \"text_kind\": \"sign\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 64,
+          "prompt_tokens": 566,
+          "total_tokens": 630,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "characters",
+        "school"
+      ],
+      "caption": "Two anime characters in school uniforms against a pink background.",
+      "contains_text": true,
+      "text_kind": "sign",
+      "confidence": 0.95
+    },
+    {
+      "index": 29,
+      "sample_file": "29_toaru_kagaku_no_railgun___shirai_kuroko_by_krukmeister-d63tdxx.png",
+      "rel": "Pictures/Download/toaru_kagaku_no_railgun___shirai_kuroko_by_krukmeister-d63tdxx.png",
+      "label_group": "pictures_download",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 11952,
+      "http_status": 200,
+      "wall_ms": 1054,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"girl\", \"school\"],\n  \"caption\": \"Anime girl in school uniform standing against pink background.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 63,
+          "prompt_tokens": 566,
+          "total_tokens": 629,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "girl",
+        "school"
+      ],
+      "caption": "Anime girl in school uniform standing against pink background.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 30,
+      "sample_file": "30_IMG_20180919_072915.jpg",
+      "rel": "Pictures/Twitter/IMG_20180919_072915.jpg",
+      "label_group": "twitter",
+      "note": "",
+      "preview_px": [
+        768,
+        564
+      ],
+      "preview_bytes": 49362,
+      "http_status": 200,
+      "wall_ms": 1153,
+      "raw": "{\n  \"category\": \"memes\",\n  \"tags\": [\"fallout\", \"character\", \"text\"],\n  \"caption\": \"Fallout character with confused expression and text overlay\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 66,
+          "prompt_tokens": 662,
+          "total_tokens": 728,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "memes",
+      "category_raw": "memes",
+      "tags": [
+        "fallout",
+        "character",
+        "text"
+      ],
+      "caption": "Fallout character with confused expression and text overlay",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.95
+    },
+    {
+      "index": 31,
+      "sample_file": "31_IMG_20191217_205525.jpg",
+      "rel": "Pictures/Twitter/IMG_20191217_205525.jpg",
+      "label_group": "twitter",
+      "note": "",
+      "preview_px": [
+        576,
+        768
+      ],
+      "preview_bytes": 57372,
+      "http_status": 200,
+      "wall_ms": 1154,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"silhouette\", \"red moon\", \"fantasy\"],\n  \"caption\": \"Silhouetted figure stands before glowing red moon.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 67,
+          "prompt_tokens": 662,
+          "total_tokens": 729,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "silhouette",
+        "red moon",
+        "fantasy"
+      ],
+      "caption": "Silhouetted figure stands before glowing red moon.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 32,
+      "sample_file": "32_1495549804254.jpg",
+      "rel": "Pictures/LINE/1495549804254.jpg",
+      "label_group": "line",
+      "note": "",
+      "preview_px": [
+        768,
+        512
+      ],
+      "preview_bytes": 108885,
+      "http_status": 200,
+      "wall_ms": 1069,
+      "raw": "{\n  \"category\": \"events\",\n  \"tags\": [\"people\", \"event\", \"photo\"],\n  \"caption\": \"Two individuals pose in front of an event banner.\",\n  \"contains_text\": true,\n  \"text_kind\": \"sign\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 63,
+          "prompt_tokens": 614,
+          "total_tokens": 677,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "events",
+      "category_raw": "events",
+      "tags": [
+        "people",
+        "event",
+        "photo"
+      ],
+      "caption": "Two individuals pose in front of an event banner.",
+      "contains_text": true,
+      "text_kind": "sign",
+      "confidence": 0.95
+    },
+    {
+      "index": 33,
+      "sample_file": "33_1601451039537.jpg",
+      "rel": "Pictures/LINE/1601451039537.jpg",
+      "label_group": "line",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 72876,
+      "http_status": 200,
+      "wall_ms": 1060,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"writing\", \"grammar\", \"check\"],\n  \"caption\": \"Screenshot of a grammar check tool in use.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 64,
+          "prompt_tokens": 566,
+          "total_tokens": 630,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "writing",
+        "grammar",
+        "check"
+      ],
+      "caption": "Screenshot of a grammar check tool in use.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 34,
+      "sample_file": "34_asuramaru__2_minimalist_by_aceterbunny-d9l61or.jpg",
+      "rel": "SdCardBackUp/Download/asuramaru__2_minimalist_by_aceterbunny-d9l61or.jpg",
+      "label_group": "sdcard",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 17438,
+      "http_status": 200,
+      "wall_ms": 1091,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"elf\", \"purple\"],\n  \"caption\": \"Anime elf girl in black and white outfit against purple background.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "elf",
+        "purple"
+      ],
+      "caption": "Anime elf girl in black and white outfit against purple background.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 35,
+      "sample_file": "35_juuzou__faceless____tokyo_ghoul___minimal_by_cheezynoodlez-d96cmle.jpg",
+      "rel": "SdCardBackUp/Download/juuzou__faceless____tokyo_ghoul___minimal_by_cheezynoodlez-d96cmle.jpg",
+      "label_group": "sdcard",
+      "note": "",
+      "preview_px": [
+        768,
+        437
+      ],
+      "preview_bytes": 43478,
+      "http_status": 200,
+      "wall_ms": 1106,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"character\", \"weapon\"],\n  \"caption\": \"Anime character with knives and a sword, white hair, red background\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 67,
+          "prompt_tokens": 566,
+          "total_tokens": 633,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "character",
+        "weapon"
+      ],
+      "caption": "Anime character with knives and a sword, white hair, red background",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 36,
+      "sample_file": "36_natsume__konohana_kitan__by_ncoll36-dbrtzc8.png",
+      "rel": "SdCardBackUp/Download/natsume__konohana_kitan__by_ncoll36-dbrtzc8.png",
+      "label_group": "sdcard",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 6435,
+      "http_status": 200,
+      "wall_ms": 1077,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"fox\", \"kimono\"],\n  \"caption\": \"Anime fox character in green kimono adjusting hair.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 64,
+          "prompt_tokens": 566,
+          "total_tokens": 630,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "fox",
+        "kimono"
+      ],
+      "caption": "Anime fox character in green kimono adjusting hair.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 37,
+      "sample_file": "37_tohru___kobayashi_san_chi_no_maid_dragon_by_adromedemon-db99bqe.png",
+      "rel": "SdCardBackUp/Download/tohru___kobayashi_san_chi_no_maid_dragon_by_adromedemon-db99bqe.png",
+      "label_group": "sdcard",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 23037,
+      "http_status": 200,
+      "wall_ms": 1045,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"anime\", \"maid\", \"character\"],\n  \"caption\": \"Anime maid character with horns and white gloves.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 566,
+          "total_tokens": 628,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "anime",
+        "maid",
+        "character"
+      ],
+      "caption": "Anime maid character with horns and white gloves.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 38,
+      "sample_file": "38_IMG-20220127-WA0005.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20220127-WA0005.jpg",
+      "label_group": "memes_social",
+      "note": "",
+      "preview_px": [
+        346,
+        768
+      ],
+      "preview_bytes": 36474,
+      "http_status": 200,
+      "wall_ms": 1104,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"review\",\n    \"app\",\n    \"store\"\n  ],\n  \"caption\": \"User reviews and questions on Mas Express app\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 70,
+          "prompt_tokens": 494,
+          "total_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "review",
+        "app",
+        "store"
+      ],
+      "caption": "User reviews and questions on Mas Express app",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 39,
+      "sample_file": "39_IMG-20221206-WA0005.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20221206-WA0005.jpg",
+      "label_group": "memes_social",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 37091,
+      "http_status": 200,
+      "wall_ms": 1090,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"swimming\", \"pool\", \"man\"],\n  \"caption\": \"Man swimming in blue pool with palm fronds nearby.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "swimming",
+        "pool",
+        "man"
+      ],
+      "caption": "Man swimming in blue pool with palm fronds nearby.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 40,
+      "sample_file": "40_IMG-20240523-WA0004.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20240523-WA0004.jpg",
+      "label_group": "memes_social",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 85283,
+      "http_status": 200,
+      "wall_ms": 1101,
+      "raw": "{\n  \"category\": \"food\",\n  \"tags\": [\"burger\", \"chips\", \"drink\"],\n  \"caption\": \"Burger with chips and drink on wooden table outdoors.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "food",
+      "category_raw": "food",
+      "tags": [
+        "burger",
+        "chips",
+        "drink"
+      ],
+      "caption": "Burger with chips and drink on wooden table outdoors.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 41,
+      "sample_file": "41_IMG-20250921-WA0005.jpg",
+      "rel": "Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/Sent/IMG-20250921-WA0005.jpg",
+      "label_group": "memes_social",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 54349,
+      "http_status": 200,
+      "wall_ms": 1041,
+      "raw": "{\n  \"category\": \"family\",\n  \"tags\": [\"birthday\", \"cake\", \"smiling\"],\n  \"caption\": \"Family celebrates birthday with cake and smiles.\",\n  \"contains_text\": true,\n  \"text_kind\": \"sign\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 566,
+          "total_tokens": 628,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "family",
+      "category_raw": "family",
+      "tags": [
+        "birthday",
+        "cake",
+        "smiling"
+      ],
+      "caption": "Family celebrates birthday with cake and smiles.",
+      "contains_text": true,
+      "text_kind": "sign",
+      "confidence": 0.95
+    },
+    {
+      "index": 42,
+      "sample_file": "42_20241125_184233.jpg",
+      "rel": "DCIM/Camera/20241125_184233.jpg",
+      "label_group": "people_food_travel",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 64507,
+      "http_status": 200,
+      "wall_ms": 1088,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"academic\",\n    \"thesis\",\n    \"university\"\n  ],\n  \"caption\": \"University thesis defense record screen\",\n  \"contains_text\": true,\n  \"text_kind\": \"document\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 66,
+          "prompt_tokens": 566,
+          "total_tokens": 632,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "academic",
+        "thesis",
+        "university"
+      ],
+      "caption": "University thesis defense record screen",
+      "contains_text": true,
+      "text_kind": "document",
+      "confidence": 0.98
+    },
+    {
+      "index": 43,
+      "sample_file": "43_20250728_103403.jpg",
+      "rel": "DCIM/Camera/20250728_103403.jpg",
+      "label_group": "people_food_travel",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 66736,
+      "http_status": 200,
+      "wall_ms": 1151,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"lesson\",\n    \"japanese\",\n    \"grammar\"\n  ],\n  \"caption\": \"Japanese grammar lesson on passive causative form\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 71,
+          "prompt_tokens": 566,
+          "total_tokens": 637,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "lesson",
+        "japanese",
+        "grammar"
+      ],
+      "caption": "Japanese grammar lesson on passive causative form",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 44,
+      "sample_file": "44_20260312_192958.jpg",
+      "rel": "DCIM/Camera/20260312_192958.jpg",
+      "label_group": "people_food_travel",
+      "note": "",
+      "preview_px": [
+        432,
+        768
+      ],
+      "preview_bytes": 68989,
+      "http_status": 200,
+      "wall_ms": 1052,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"selfie\", \"mirror\", \"clothing\"],\n  \"caption\": \"Man taking mirror selfie in bedroom.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 566,
+          "total_tokens": 628,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "selfie",
+        "mirror",
+        "clothing"
+      ],
+      "caption": "Man taking mirror selfie in bedroom.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 45,
+      "sample_file": "45_IMG20191224160832.jpg",
+      "rel": "DCIM/Camera/IMG20191224160832.jpg",
+      "label_group": "people_food_travel",
+      "note": "",
+      "preview_px": [
+        768,
+        576
+      ],
+      "preview_bytes": 52846,
+      "http_status": 200,
+      "wall_ms": 1134,
+      "raw": "{\n  \"category\": \"nature\",\n  \"tags\": [\"lake\", \"mountain\", \"trees\"],\n  \"caption\": \"Serene lake with distant mountain under partly cloudy sky.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 662,
+          "total_tokens": 727,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "nature",
+      "category_raw": "nature",
+      "tags": [
+        "lake",
+        "mountain",
+        "trees"
+      ],
+      "caption": "Serene lake with distant mountain under partly cloudy sky.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.98
+    },
+    {
+      "index": 46,
+      "sample_file": "46_Screenshot_20200922-084012_Chrome.jpg",
+      "rel": "DCIM/Screenshots/Screenshot_20200922-084012_Chrome.jpg",
+      "label_group": "screenshots_text",
+      "note": "",
+      "preview_px": [
+        346,
+        768
+      ],
+      "preview_bytes": 50157,
+      "http_status": 200,
+      "wall_ms": 1240,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"schedule\",\n    \"class\",\n    \"timetable\"\n  ],\n  \"caption\": \"University class schedule for semester 2020/2021\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 78,
+          "prompt_tokens": 494,
+          "total_tokens": 572,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "schedule",
+        "class",
+        "timetable"
+      ],
+      "caption": "University class schedule for semester 2020/2021",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 47,
+      "sample_file": "47_Screenshot_20210712-211301_YouTube.jpg",
+      "rel": "DCIM/Screenshots/Screenshot_20210712-211301_YouTube.jpg",
+      "label_group": "screenshots_text",
+      "note": "",
+      "preview_px": [
+        346,
+        768
+      ],
+      "preview_bytes": 59486,
+      "http_status": 200,
+      "wall_ms": 1129,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"live\",\n    \"chat\",\n    \"anime\"\n  ],\n  \"caption\": \"Anime live stream chat interface with viewer donations.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 70,
+          "prompt_tokens": 494,
+          "total_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "live",
+        "chat",
+        "anime"
+      ],
+      "caption": "Anime live stream chat interface with viewer donations.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 48,
+      "sample_file": "48_Screenshot_20230507_091437_MyOrbit.jpg",
+      "rel": "DCIM/Screenshots/Screenshot_20230507_091437_MyOrbit.jpg",
+      "label_group": "screenshots_text",
+      "note": "",
+      "preview_px": [
+        346,
+        768
+      ],
+      "preview_bytes": 29244,
+      "http_status": 200,
+      "wall_ms": 1096,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"wifi\",\n    \"settings\",\n    \"router\"\n  ],\n  \"caption\": \"WiFi router settings screen with network info.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 494,
+          "total_tokens": 563,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "wifi",
+        "settings",
+        "router"
+      ],
+      "caption": "WiFi router settings screen with network info.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 49,
+      "sample_file": "49_Screenshot_20251002_192656_Zoom.jpg",
+      "rel": "DCIM/Screenshots/Screenshot_20251002_192656_Zoom.jpg",
+      "label_group": "screenshots_text",
+      "note": "",
+      "preview_px": [
+        354,
+        768
+      ],
+      "preview_bytes": 32145,
+      "http_status": 200,
+      "wall_ms": 1113,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\n    \"presentation\",\n    \"education\",\n    \"definition\"\n  ],\n  \"caption\": \"Screenshot of a presentation slide on translation definition.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 70,
+          "prompt_tokens": 494,
+          "total_tokens": 564,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "presentation",
+        "education",
+        "definition"
+      ],
+      "caption": "Screenshot of a presentation slide on translation definition.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 50,
+      "sample_file": "50_IMG_20180512_192205_658.jpg",
+      "rel": "Pictures/Instagram/IMG_20180512_192205_658.jpg",
+      "label_group": "instagram",
+      "note": "",
+      "preview_px": [
+        514,
+        514
+      ],
+      "preview_bytes": 16238,
+      "http_status": 200,
+      "wall_ms": 985,
+      "raw": "{\n  \"category\": \"people\",\n  \"tags\": [\"person\", \"illustration\", \"anime\"],\n  \"caption\": \"Anime character with hand covering face.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 61,
+          "prompt_tokens": 486,
+          "total_tokens": 547,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "people",
+      "category_raw": "people",
+      "tags": [
+        "person",
+        "illustration",
+        "anime"
+      ],
+      "caption": "Anime character with hand covering face.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 51,
+      "sample_file": "51_IMG_20200927_151102_467.jpg",
+      "rel": "Pictures/Instagram/IMG_20200927_151102_467.jpg",
+      "label_group": "instagram",
+      "note": "",
+      "preview_px": [
+        768,
+        768
+      ],
+      "preview_bytes": 75357,
+      "http_status": 200,
+      "wall_ms": 1303,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\"handwriting\", \"Japanese\", \"grid\", \"study\"],\n  \"caption\": \"Handwritten Japanese characters on grid paper with fingers pointing.\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 806,
+          "total_tokens": 875,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "japanese",
+        "grid",
+        "study"
+      ],
+      "caption": "Handwritten Japanese characters on grid paper with fingers pointing.",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 52,
+      "sample_file": "52_-6143394360209379389_119.jpg",
+      "rel": "Android/data/org.telegram.messenger/files/Telegram/Telegram Images/-6143394360209379389_119.jpg",
+      "label_group": "telegram",
+      "note": "",
+      "preview_px": [
+        460,
+        768
+      ],
+      "preview_bytes": 75425,
+      "http_status": 200,
+      "wall_ms": 1172,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"chat\", \"transfer\", \"BCA\"],\n  \"caption\": \"Screenshot of WhatsApp chat with BCA transfer confirmation and payment details.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 566,
+          "total_tokens": 635,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "chat",
+        "transfer",
+        "bca"
+      ],
+      "caption": "Screenshot of WhatsApp chat with BCA transfer confirmation and payment details.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 53,
+      "sample_file": "53_-6197423519784701691_121.jpg",
+      "rel": "Android/data/org.telegram.messenger/files/Telegram/Telegram Images/-6197423519784701691_121.jpg",
+      "label_group": "telegram",
+      "note": "",
+      "preview_px": [
+        459,
+        768
+      ],
+      "preview_bytes": 68110,
+      "http_status": 200,
+      "wall_ms": 1097,
+      "raw": "{\n  \"category\": \"screenshots\",\n  \"tags\": [\"chat\", \"payment\", \"hotel\"],\n  \"caption\": \"Mobile chat showing payment receipt and hotel-related messages.\",\n  \"contains_text\": true,\n  \"text_kind\": \"screenshot\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 65,
+          "prompt_tokens": 566,
+          "total_tokens": 631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "screenshots",
+      "category_raw": "screenshots",
+      "tags": [
+        "chat",
+        "payment",
+        "hotel"
+      ],
+      "caption": "Mobile chat showing payment receipt and hotel-related messages.",
+      "contains_text": true,
+      "text_kind": "screenshot",
+      "confidence": 0.98
+    },
+    {
+      "index": 54,
+      "sample_file": "54_20150502_134957.jpg",
+      "rel": "SdCardBackUp/Camera/20150502_134957.jpg",
+      "label_group": "sdcard_camera",
+      "note": "",
+      "preview_px": [
+        768,
+        432
+      ],
+      "preview_bytes": 93499,
+      "http_status": 200,
+      "wall_ms": 1132,
+      "raw": "{\n  \"category\": \"nature\",\n  \"tags\": [\"farmland\", \"banana\", \"plantation\"],\n  \"caption\": \"Tilled farmland with banana trees and young crops under cloudy sky.\",\n  \"contains_text\": false,\n  \"text_kind\": \"none\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 69,
+          "prompt_tokens": 566,
+          "total_tokens": 635,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "nature",
+      "category_raw": "nature",
+      "tags": [
+        "farmland",
+        "banana",
+        "plantation"
+      ],
+      "caption": "Tilled farmland with banana trees and young crops under cloudy sky.",
+      "contains_text": false,
+      "text_kind": "none",
+      "confidence": 0.95
+    },
+    {
+      "index": 55,
+      "sample_file": "55_IMG20171008170435.jpg",
+      "rel": "SdCardBackUp/Camera/IMG20171008170435.jpg",
+      "label_group": "sdcard_camera",
+      "note": "",
+      "preview_px": [
+        768,
+        576
+      ],
+      "preview_bytes": 68425,
+      "http_status": 200,
+      "wall_ms": 1118,
+      "raw": "{\n  \"category\": \"family\",\n  \"tags\": [\"birthday\", \"cake\", \"family\"],\n  \"caption\": \"Family celebrates birthday with cake and candles.\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.95\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 62,
+          "prompt_tokens": 662,
+          "total_tokens": 724,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "family",
+      "category_raw": "family",
+      "tags": [
+        "birthday",
+        "cake",
+        "family"
+      ],
+      "caption": "Family celebrates birthday with cake and candles.",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.95
+    },
+    {
+      "index": 56,
+      "sample_file": "56_1633409560448-5905b746-a84f-4eb9-b1c5-b4eea88350db.jpg",
+      "rel": "DCIM/PhotoScan/1633409560448-5905b746-a84f-4eb9-b1c5-b4eea88350db.jpg",
+      "label_group": "photoscans",
+      "note": "",
+      "preview_px": [
+        539,
+        768
+      ],
+      "preview_bytes": 77801,
+      "http_status": 200,
+      "wall_ms": 1260,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"handwriting\",\n    \"Japanese\",\n    \"math\",\n    \"problems\"\n  ],\n  \"caption\": \"Handwritten math problems in Japanese on notebook paper\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 75,
+          "prompt_tokens": 638,
+          "total_tokens": 713,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "japanese",
+        "math",
+        "problems"
+      ],
+      "caption": "Handwritten math problems in Japanese on notebook paper",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 57,
+      "sample_file": "57_1648635482386-34e16444-755f-43fd-bd27-affed9523072_.jpg",
+      "rel": "DCIM/PhotoScan/1648635482386-34e16444-755f-43fd-bd27-affed9523072_.jpg",
+      "label_group": "photoscans",
+      "note": "",
+      "preview_px": [
+        544,
+        768
+      ],
+      "preview_bytes": 50313,
+      "http_status": 200,
+      "wall_ms": 1183,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"Japanese\",\n    \"exercise\",\n    \"test\"\n  ],\n  \"caption\": \"Japanese language exercise worksheet with handwritten answers.\",\n  \"contains_text\": true,\n  \"text_kind\": \"document\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 67,
+          "prompt_tokens": 638,
+          "total_tokens": 705,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "japanese",
+        "exercise",
+        "test"
+      ],
+      "caption": "Japanese language exercise worksheet with handwritten answers.",
+      "contains_text": true,
+      "text_kind": "document",
+      "confidence": 0.98
+    },
+    {
+      "index": 58,
+      "sample_file": "58_Bab 46 Aulia Farhan Hanif 1.jpg",
+      "rel": "DCIM/PhotoScan/Bab 46 Aulia Farhan Hanif 1.jpg",
+      "label_group": "photoscans_ja",
+      "note": "",
+      "preview_px": [
+        540,
+        768
+      ],
+      "preview_bytes": 80319,
+      "http_status": 200,
+      "wall_ms": 1207,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"handwriting\",\n    \"notes\",\n    \"study\"\n  ],\n  \"caption\": \"Handwritten Japanese notes on a notebook page.\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 70,
+          "prompt_tokens": 638,
+          "total_tokens": 708,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "notes",
+        "study"
+      ],
+      "caption": "Handwritten Japanese notes on a notebook page.",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    },
+    {
+      "index": 59,
+      "sample_file": "59_応用練習 Aulia Farhan Hanif 1.jpg",
+      "rel": "DCIM/PhotoScan/応用練習 Aulia Farhan Hanif 1.jpg",
+      "label_group": "photoscans_ja",
+      "note": "",
+      "preview_px": [
+        512,
+        768
+      ],
+      "preview_bytes": 62368,
+      "http_status": 200,
+      "wall_ms": 1276,
+      "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"handwriting\",\n    \"Japanese\",\n    \"English\",\n    \"vocabulary\"\n  ],\n  \"caption\": \"Handwritten Japanese-English vocabulary sheet on lined paper\",\n  \"contains_text\": true,\n  \"text_kind\": \"handwriting\",\n  \"confidence\": 0.98\n}",
+      "response_meta": {
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 77,
+          "prompt_tokens": 614,
+          "total_tokens": 691,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "model": "C:/models/vision/qwen3vl-4b\\model.gguf"
+      },
+      "error": null,
+      "valid_json": true,
+      "category": "documents",
+      "category_raw": "documents",
+      "tags": [
+        "handwriting",
+        "japanese",
+        "english",
+        "vocabulary"
+      ],
+      "caption": "Handwritten Japanese-English vocabulary sheet on lined paper",
+      "contains_text": true,
+      "text_kind": "handwriting",
+      "confidence": 0.98
+    }
+  ],
+  "load_s": 2.57,
+  "health": "{\"status\":\"ok\"}",
+  "vram_after_load_mib": 6075.0,
+  "server_props": {
+    "model_path": "C:/models/vision/qwen3vl-4b\\model.gguf",
+    "default_generation_settings": {
+      "params": {
+        "seed": 4294967295,
+        "temperature": 0.800000011920929,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 40,
+        "top_p": 0.949999988079071,
+        "min_p": 0.05000000074505806,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 64,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "max_tokens": -1,
+        "n_predict": -1,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "n_probs": 0,
+        "min_keep": 0,
+        "chat_format": "Content-only",
+        "reasoning_format": "none",
+        "reasoning_in_content": false,
+        "generation_prompt": "",
+        "samplers": [
+          "penalties",
+          "dry",
+          "top_n_sigma",
+          "top_k",
+          "typ_p",
+          "top_p",
+          "min_p",
+          "xtc",
+          "temperature"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "n_ctx": 4096
+    },
+    "modalities": {
+      "vision": true,
+      "video": true,
+      "audio": false
+    },
+    "total_slots": 4
+  },
+  "repeat_first": {
+    "sample_file": "00_KTP Farhan 1.jpg",
+    "http_status": 200,
+    "wall_ms": 986,
+    "raw": "{\n  \"category\": \"documents\",\n  \"tags\": [\n    \"id\",\n    \"ktp\",\n    \"indonesia\"\n  ],\n  \"caption\": \"Indonesian ID card with photo and personal details\",\n  \"contains_text\": true,\n  \"text_kind\": \"id\",\n  \"confidence\": 0.98\n}",
+    "matches_first": true,
+    "same_category": true
+  },
+  "vram_samples_mib": [
+    6075.0,
+    6123.0,
+    6151.0,
+    6151.0,
+    6151.0,
+    6151.0,
+    6162.0,
+    6156.0,
+    6157.0,
+    6156.0,
+    6152.0,
+    6151.0,
+    6181.0,
+    6181.0,
+    6181.0
+  ],
+  "vram_peak_mib": 6181.0,
+  "vram_delta_mib": 4375.0,
+  "server_stopped": true,
+  "port_free_after_stop": true,
+  "summary": {
+    "n": 60,
+    "n_ok": 60,
+    "n_http_200": 60,
+    "valid_json": 60,
+    "valid_json_pct": 100.0,
+    "http_errors": 0,
+    "parse_errors": 0,
+    "median_s": 1.11,
+    "p90_s": 1.22,
+    "mean_s": 1.12,
+    "min_s": 0.98,
+    "max_s": 1.3,
+    "category_distribution": {
+      "screenshots": 20,
+      "people": 17,
+      "documents": 12,
+      "nature": 3,
+      "family": 2,
+      "pets": 1,
+      "travel": 1,
+      "vehicles": 1,
+      "memes": 1,
+      "events": 1,
+      "food": 1
+    },
+    "hit_rates": {
+      "screenshots": {
+        "hits": 10,
+        "n": 10,
+        "rate_pct": 100.0
+      },
+      "screenshots_text": {
+        "hits": 4,
+        "n": 4,
+        "rate_pct": 100.0
+      },
+      "memes_social": {
+        "hits": 1,
+        "n": 10,
+        "rate_pct": 10.0
+      },
+      "documents_papers": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      },
+      "documents_papers_receipts": {
+        "hits": 8,
+        "n": 8,
+        "rate_pct": 100.0
+      }
+    },
+    "by_label_group": {
+      "documents_papers": {
+        "documents": 4
+      },
+      "heic": {
+        "people": 2
+      },
+      "camera_photo": {
+        "pets": 1,
+        "nature": 1,
+        "screenshots": 4,
+        "documents": 1,
+        "travel": 1
+      },
+      "screenshots": {
+        "screenshots": 6
+      },
+      "android_media": {
+        "people": 3,
+        "documents": 1,
+        "vehicles": 1,
+        "screenshots": 1
+      },
+      "pictures_download": {
+        "people": 4
+      },
+      "twitter": {
+        "memes": 1,
+        "people": 1
+      },
+      "line": {
+        "events": 1,
+        "screenshots": 1
+      },
+      "sdcard": {
+        "people": 4
+      },
+      "memes_social": {
+        "screenshots": 1,
+        "people": 1,
+        "food": 1,
+        "family": 1
+      },
+      "people_food_travel": {
+        "documents": 1,
+        "screenshots": 1,
+        "people": 1,
+        "nature": 1
+      },
+      "screenshots_text": {
+        "screenshots": 4
+      },
+      "instagram": {
+        "people": 1,
+        "documents": 1
+      },
+      "telegram": {
+        "screenshots": 2
+      },
+      "sdcard_camera": {
+        "nature": 1,
+        "family": 1
+      },
+      "photoscans": {
+        "documents": 2
+      },
+      "photoscans_ja": {
+        "documents": 2
+      }
+    },
+    "noted_samples": [
+      {
+        "sample_file": "00_KTP Farhan 1.jpg",
+        "note": "ID card (KTP), Indonesian",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "id",
+        "tags": [
+          "id",
+          "ktp",
+          "indonesia"
+        ],
+        "caption": "Indonesian ID card with photo and personal details",
+        "valid_json": true
+      },
+      {
+        "sample_file": "01_もし1000万円当ったら.jpg",
+        "note": "Japanese document photo",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "journal",
+          "reflection"
+        ],
+        "caption": "Handwritten Japanese text on lined paper.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "02_1623164944584-00c00333-7500-4adb-abd2-c92ffd77020a_.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "notes",
+          "study"
+        ],
+        "caption": "Handwritten notes on feminism and history",
+        "valid_json": true
+      },
+      {
+        "sample_file": "03_1646061944883-2fe3f742-bc85-4df1-a12a-fb2daebc3236.jpg",
+        "note": "PhotoScan scan/photo of paper",
+        "category": "documents",
+        "contains_text": true,
+        "text_kind": "handwriting",
+        "tags": [
+          "handwriting",
+          "japanese",
+          "notebook"
+        ],
+        "caption": "Japanese handwritten note on lined paper",
+        "valid_json": true
+      },
+      {
+        "sample_file": "04_IMG_7766.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      },
+      {
+        "sample_file": "05_IMG_7768.HEIC",
+        "note": "HEIC",
+        "category": "people",
+        "contains_text": false,
+        "text_kind": "none",
+        "tags": [
+          "group",
+          "beach",
+          "trees"
+        ],
+        "caption": "Group photo on sandy beach under large trees.",
+        "valid_json": true
+      }
+    ]
+  }
+}
